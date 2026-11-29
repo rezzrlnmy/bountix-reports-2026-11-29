@@ -1,0 +1,79 @@
+record_type,region,firm_band,sensor_class,metric,value,unit,year,source_id,evidence_type,notes
+region_input,North America (US/Canada),all,all,penetration_anchor_P,40,0-100 score,2025,8;25;19;30,published source,CPWR/Dodge 2025 survey: 40% total wearable-sensor use; OSHA/insurer context
+region_input,North America (US/Canada),all,all,enablement_E,80,0-100 score,2025,8;25;19;30,analyst judgement,Regulatory/client/insurer pull; weights in methodology appendix
+region_input,North America (US/Canada),all,all,confidence,medium,categorical,2025,8;25;19;30,analyst judgement,Confidence in P and E inputs
+region_input,UK & Ireland,all,all,penetration_anchor_P,20,0-100 score,2025,2;5;6,published source,No 2022-25 penetration survey located; HSE + EU-OSHA case evidence only; ESENER 2019 high-tech OSH 5-8%
+region_input,UK & Ireland,all,all,enablement_E,78,0-100 score,2025,2;5;6,analyst judgement,Regulatory/client/insurer pull; weights in methodology appendix
+region_input,UK & Ireland,all,all,confidence,low,categorical,2025,2;5;6,analyst judgement,Confidence in P and E inputs
+region_input,EU-27 (excl. UK),all,all,penetration_anchor_P,25,0-100 score,2025,5;6;27;28;32,published source,ESENER 2019 high-tech OSH 5-8%; EU-OSHA 2024 cases; EU regulatory pull
+region_input,EU-27 (excl. UK),all,all,enablement_E,85,0-100 score,2025,5;6;27;28;32,analyst judgement,Regulatory/client/insurer pull; weights in methodology appendix
+region_input,EU-27 (excl. UK),all,all,confidence,low-medium,categorical,2025,5;6;27;28;32,analyst judgement,Confidence in P and E inputs
+region_input,Australia & New Zealand,all,all,penetration_anchor_P,36,0-100 score,2025,10;4,published source,"Deloitte 2024 six-market survey: wearables 37%, IoT/smart sensors 36% currently used; not AU-only"
+region_input,Australia & New Zealand,all,all,enablement_E,75,0-100 score,2025,10;4,analyst judgement,Regulatory/client/insurer pull; weights in methodology appendix
+region_input,Australia & New Zealand,all,all,confidence,low-medium,categorical,2025,10;4,analyst judgement,Confidence in P and E inputs
+region_input,Middle East (GCC),all,all,penetration_anchor_P,18,0-100 score,2025,14;21,published source,"Saudi 567-person survey: >50% recognise smart PPE, advanced monitoring rare; vendor cases"
+region_input,Middle East (GCC),all,all,enablement_E,60,0-100 score,2025,14;21,analyst judgement,Regulatory/client/insurer pull; weights in methodology appendix
+region_input,Middle East (GCC),all,all,confidence,low,categorical,2025,14;21,analyst judgement,Confidence in P and E inputs
+region_input,East Asia (SG/JP/KR/HK),all,all,penetration_anchor_P,25,0-100 score,2025,20;22,published source,Named deployments; no representative penetration survey located
+region_input,East Asia (SG/JP/KR/HK),all,all,enablement_E,82,0-100 score,2025,20;22,analyst judgement,Regulatory/client/insurer pull; weights in methodology appendix
+region_input,East Asia (SG/JP/KR/HK),all,all,confidence,low,categorical,2025,20;22,analyst judgement,Confidence in P and E inputs
+region_input,Developing Asia (PK/MY/etc.),all,all,penetration_anchor_P,12,0-100 score,2025,13;35;34,published source,"PLC-SEM and contractor surveys measure determinants, not penetration"
+region_input,Developing Asia (PK/MY/etc.),all,all,enablement_E,40,0-100 score,2025,13;35;34,analyst judgement,Regulatory/client/insurer pull; weights in methodology appendix
+region_input,Developing Asia (PK/MY/etc.),all,all,confidence,very low,categorical,2025,13;35;34,analyst judgement,Confidence in P and E inputs
+region_input,Latin America,all,all,penetration_anchor_P,8,0-100 score,2025,none,analyst anchor,No direct 2022-25 source located; analyst floor estimate
+region_input,Latin America,all,all,enablement_E,30,0-100 score,2025,none,analyst judgement,Regulatory/client/insurer pull; weights in methodology appendix
+region_input,Latin America,all,all,confidence,very low,categorical,2025,none,analyst judgement,Confidence in P and E inputs
+region_input,Sub-Saharan Africa,all,all,penetration_anchor_P,8,0-100 score,2025,none,analyst anchor,No direct 2022-25 source located; analyst floor estimate
+region_input,Sub-Saharan Africa,all,all,enablement_E,25,0-100 score,2025,none,analyst judgement,Regulatory/client/insurer pull; weights in methodology appendix
+region_input,Sub-Saharan Africa,all,all,confidence,very low,categorical,2025,none,analyst judgement,Confidence in P and E inputs
+size_input,all,SME (<50 workers),all,size_readiness_S,45,0-100 score,2023,7,derived from CPWR/Dodge 2023,"100 minus '% using no emerging technology': small 55%, midsize 31%, large 13%"
+size_input,all,Mid (50-500 workers),all,size_readiness_S,69,0-100 score,2023,7,derived from CPWR/Dodge 2023,"100 minus '% using no emerging technology': small 55%, midsize 31%, large 13%"
+size_input,all,Large (>500 workers),all,size_readiness_S,87,0-100 score,2023,7,derived from CPWR/Dodge 2023,"100 minus '% using no emerging technology': small 55%, midsize 31%, large 13%"
+method_input,all,all,all,weight_P,0.55,weight,2026,methodology appendix,analyst choice,Index = 0.55P + 0.30S + 0.15E
+method_input,all,all,all,weight_S,0.3,weight,2026,methodology appendix,analyst choice,Index = 0.55P + 0.30S + 0.15E
+method_input,all,all,all,weight_E,0.15,weight,2026,methodology appendix,analyst choice,Index = 0.55P + 0.30S + 0.15E
+index_cell,North America (US/Canada),SME (<50 workers),all,weighted_adoption_index,48,0-100 index,2025,8;25;19;30,analyst estimate,"P=40, S=45, E=80; 0.55*P+0.30*S+0.15*E; confidence=medium"
+index_cell,North America (US/Canada),Mid (50-500 workers),all,weighted_adoption_index,55,0-100 index,2025,8;25;19;30,analyst estimate,"P=40, S=69, E=80; 0.55*P+0.30*S+0.15*E; confidence=medium"
+index_cell,North America (US/Canada),Large (>500 workers),all,weighted_adoption_index,60,0-100 index,2025,8;25;19;30,analyst estimate,"P=40, S=87, E=80; 0.55*P+0.30*S+0.15*E; confidence=medium"
+index_cell,UK & Ireland,SME (<50 workers),all,weighted_adoption_index,36,0-100 index,2025,2;5;6,analyst estimate,"P=20, S=45, E=78; 0.55*P+0.30*S+0.15*E; confidence=low"
+index_cell,UK & Ireland,Mid (50-500 workers),all,weighted_adoption_index,43,0-100 index,2025,2;5;6,analyst estimate,"P=20, S=69, E=78; 0.55*P+0.30*S+0.15*E; confidence=low"
+index_cell,UK & Ireland,Large (>500 workers),all,weighted_adoption_index,49,0-100 index,2025,2;5;6,analyst estimate,"P=20, S=87, E=78; 0.55*P+0.30*S+0.15*E; confidence=low"
+index_cell,EU-27 (excl. UK),SME (<50 workers),all,weighted_adoption_index,40,0-100 index,2025,5;6;27;28;32,analyst estimate,"P=25, S=45, E=85; 0.55*P+0.30*S+0.15*E; confidence=low-medium"
+index_cell,EU-27 (excl. UK),Mid (50-500 workers),all,weighted_adoption_index,47,0-100 index,2025,5;6;27;28;32,analyst estimate,"P=25, S=69, E=85; 0.55*P+0.30*S+0.15*E; confidence=low-medium"
+index_cell,EU-27 (excl. UK),Large (>500 workers),all,weighted_adoption_index,53,0-100 index,2025,5;6;27;28;32,analyst estimate,"P=25, S=87, E=85; 0.55*P+0.30*S+0.15*E; confidence=low-medium"
+index_cell,Australia & New Zealand,SME (<50 workers),all,weighted_adoption_index,45,0-100 index,2025,10;4,analyst estimate,"P=36, S=45, E=75; 0.55*P+0.30*S+0.15*E; confidence=low-medium"
+index_cell,Australia & New Zealand,Mid (50-500 workers),all,weighted_adoption_index,52,0-100 index,2025,10;4,analyst estimate,"P=36, S=69, E=75; 0.55*P+0.30*S+0.15*E; confidence=low-medium"
+index_cell,Australia & New Zealand,Large (>500 workers),all,weighted_adoption_index,57,0-100 index,2025,10;4,analyst estimate,"P=36, S=87, E=75; 0.55*P+0.30*S+0.15*E; confidence=low-medium"
+index_cell,Middle East (GCC),SME (<50 workers),all,weighted_adoption_index,32,0-100 index,2025,14;21,analyst estimate,"P=18, S=45, E=60; 0.55*P+0.30*S+0.15*E; confidence=low"
+index_cell,Middle East (GCC),Mid (50-500 workers),all,weighted_adoption_index,40,0-100 index,2025,14;21,analyst estimate,"P=18, S=69, E=60; 0.55*P+0.30*S+0.15*E; confidence=low"
+index_cell,Middle East (GCC),Large (>500 workers),all,weighted_adoption_index,45,0-100 index,2025,14;21,analyst estimate,"P=18, S=87, E=60; 0.55*P+0.30*S+0.15*E; confidence=low"
+index_cell,East Asia (SG/JP/KR/HK),SME (<50 workers),all,weighted_adoption_index,40,0-100 index,2025,20;22,analyst estimate,"P=25, S=45, E=82; 0.55*P+0.30*S+0.15*E; confidence=low"
+index_cell,East Asia (SG/JP/KR/HK),Mid (50-500 workers),all,weighted_adoption_index,47,0-100 index,2025,20;22,analyst estimate,"P=25, S=69, E=82; 0.55*P+0.30*S+0.15*E; confidence=low"
+index_cell,East Asia (SG/JP/KR/HK),Large (>500 workers),all,weighted_adoption_index,52,0-100 index,2025,20;22,analyst estimate,"P=25, S=87, E=82; 0.55*P+0.30*S+0.15*E; confidence=low"
+index_cell,Developing Asia (PK/MY/etc.),SME (<50 workers),all,weighted_adoption_index,26,0-100 index,2025,13;35;34,analyst estimate,"P=12, S=45, E=40; 0.55*P+0.30*S+0.15*E; confidence=very low"
+index_cell,Developing Asia (PK/MY/etc.),Mid (50-500 workers),all,weighted_adoption_index,33,0-100 index,2025,13;35;34,analyst estimate,"P=12, S=69, E=40; 0.55*P+0.30*S+0.15*E; confidence=very low"
+index_cell,Developing Asia (PK/MY/etc.),Large (>500 workers),all,weighted_adoption_index,39,0-100 index,2025,13;35;34,analyst estimate,"P=12, S=87, E=40; 0.55*P+0.30*S+0.15*E; confidence=very low"
+index_cell,Latin America,SME (<50 workers),all,weighted_adoption_index,22,0-100 index,2025,none,analyst estimate,"P=8, S=45, E=30; 0.55*P+0.30*S+0.15*E; confidence=very low"
+index_cell,Latin America,Mid (50-500 workers),all,weighted_adoption_index,30,0-100 index,2025,none,analyst estimate,"P=8, S=69, E=30; 0.55*P+0.30*S+0.15*E; confidence=very low"
+index_cell,Latin America,Large (>500 workers),all,weighted_adoption_index,35,0-100 index,2025,none,analyst estimate,"P=8, S=87, E=30; 0.55*P+0.30*S+0.15*E; confidence=very low"
+index_cell,Sub-Saharan Africa,SME (<50 workers),all,weighted_adoption_index,22,0-100 index,2025,none,analyst estimate,"P=8, S=45, E=25; 0.55*P+0.30*S+0.15*E; confidence=very low"
+index_cell,Sub-Saharan Africa,Mid (50-500 workers),all,weighted_adoption_index,29,0-100 index,2025,none,analyst estimate,"P=8, S=69, E=25; 0.55*P+0.30*S+0.15*E; confidence=very low"
+index_cell,Sub-Saharan Africa,Large (>500 workers),all,weighted_adoption_index,34,0-100 index,2025,none,analyst estimate,"P=8, S=87, E=25; 0.55*P+0.30*S+0.15*E; confidence=very low"
+case_study,EU (multi-sector),Large,Posture/ergonomics wearables,Employer-reported risk/injury reduction,30-70,% reduction,2024,6,independent (EU-OSHA),"Desk research + up to five 1-1.5 h interviews with provider/end-user; self-reported, no control group"
+case_study,EU (multi-sector),Large,Camera AI event recognition,Decrease in unsafe events; incident drop over 3 months,40; 80,% reduction,2024,6,independent (EU-OSHA),"Provider/end-user interviews + desk review; 40% unsafe events, 80% incidents over 3 months; single site"
+case_study,Global (heavy equipment),Large,Smart headband fatigue monitoring,Fatigue alarm rate; effective self-management; fatigue incidents,68; 97.7; 0,% reduction / % actions / count,2024,6;31,independent (EU-OSHA),"Case study + provider data: 3.5 years, ~1.1 m working hours; alarm-rate reduction and zero fatigue incidents reported by provider"
+case_study,EU (lone workers),Mid,Smart insoles / lone-worker alerts,Emergency response and lone-worker protection,qualitative,n/a,2024,6,independent (EU-OSHA),Provider/end-user interviews; no quantified incident rate reported
+case_study,EU (industrial),Large,Hazardous-gas sensors,Replacement of periodic exposure measurement,qualitative,n/a,2024,6,independent (EU-OSHA),Case interviews; continuous monitoring replaces periodic checks; exposure outcome not quantified
+case_study,UK (industrial),Large,HAVS vibration monitoring,Deployment scale,140000,workers using system,2024,6,independent (EU-OSHA),"Case study of UK rollout; adoption count, not injury-rate comparison"
+case_study,US/EU (industrial),Large,Smart armband real-time analytics,Real-time safety data platform,qualitative,n/a,2024,6,independent (EU-OSHA),Provider interviews; IoT sensors to cloud analytics; no controlled outcome
+case_study,Global (>40 countries),Large,OSH smart control centre,Standardisation of safety monitoring,qualitative,n/a,2024,6,independent (EU-OSHA),End-user interviews; standard company-wide practice since 2023 in 40+ countries
+case_study,EU (industrial),Mid,Assisted-reality remote audits,Remote OSH assessment/audit,qualitative,n/a,2024,6,independent (EU-OSHA),Case interviews; travel/audit-time savings claimed but not quantified
+case_study,US road construction,Mid,Tag-based backup proximity warning,"True/nuisance/false alarms, missed detections","55/54/3/2 (grader,30 h); 6/6/0/0 (truck,10 h)",alarm counts,2007,17,independent (NIOSH),"Instrumented field observation on grader and water truck; alarm performance measured, incident reduction not tested"
+case_study,US (NIOSH FACE archive),Mixed,Wearable proximity/posture sensing,Fatality cases with potentially preventive real-time alerts,29,% of 251 cases,2020,18,independent (peer reviewed),"Retrospective expert review of 251 NIOSH FACE fatality narratives; counterfactual judgement, not observed outcomes"
+case_study,US (New York City),Large,Camera-enabled remote coaching,Workers' compensation claim frequency,>50,% reduction,2025,19,"insurer-reported, independent trade press",Three-year underwriting study: nine projects with cameras vs 12 without during comparable high-risk phases; non-randomised
+case_study,Singapore,Large,Vision AI + IoT safety platform,Safety score; working hours saved,10x; 7000+,score multiple / hours,2025,20,vendor-reported,Vendor case study: multi-module CCTV analytics on high-rise/infrastructure sites; no control group; company-reported
+case_study,Saudi Arabia,Large,IoT smartwatch + video heat analytics,On-site medical emergencies; hours; protocol compliance,63; 4800; 95,% reduction / hours / %,2025,21,vendor-reported,"Vendor case study: >15,000 workers, May-Sep 2025; company-reported, no independent audit"
+case_study,Hong Kong,Large,4D LiDAR site monitoring,Rework reduction; hours saved,60; 3200+,% / hours,2025,22,vendor-reported,Vendor case-study summary; operational rather than injury outcome; no control group
+case_study,Pakistan (Mirpur),Mixed,Integrated IoT safety monitoring,"PLS-SEM path coefficients: safety monitoring, environmental, equipment, predictive",0.369; 0.380; 0.343; 0.222,standardised path beta,2024,13,independent (peer reviewed),"Cross-sectional survey, 188 distributed / 114 valid responses; PLS-SEM; associations not causal effects"
+case_study,Korea (test site),Mid,Multi-body IMU + cyber-physical system,Activity classification accuracy,>90,% accuracy,2025,33,independent (peer reviewed),"Lab/field prototype: 50 trials per action, 15 Hz sampling; accuracy 80-100% by action; no injury outcome"
+case_study,Malaysia,Mid,IoT smart safety helmet,Hazard detection and alerts,qualitative,n/a,2025,34,independent (prototype study),ESP32 helmet with gas/temperature/light sensors; simulated hazards then active-site testing; no incident-rate comparison

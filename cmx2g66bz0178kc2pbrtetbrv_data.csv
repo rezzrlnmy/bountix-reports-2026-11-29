@@ -1,0 +1,141 @@
+record_type,id,region,country,project_or_parameter,taxonomy,stage,native_amount,currency,usd_bn,funding_source,source_ids,notes
+project,NA01,North America,United States,East Side Coastal Resiliency,Structural grey,Construction,1450,USD,1.45,Municipal bond/own funds; HUD CDBG-DR grant USD 338m,S01,2.4-mile floodwall/berm system; first section complete 2022
+project,NA02,North America,United States,Louisiana Coastal Master Plan 2023,Hybrid,Construction,50000,USD,50.0,State coastal fund; federal cost share; CWPPRA,S02,USD 25bn restoration + USD 25bn risk reduction over 50 years
+project,NA03,North America,United States,Miami Forever Bond - SLR and flood prevention,Hybrid,Construction,400,USD,0.4,Municipal general-obligation bond; USD 192m coastal allocation,S03,USD 400m total bond; first tranche USD 58.7m
+project,NA04,North America,United States,Miami Beach Sea Level Rise Adaptation Plan,Managed retreat / hybrid,Feasibility,0.554,USD,0.000554,Resilient Florida grant USD 454k + city match USD 100k,S04,Adopted 2025; implementation funding not yet secured
+project,NA05,North America,United States,San Francisco Waterfront Resilience Program,Structural grey,Feasibility,13500,USD,13.5,2018 Prop A GO bond; proposed 65% federal share,"S05,S05b","USD 13-13.5bn preliminary estimate, plus inflation"
+project,NA06,North America,United States,Downtown Coastal Resilience Project (SF Embarcadero),Structural grey,Feasibility,250,USD,0.25,FEMA BRIC tentative award USD 50m + local funds,S05,Cost range USD 250m-1bn
+project,NA07,North America,United States,South San Francisco Bay Shoreline Project,Hybrid,Construction,512.54,USD,0.51254,USACE 232.6m; state and regional grants; 63.5m to be raised,S06,Tidal marsh + levee; total project financing table 2024
+project,NA08,North America,Canada,Port of Vancouver Climate Adaptation Planning,Feasibility / grey,Feasibility,2.818825,USD,0.002819,Federal Climate-Resilient Coastal Communities program,"S07,S09",CAD-converted issuer disclosure: total project value CAD 3.82m
+project,NA09,North America,Canada,"BC Adaptation, Resilience and Disaster Mitigation Program",Structural grey / hybrid,Construction,81.865,CAD,0.06058,Federal and provincial cost-share (73.33%-90%),S08,CAD 81.865m envelope; up to CAD 10m/20m per scheme
+project,NA10,North America,Canada,Prince Edward Island Shoreline Management Plans,Managed retreat / hybrid,Feasibility,2.26963,USD,0.00227,Federal CRCC contribution CAD 1.1m,S09,Three littoral cells; adaptation plans and policy recommendations
+project,NA11,North America,Canada,Fraser Estuary Lifelines climate resilience,Hybrid,Feasibility,2.304265,USD,0.002304,Federal CRCC contribution CAD 1.79m,S09,Essential services and sea-level-rise risk in Fraser estuary
+project,WE01,Western Europe,United Kingdom,Thames Estuary 2100 Plan,Structural grey / hybrid,Construction,16200,GBP,20.574,Flood Defence Grant in Aid; beneficiary contributions; green finance,S10,GBP 16.2bn 2023-2100 incl. barrier replacement c.2070
+project,WE02,Western Europe,United Kingdom,North Portsea Island Coastal Flood and Erosion Scheme,Structural grey,Construction,13.8,GBP,0.017526,Defra FCERM capital programme,S11,"Allocation announced for 2024/25; protects 1,081 homes"
+project,WE03,Western Europe,Netherlands,National Delta Programme (2015-2050),Structural grey,Construction,41000,EUR,44.28,Delta Fund (central government) + water authorities,S12,EUR 41bn +/- 9bn; Delta Fund availability EUR 27.4bn
+project,WE04,Western Europe,Netherlands,Sand Motor Delfland mega-nourishment,Nature-based,Operational,70,EUR,0.0756,Rijkswaterstaat + Province of South Holland,S13,EUR 70m pilot completed; monitored to 2026+
+project,WE05,Western Europe,Netherlands,Afsluitdijk flood-defence upgrade PPP,Structural grey,Construction,325,EUR,0.351,Project-finance SPV; EIB finances 80% of investment cost,S14,32 km dike upgrade; EIB adaptation-finance case
+project,WE06,Western Europe,Italy,"MOSE mobile barrier system, Venice lagoon",Structural grey,Operational,4700,EUR,5.076,Italian state + EIB loan up to EUR 1.5bn,S15,EIB project-sheet total cost; other public sources put whole programme near EUR 7bn
+project,WE07,Western Europe,Netherlands,EIB-NWB flood protection on-lending facility,Structural grey,Construction,400,EUR,0.432,EIB EUR 200m + NWB Bank EUR 200m,S16,On-lent to Dutch water authorities 2024-2026
+project,WE08,Western Europe,Germany,Emscher-Lippe climate adaptation and flood safety,Hybrid,Construction,1000,EUR,1.08,EIB EUR 500m + EGLV own resources,S17,2025-2029 investment programme
+project,SEA01,South-East Asia,Indonesia,Java Giant Sea Wall / NCICD,Structural grey,Feasibility,80000,USD,80.0,Sovereign budget; central and provincial cost sharing,S18,500 km Banten-Gresik concept; estimate from Indonesian Cabinet Secretariat
+project,SEA02,South-East Asia,Indonesia,Jakarta Bay first-phase coastal defence,Structural grey,Feasibility,10000,USD,10.0,Central government + Jakarta provincial government,S18,Official indicative range USD 8-10bn over 8 years
+project,SEA03,South-East Asia,Indonesia,Mangroves for Coastal Resilience Project (M4CR),Nature-based,Construction,419,USD,0.419,IBRD USD 400m + grants USD 19m,S19,Original approval; restructured envelope USD 190m in 2025
+project,SEA04,South-East Asia,Viet Nam,Mekong Delta Climate Resilience and Integrated Transformation (MERIT),Hybrid,Feasibility,450,USD,0.45,IBRD USD 350m + government counterpart USD 100m,S20,PID estimates USD 450-600m
+project,SEA05,South-East Asia,Viet Nam,Mekong Delta Integrated Climate Resilience (ICRSL),Hybrid,Operational,387,USD,0.387,IDA USD 310m + GEF grant + counterpart,S21,Coastal peninsula component USD 102.55m
+project,SEA06,South-East Asia,Viet Nam,Can Tho Urban Development and Resilience Project,Structural grey,Operational,260,USD,0.26,IBRD USD 250m + Switzerland USD 10m grant,S22,Flood-defence system completed 2024
+project,SEA07,South-East Asia,Viet Nam,FP013 - vulnerable coastal communities and mangroves,Nature-based,Operational,40.5,USD,0.0405,GCF grant USD 29.523m + co-financing,S23,"4,000 ha mangrove planting/rehabilitation"
+project,SEA08,South-East Asia,Philippines,Pasig-Marikina River Channel Improvement Phase IV (II),Structural grey,Construction,45759,JPY,0.306585,JICA ODA loan JPY 45.759bn,S24,bn JPY units; 0.65% loan interest
+project,SEA09,South-East Asia,Philippines,Cavite Industrial Area Flood Risk Management Project (II),Structural grey,Feasibility,59083,JPY,0.395856,JICA ODA loan JPY 14.483bn of JPY 59.083bn total,S25,Diversion and drainage channels
+project,SEA10,South-East Asia,Philippines,Climate Change Action Program Subprogram 2,Hybrid,Construction,35000,JPY,0.2345,"JICA JPY 35bn; co-financing ADB USD 500m, AFD USD 270m",S24,Program loan; resilience planning and investments
+project,SEA11,South-East Asia,Philippines,Integrated Flood Resilience and Adaptation Project,Hybrid,Construction,408.08,USD,0.40808,ADB USD 303.24m + government USD 104.84m,S26,Approved 2023; river basins with rising sea levels
+project,SEA12,South-East Asia,Thailand,Gulf of Thailand marine and coastal resilience (NAP Marine),Nature-based,Operational,3.0,USD,0.003,GCF readiness grant via UNDP,S27,Completed 2024; four coastal provinces
+project,SEA13,South-East Asia,Philippines,Operational Plan for the Manila Bay Coastal Strategy,Hybrid,Feasibility,19001.4,PHP,0.342025,"National agencies, user fees and proposed Manila Bay Fund",S28,PHP bn estimate grand total; JICA-supported plan
+project,SA01,South America,Brazil,Sustaining Healthy Coastal and Marine Ecosystems Project,Nature-based,Feasibility,14.48,USD,0.01448,GEF grant USD 14.48m + USD 86.5m co-financing,S29,Marine protected areas; coastal resilience benefits
+project,SA02,South America,Brazil,Rio de Janeiro Adjustment and Sustainable Development DPL,Hybrid,Construction,135.238245,USD,0.135238,IBRD loan with federal guarantee,S30,Includes coastal risk management reforms and green infrastructure
+project,SA03,South America,Brazil,Climate Fund - resilient and sustainable urban development window,Hybrid,Construction,10400,BRL,2.08,Federal Climate Fund via BNDES,S31,BRL bn contract signed 2024; urban resilience eligible
+project,SA04,South America,Brazil,"Reinvented Bay programme, Guanabara Bay",Hybrid,Feasibility,3000,BRL,0.6,State and municipal public budgets,S32,BRL 3bn over 20 priority actions (OECD 2024)
+project,SA05,South America,Colombia,Adding Value to Mangroves Conservation in Coastal-City Systems,Nature-based,Construction,2.96,USD,0.00296,IDB grant USD 2.5m + counterpart USD 0.46m,S33,UK Blue Carbon Fund financing
+project,SA06,South America,Colombia,"Water, Sanitation and Sewerage Program for Cartagena de Indias",Structural grey,Feasibility,43.73,USD,0.04373,IDB loan USD 39.16m + local funds,S34,Objective includes reducing flood vulnerability
+project,SA07,South America,Chile / Ecuador,"Reducing flood risk in coastal cities (Antofagasta, Taltal, Esmeraldas)",Hybrid,Operational,13.9104,USD,0.01391,Adaptation Fund grant via CAF,S35,Completed disbursement of approved grant
+project,SA08,South America,Ecuador,"FP235 Mangroves for climate - public, private and community partnerships",Nature-based,Construction,45.9,USD,0.0459,GCF grant USD 36.4m + co-financing,S36,Includes shrimp aquaculture results-based payments
+project,EA01,East Africa,Kenya,Coastal Region Water Security and Climate Resilience (Mwache Dam),Structural grey,Construction,490.8,USD,0.4908,IDA credits USD 455m + Government of Kenya,S37,Total operation cost after AF2; closing 2027
+project,EA02,East Africa,Kenya,Nature 4 Lamu - nature-based port and coastal corridor,Nature-based,Feasibility,0.0,USD,0.0,UNEP NBS Innovation Accelerator grant (amount not disclosed),S38,Cost not disclosed; model input set to zero
+project,EA03,East Africa,Tanzania,Dar es Salaam Metropolitan Development Project Phase 2,Hybrid,Construction,385,USD,0.385,IDA credit USD 385m + Netherlands EUR 50m,S39,Includes US$4m coastal/riparian landscapes
+project,EA04,East Africa,Tanzania,Scaling-up Sustainable Marine Fisheries and Aquaculture (TASFAM),Nature-based,Feasibility,117,USD,0.117,IDA USD 112m + counterpart,S40,All coastal districts except Temeke
+project,EA05,East Africa,Mozambique,Cyclone Idai and Kenneth Recovery - Beira coastal protection,Hybrid,Construction,210,USD,0.21,IDA grant USD 130m + Netherlands DRIVE USD 60m,S41,Coastal protection needs estimated USD 90.9m
+project,EA06,East Africa,Mozambique,Mozambique Cities and Climate Change Project,Structural grey,Operational,122.52,USD,0.12252,IDA credit + SCF-PPCR grants,S42,Actual cost at closing; coastal works in Beira and Nacala
+project,EA07,East Africa,Western Indian Ocean,FP122 Blue Action Fund - ecosystem-based adaptation,Nature-based,Construction,60.8,USD,0.0608,GCF funding + Blue Action Fund co-financing,S43,Includes Tanzania Pemba Channel sub-project
+project,EA08,East Africa,Eastern and Southern Africa,FP205 Infrastructure Climate Resilient Fund,Hybrid,Construction,765,USD,0.765,GCF junior equity USD 240m + private capital,S44,Regional fund with East African eligible investments
+project,EA09,East Africa,Somalia,Sustainable Fisheries Development Project - Badmaal,Nature-based,Construction,55,USD,0.055,IDA USD 50m + PROBLUE USD 5m,S45,FY24 co-financed operation
+project,EA10,East Africa,Mauritius / Seychelles,Coral reef restoration for a changing climate future,Nature-based,Construction,10,USD,0.01,Adaptation Fund grant USD 9.13m via UNDP,S46,Six-year project 2020-2026
+project,EA11,East Africa,Kenya,"Nature-based solutions for coastal resilience, Mombasa",Nature-based,Feasibility,0.2,USD,0.0002,World Bank PROBLUE activity grant,S45,USD 200k technical assistance activity
+model_input,ANNUAL_ADAPTATION_NEED_USD_BN,,,387.0,,,,,,,"S50,S51",UNEP AGR2024 NDC/NAP-based need to 2030
+model_input,COASTAL_SHARE,,,0.25,,,,,,,analyst,share of adaptation needs allocated to coastal infrastructure
+model_input,HORIZON_YEARS,,,5,,,,,,,analyst,2024-2028 window
+model_input,PRIVATE_TARGET_SHARE,,,0.4,,,,,,,analyst,target private contribution to gap
+model_input,REGION_WEIGHT_North America,North America,,0.22,,,,,,,analyst,regional share of global coastal adaptation need
+model_input,REGION_WEIGHT_Western Europe,Western Europe,,0.13,,,,,,,analyst,regional share of global coastal adaptation need
+model_input,REGION_WEIGHT_South-East Asia,South-East Asia,,0.38,,,,,,,analyst,regional share of global coastal adaptation need
+model_input,REGION_WEIGHT_South America,South America,,0.1,,,,,,,analyst,regional share of global coastal adaptation need
+model_input,REGION_WEIGHT_East Africa,East Africa,,0.17,,,,,,,analyst,regional share of global coastal adaptation need
+model_input,STAGE_WEIGHT_Construction,,,0.8,,,,,,,analyst,share of disclosed cost mobilisable in 2024-2028
+model_input,STAGE_WEIGHT_Feasibility,,,0.4,,,,,,,analyst,share of disclosed cost mobilisable in 2024-2028
+model_input,STAGE_WEIGHT_Operational,,,0.1,,,,,,,analyst,share of disclosed cost mobilisable in 2024-2028
+model_output,GAP_North America,North America,,58.9833,,,,,,,analyst,need minus stage-weighted disclosed pipeline
+model_output,GAP_Western Europe,Western Europe,,8.9847,,,,,,,analyst,need minus stage-weighted disclosed pipeline
+model_output,GAP_South-East Asia,South-East Asia,,146.1863,,,,,,,analyst,need minus stage-weighted disclosed pipeline
+model_output,GAP_South America,South America,,46.299,,,,,,,analyst,need minus stage-weighted disclosed pipeline
+model_output,GAP_East Africa,East Africa,,80.5971,,,,,,,analyst,need minus stage-weighted disclosed pipeline
+source,S01,,,NYC East Side Coastal Resiliency - Project Background,,,,,,,2022,https://www.nyc.gov/site/escr/about/project-background.page | NYC Government
+source,S02,,,2023 Coastal Master Plan Executive Summary,,,,,,,2023,https://coastal.la.gov/wp-content/uploads/2023/05/230418_CPRA_Executive-Summary_final.pdf | Louisiana CPRA
+source,S03,,,Miami Forever Bond - project categories and allocations,,,,,,,2024,https://www.miami.gov/My-Government/Departments/Office-of-Capital-Improvements/Miami-Forever-Bond | City of Miami
+source,S04,,,Miami Beach approves sea-level-rise adaptation strategy,,,,,,,2025,https://www.miamibeachfl.gov/miami-beach-approves-sea-level-rise-adaptation-strategy/ | City of Miami Beach
+source,S05,,,Port of San Francisco - third bond issuance information (WRP funding table),,,,,,,2024,https://www.sfport.com/media/10111/download?inline= | Port of San Francisco
+source,S05b,,,Draft Plan to Build City Flood Defenses - press release,,,,,,,2024,https://www.sfport.com/media/9406/download?inline | Port of San Francisco / USACE
+source,S06,,,South San Francisco Bay Shoreline Project - staff recommendation,,,,,,,2024,http://scc.ca.gov/webmaster/ftp/pdf/sccbb/2024/2409/20240905Board3E_ShorelineProject.pdf | California State Coastal Conservancy
+source,S07,,,Canada invests in climate adaptation in British Columbia (Port of Vancouver),,,,,,,2024,https://www.canada.ca/en/natural-resources-canada/news/2024/11/canada-invests-in-climate-change-adaptation-to-keep-communities-safe-in-british-columbia-and-across-canada.html | Natural Resources Canada
+source,S08,,,"Adaptation, resilience and disaster mitigation program (ARDM)",,,,,,,2024,https://www2.gov.bc.ca/gov/content/safety/emergency-management/local-emergency-programs/financial/ardmp | Government of British Columbia
+source,S09,,,Climate-Resilient Coastal Communities Program - project table,,,,,,,2024,https://prod-natural-resources.azure.cloud.nrcan-rncan.gc.ca/climate-change/climate-resilient-coastal-communities-program | Natural Resources Canada
+source,S10,,,Funding Thames Estuary 2100: costs and investment,,,,,,,2023,https://www.gov.uk/guidance/funding-thames-estuary-2100-costs-and-investment | Defra / Environment Agency
+source,S11,,,"Government to build over 1,000 flood schemes (scheme allocations)",,,,,,,2024,https://www.gov.uk/government/news/government-to-build-over-1000-flood-schemes-across-the-country | UK Government / Environment Agency
+source,S12,,,National Delta Programme 2024 - Now for the future,,,,,,,2023,https://english.deltaprogramma.nl/site/binaries/site-content/collections/documents/2023/09/19/delta-programme-2024-english/DP2024+ENG.pdf | Dutch Delta Programme
+source,S13,,,Sand Motor Delfland case study (cost and funders),,,,,,,2024,https://climate-adapt.eea.europa.eu/en/metadata/case-studies/sand-motor-2013-building-with-nature-solution-to-improve-coastal-protection-along-delfland-coast-the-netherlands | EEA Climate-ADAPT
+source,S14,,,EIB Adaptation Days - Netherlands Flood Defence PPP (Afsluitdijk),,,,,,,2024,https://www.eib.org/files/events/2024-04-24-eib-adaptation-days-afternoon-day-1.pdf | European Investment Bank
+source,S15,,,Salvaguardia Venezia - Sistema MOSE project sheet,,,,,,,2024,https://www.eib.org/en/projects/all/20080191 | European Investment Bank
+source,S16,,,EIB and NWB Bank improve flood protection in the Netherlands,,,,,,,2024,https://www.eib.org/en/press/all/2024-070-eib-and-nwb-bank-join-forces-to-improve-flood-protection-and-surface-water-quality-in-the-netherlands | European Investment Bank
+source,S17,,,Climate adaptation and flood safety Emscher-Lippe,,,,,,,2024,https://www.eib.org/en/projects/all/20240422 | European Investment Bank
+source,S18,,,President reaffirms commitment to Java Giant Sea Wall,,,,,,,2025,https://setkab.go.id/en/president-prabowo-reiterates-commitment-to-launch-java-sea-wall-project/ | Cabinet Secretariat of Indonesia
+source,S19,,,Indonesia Mangroves for Coastal Resilience Project PAD / restructuring,,,,,,,2022,https://documents1.worldbank.org/curated/en/793041653404341879/pdf/Indonesia-Mangroves-for-Coastal-Resilience-Project.pdf | World Bank
+source,S20,,,Mekong Delta Climate Resilience and Integrated Transformation Project (PID),,,,,,,2023,https://documents1.worldbank.org/curated/en/099155012222212528/pdf/P17957200583720f0ab5b03b429f5e18a7.pdf | World Bank
+source,S21,,,Mekong Delta Integrated Climate Resilience Project - ISR,,,,,,,2024,https://documents1.worldbank.org/curated/en/099031124044031545/pdf/P15354416d74d80de185de1cac39bcf2a76.pdf | World Bank
+source,S22,,,New infrastructure protects Viet Nam's Mekong Delta city,,,,,,,2025,https://www.worldbank.org/en/news/feature/2025/08/12/new-infrastructure-protects-viet-nam-s-mekong-delta-city-from-chronic-floods | World Bank
+source,S23,,,FP013 - resilience of vulnerable coastal communities in Viet Nam,,,,,,,2016,https://www.greenclimate.fund/portfolio/projects/fp013 | Green Climate Fund
+source,S24,,,JICA signs ODA loan agreements with the Philippines,,,,,,,2024,https://www.jica.go.jp/english/information/press/2024/1565573_52276.html | JICA
+source,S25,,,Ex-ante evaluation: Cavite Industrial Area Flood Risk Management Project (II),,,,,,,2024,https://www.jica.go.jp/english/information/press/2024/__icsFiles/afieldfile/2025/03/26/jizenCaviteE.pdf | JICA
+source,S26,,,Integrated Flood Resilience and Adaptation Project (Philippines),,,,,,,2023,https://www.adb.org/node/430586/printable/print | Asian Development Bank
+source,S27,,,Thailand launches GCF-financed marine and coastal resilience project,,,,,,,2021,https://reliefweb.int/report/thailand/royal-thai-government-launches-undp-support-new-climate-change-adaptation-project | UNDP / ReliefWeb
+source,S28,,,Operational Plan for the Manila Bay Coastal Strategy,,,,,,,2024,https://openjicareport.jica.go.jp/pdf/11948882_32.pdf | JICA / Philippines
+source,S29,,,Brazil Sustaining Healthy Coastal and Marine Ecosystems Project (PID),,,,,,,2024,https://www.thegef.org/sites/default/files/web-documents/10190_BD_Brazil_WB_PID.pdf | GEF / World Bank
+source,S30,,,Rio de Janeiro Adjustment and Sustainable Development Policy Loan,,,,,,,2022,https://documents1.worldbank.org/curated/en/935141655323619290/pdf/Brazil-Rio-de-Janeiro-Adjustment-and-Sustainable-Development-Policy-Loan.pdf | World Bank
+source,S31,,,Federal government signs BRL 10.4 billion Climate Fund contract,,,,,,,2024,https://www.gov.br/planalto/en/latest-news/2024/04/federal-government-signs-contract-for-brl-10-4-billion-from-the-climate-fund | Presidency of Brazil
+source,S32,,,The Blue Economy in the Metropolitan Region of Rio de Janeiro,,,,,,,2024,https://www.oecd-ilibrary.org/content/dam/oecd/en/publications/reports/2024/10/the-blue-economy-in-the-metropolitan-region-of-rio-de-janeiro-brazil_be1e1d5b/bea2dd94-en.pdf | OECD
+source,S33,,,Adding Value to Mangroves Conservation in Coastal-City Systems (CO-G1029),,,,,,,2021,https://www.iadb.org/en/project/CO-G1029 | IDB
+source,S34,,,"Water, Sanitation and Sewerage Program for Cartagena de Indias (CO-L1316)",,,,,,,2025,https://ewsdata.rightsindevelopment.org/temp/tmpLMo05z/IADB-CO-L1316.pdf | IDB / EWS
+source,S35,,,"Reducing climate vulnerability and flood risk in coastal cities (Chile, Ecuador)",,,,,,,2024,https://www.adaptation-fund.org/project/chile-ecuador-reducing-climate-vulnerability-flood-risk-coastal-urban-semi-urban-areas-cities-latin-america/ | Adaptation Fund
+source,S36,,,FP235 Mangroves for climate - Ecuador,,,,,,,2024,https://www.greenclimate.fund/portfolio/projects/fp235 | Green Climate Fund
+source,S37,,,Kenya Coastal Region Water Security and Climate Resilience Project - AF2,,,,,,,2026,https://documents1.worldbank.org/curated/en/099030326103538769/pdf/BOSIB-82d2fc3c-bc2d-4c23-a172-cd68badfb5a8.pdf | World Bank
+source,S38,,,Nature-based Solutions Innovation Accelerator - Nature 4 Lamu,,,,,,,2024,https://www.unep.org/en/what-we-do/climate-action/climate-finance/nature-based-solutions-innovation-accelerator-nbs-ia | UNEP
+source,S39,,,Dar es Salaam Metropolitan Development Project Phase 2 - restructuring,,,,,,,2024,https://documents1.worldbank.org/curated/en/099121024150589762/pdf/P180298165d2030401acf415ce34a108d16.pdf | World Bank
+source,S40,,,Tanzania Scaling-up Sustainable Marine Fisheries and Aquaculture (PID),,,,,,,2025,https://www.gtai.de/resource/blob/1867276/a28ac8aecb82f537b3c85b1426bd2a14/PRO202502071867258.pdf | World Bank
+source,S41,,,Mozambique Cyclone Idai and Kenneth Emergency Recovery Project,,,,,,,2019,https://documents1.worldbank.org/curated/en/763461570154496796/pdf/Mozambique-Cyclone-Idai-and-Kenneth-Emergency-Recovery-and-Resilience-Project.pdf | World Bank
+source,S42,,,Mozambique Cities and Climate Change Project - ICR,,,,,,,2021,https://documents1.worldbank.org/curated/en/401241630075790853/txt/Mozambique-MZ-Cities-Climate-Change.txt | World Bank
+source,S43,,,FP122 Blue Action Fund - Ecosystem Based Adaptation Western Indian Ocean,,,,,,,2024,https://www.greenclimate.fund/portfolio/projects/fp122 | Green Climate Fund
+source,S44,,,FP205 Infrastructure Climate Resilient Fund,,,,,,,2024,https://www.greenclimate.fund/portfolio/projects/fp205 | Green Climate Fund
+source,S45,,,PROBLUE Annual Report 2024 (coastal resilience operations),,,,,,,2024,https://documents1.worldbank.org/curated/en/099605202142527732/pdf/IDU11cc89a6618598148d318cf41a696ab0c964e.pdf | World Bank
+source,S46,,,"Restoring marine ecosystem services - coral reefs (Mauritius, Seychelles)",,,,,,,2024,https://www.adaptation-undp.org/projects/mauritius-seychelles-marine-af | Adaptation Fund / UNDP
+source,S48,,,Decision 1/CMA.5 - first global stocktake (adaptation targets),,,,,,,2023,https://unfccc.int/sites/default/files/resource/cma2023_16a01E.pdf | UNFCCC
+source,S49,,,Global goal on adaptation - draft framework text,,,,,,,2023,https://unfccc.int/sites/default/files/resource/Global_goal_on_adaptation_1.pdf | UNFCCC
+source,S50,,,Adaptation Gap Report 2024,,,,,,,2024,https://www.unep.org/en/publications/report/adaptation-gap-report-2024 | UNEP
+source,S51,,,Adaptation Gap Report 2024 - Executive Summary,,,,,,,2024,https://wedocs.unep.org/bitstream/handle/20.500.11822/46534/AGR2024_ESEN.pdf?sequence=3 | UNEP
+source,S52,,,Global Landscape of Climate Finance 2023,,,,,,,2023,https://www.climatepolicyinitiative.org/publication/global-landscape-of-climate-finance-2023/ | Climate Policy Initiative
+source,S53,,,Tracking and Mobilizing Private Sector Climate Adaptation Finance,,,,,,,2024,https://www.climatepolicyinitiative.org/wp-content/uploads/2024/09/Tracking-and-Mobilizing-Private-Sector-Climate-Adaptation-Finance-2024.pdf | Climate Policy Initiative
+source,S54,,,Lab launches six new climate finance instruments,,,,,,,2023,https://www.climatepolicyinitiative.org/press-release/lab-endorsement-2023/ | Climate Policy Initiative
+source,S55,,,"IPCC AR6 WG1 Chapter 9 - Ocean, Cryosphere and Sea Level Change",,,,,,,2021,https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-9/ | IPCC
+source,S56,,,CCRIF SPC Annual Report 2024-2025,,,,,,,2025,https://www.ccrif.org/publications/annual-report/ccrif-spc-annual-report-2024-2025 | CCRIF SPC
+source,S57,,,CCRIF parametric insurance facility presentation (payout history),,,,,,,2025,https://www.ccrif.org/sites/default/files/2025-members-workshop-tt/materials/Presentation%20on%20CCRIF%20-%20February%202025.pdf | CCRIF SPC
+source,S58,,,World Bank issues USD 420m catastrophe bonds for Mexico,,,,,,,2024,https://www.worldbank.org/en/news/press-release/2024/04/17/world-bank-issues-420-million-in-catastrophe-bonds-for-renewed-disaster-risk-protection-for-mexico | World Bank
+source,S59,,,World Bank issues USD 175m cat bond for Mexico Pacific hurricane risk,,,,,,,2024,https://www.worldbank.org/en/news/press-release/2024/05/15/world-bank-issues-175-million-in-catastrophe-bond-for-mexico-s-pacific-hurricane-risk | World Bank
+source,S60,,,Q4 2024 catastrophe bond and ILS market report,,,,,,,2025,https://www.artemis.bm/wp-content/uploads/2025/01/catastrophe-bond-ils-market-report-q4-2024.pdf | Artemis
+source,S61,,,The Role of Insurance in Coastal Adaptation - workshop findings,,,,,,,2023,https://esg.wharton.upenn.edu/wp-content/uploads/2023/07/The-Role-of-Insurance-in-Coastal-Adaptation-Workshop-Findings.pdf | Wharton Risk Center
+source,S62,,,Quantifying flood risk reduction of coastal nature-based solutions - insurance implications,,,,,,,2025,https://onlinelibrary.wiley.com/doi/10.1111/jfr3.70141 | Journal of Flood Risk Management
+source,S63,,,Why investing in coastal resilience secures sustainable growth (ADB estimates),,,,,,,2024,http://seads.adb.org/articles/why-investing-coastal-resilience-secures-sustainable-growth | Asian Development Bank
+source,S64,,,Green Infrastructure Investment Opportunities: Thailand 2021,,,,,,,2021,https://www.adb.org/sites/default/files/publication/767486/green-infrastructure-investment-thailand-2021.pdf | Asian Development Bank
+source,S65,,,Decision on national adaptation plans (COP30),,,,,,,2025,https://unfccc.int/sites/default/files/resource/cop30_6c_NAPs_auv.pdf | UNFCCC
+source,S66,,,Kenya National Adaptation Plan 2015-2030,,,,,,,2016,https://land.igad.int/index.php/documents-1/countries/kenya/rural-development-3/796-kenya-national-adaptation-plan-2015-2030-enhanced-climate-resilience-towards-the-attainment-of-vision-2030-and-beyond/file | Government of Kenya
+source,S67,,,Adaptation Gap Report 2026 (executive summary),,,,,,,2026,https://wedocs.unep.org/server/api/core/bitstreams/7120ac6a-fdea-4aea-babe-9f08ad2a9642/content | UNEP
+source,S68,,,Report of the Green Climate Fund to the COP - addendum (portfolio table),,,,,,,2024,https://unfccc.int/sites/default/files/resource/cp2024_03a01_adv.pdf | UNFCCC / GCF
+source,S69,,,Mexico MultiCat Bond case study,,,,,,,2018,https://openknowledge.worldbank.org/server/api/core/bitstreams/42f4a9ed-6f3d-5bbb-bb5b-e5c2cc6703ae/content | World Bank
+source,S70,,,Climate risk insurance and sea-level index concepts (PolySure),,,,,,,2020,https://www.munichre-foundation.org/content/dam/munichre/foundation/publications/university-projects/20200406_GCM_Eberswalde_ClimateRiskInsurance.pdf/_jcr_content/renditions/original./20200406_GCM_Eberswalde_ClimateRiskInsurance.pdf | Munich Re Foundation
+source,S71,,,Adaptation Committee - outcomes of GST and GGA,,,,,,,2024,https://unfccc.int/sites/default/files/resource/AC25_5_INFO_Collaboration%20and%20UAE%20mandates_01032024.pdf | UNFCCC
+source,S72,,,Global Landscape of Climate Finance 2025 - summary handout,,,,,,,2025,https://www.climatepolicyinitiative.org/wp-content/uploads/2025/06/Global-Landscape-of-Climate-Finance-2025-Summary-Handout.pdf | Climate Policy Initiative
