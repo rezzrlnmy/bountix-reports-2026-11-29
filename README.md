@@ -26,3 +26,15 @@ Public deliverables for Bountix orders accepted 2026-11-29.
 Supporting data: [satellite heat-map dataset](satellite_heatmap_dataset.csv), [heat-map reproduction script](reproduce_heatmap.py), [packaging dataset](bountix_packaging_dataset.csv), [digital-nomad brand table](bountix_batch2_cmx216mr700w7kc2py89zhwfe.xlsx), [meal-kit references](bountix_batch2_cmx216kqn00w3kc2pjjktbxku.bib), [social-commerce sources](bountix_batch2_cmx216gkx00vvkc2pnqos3d6j_sources.xlsx), [pet-care consolidation DOCX](bountix_batch2_cmx216edd00vrkc2pqboakwkx.docx), [subscription brand pricing CSV](bountix_batch2_cmx1wvhl600szkc2pndpadrv2_brands_pricing.csv).
 
 Slide decks: [social-commerce](bountix_batch2_cmx216gkx00vvkc2pnqos3d6j_deck.pdf), [subscription boxes](bountix_batch2_cmx1wvhl600szkc2pndpadrv2_deck.pdf), [short-form video](bountix_batch2_cmx1qg2xz00p2kc2p2mvxqjh6_deck.pdf), [pet nutrition/telehealth](bountix_batch2_cmx1qg0ng00oykc2pgizyon8e_deck.pdf).
+
+
+## 2026-11-29 batch 3 (research reports)
+
+| Order ID | Bounty ID | Report |
+| --- | --- | --- |
+| cmx27no7k011ikc2pbp59l3x1 | cmx27lkj4010ukc2pxkme1gep | [Digital health literacy in LMICs 2020-2025](bountix_cmx27lkj4010ukc2pxkme1gep.pdf) |
+| cmx27no6u011gkc2pghudz7y8 | cmx27lmmd010ykc2p5blmxm92 | [Corporate ESG disclosure & investor response](bountix_cmx27lmmd010ykc2p5blmxm92.pdf) |
+| cmx27no62011ekc2p33u41gqs | cmx27lon90112kc2p182e5sjg | [Digital-twin workforce upskilling 2024-2027](bountix_cmx27lon90112kc2p182e5sjg.pdf) |
+| cmx27no5a011ckc2pxi5cj9nc | cmx27lqpz0116kc2p04mgtmu8 | [Consumer trust in AI product reviews](bountix_cmx27lqpz0116kc2p04mgtmu8.pdf) |
+
+Companion files: [digital health literacy DOCX](bountix_cmx27lkj4010ukc2pxkme1gep.docx), [ESG DOCX](bountix_cmx27lmmd010ykc2p5blmxm92.docx), [digital-twin DOCX](bountix_cmx27lon90112kc2p182e5sjg.docx), [digital-twin exec brief](bountix_cmx27lon90112kc2p182e5sjg_exec_brief.pdf), [AI reviews DOCX](bountix_cmx27lqpz0116kc2p04mgtmu8.docx), [AI reviews infographic](bountix_cmx27lqpz0116kc2p04mgtmu8_infographic.pdf).

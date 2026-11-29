@@ -1,0 +1,17 @@
+{
+  "main_pdf_pages": 15,
+  "infographic_pages": 1,
+  "surveys_cited_with_disclosure": 11,
+  "verified": true,
+  "sections_checked": [
+    "trust-perception framework",
+    "platform-policy comparison",
+    "conversion",
+    "returns",
+    "forward-risk",
+    "methodology",
+    "analyst estimate / directional, not confirmed"
+  ],
+  "docx_paragraphs": 94,
+  "docx_tables": 13
+}

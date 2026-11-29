@@ -1,0 +1,197 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://www.deloitte.com/us/en/insights/industry/manufacturing-industrial-products/supporting-us-manufacturing-growth-amid-workforce-challenges.html",
+      "title": "",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": 2,
+      "url": "https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2025.pdf",
+      "title": "",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": 3,
+      "url": "https://reports.weforum.org/docs/WEF_Putting_Talent_at_the_Centre_An_Evolving_Imperative_for_Manufacturing_2025.pdf",
+      "title": "",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": 4,
+      "url": "https://www.semiconductors.org/wp-content/uploads/2024/04/SIA-Workforce-Policy-Blueprint-4_8_24.pdf",
+      "title": "",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": 5,
+      "url": "https://iot-analytics.com/digital-twin-market-analyzing-growth-emerging-trends",
+      "title": "",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": 6,
+      "url": "https://openknowledge.worldbank.org/entities/publication/77a74b0e-7030-5e69-bd90-49a94f244671",
+      "title": "",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": 7,
+      "url": "https://www.mdpi.com/2227-7102/12/11/769/pdf",
+      "title": "",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": 8,
+      "url": "https://onlinelibrary.wiley.com/doi/pdf/10.1111/jcal.12874",
+      "title": "",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": 9,
+      "url": "https://hal.science/hal-04674148/file/1-s2.0-S0360131524001386-main.pdf",
+      "title": "",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": 10,
+      "url": "https://www.rtinsights.com/wp-content/uploads/2024/07/wp-rapid-factory-transformation-for-automotive-compressed.pdf",
+      "title": "",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": 11,
+      "url": "https://www.nvidia.com/en-us/case-studies/schaeffler",
+      "title": "",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": 12,
+      "url": "https://www.ptc.com/en/case-studies/volvo-group-digital-thread",
+      "title": "",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": 13,
+      "url": "https://investor.ptc.com/resources/news/news-details/2019/GlobalFoundries-Transforms-Training-and-New-Technician-Skill-Adoption-with-PTCs-Vuforia-Augmented-Reality-Solutions/default.aspx",
+      "title": "",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": 14,
+      "url": "https://www.corys.com/en/simulation-is-irreplaceable-for-training-on-new-processes",
+      "title": "",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": 15,
+      "url": "https://purdue.edu/newsroom/2024/Q1/purdue-dassault-systemes-partnership-strives-to-improve-accelerate-and-transform-semiconductor-workforce-development",
+      "title": "",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": 16,
+      "url": "https://www.3ds.com/products/delmia/virtual-twin-manufacturing",
+      "title": "",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": 17,
+      "url": "https://www.mathworks.com/discovery/digital-twin.html",
+      "title": "",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": 18,
+      "url": "https://ansys.synopsys.com/training-center",
+      "title": "",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": 19,
+      "url": "https://www.ptc.com/en/products/vuforia/vuforia-studio",
+      "title": "",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": 20,
+      "url": "https://resources.nvidia.com/en-us-industrial-sector-resources/omniverse-digital-twins-taiwan",
+      "title": "",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": 21,
+      "url": "https://www.niimbl.org/wp-content/uploads/2024/01/Downloads/NIIMBL_2023_Project_Highlights_Modularized_PAT_Online.pdf",
+      "title": "",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": 22,
+      "url": "https://arxiv.org/pdf/2504.00286",
+      "title": "",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": 23,
+      "url": "https://www.capgemini.com/ca-en/insights/expert-perspectives/how-to-accelerate-ev-battery-manufacturing-in-gigafactories",
+      "title": "",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": 24,
+      "url": "https://blog.siemens.com/2024/06/validating-and-optimizing-battery-manufacturing-production-lines-to-maximize-scale-up-readiness",
+      "title": "",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": 25,
+      "url": "https://www.edb.gov.sg/en/news-and-insights/regenerative-manufacturing-unlocking-growth-in-southeast-asia-through-design-and-ai",
+      "title": "",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": 26,
+      "url": "https://investor.nvidia.com/news/press-release-details/2025/Siemens-and-NVIDIA-Expand-Partnership-to-Accelerate-AI-Capabilities-in-Manufacturing/default.aspx",
+      "title": "",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": 27,
+      "url": "https://www.mdpi.com/2079-8954/13/2/120",
+      "title": "",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": 28,
+      "url": "https://www.scitepress.org/Papers/2024/127570/127570.pdf",
+      "title": "",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": 29,
+      "url": "https://www.deloitte.com/us/en/insights/industry/aerospace-defense/aerospace-and-defense-industry-outlook/2024.html",
+      "title": "",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": 30,
+      "url": "https://www.aia-aerospace.org/wp-content/uploads/On-the-Horizon-AIA-PwC-Spring-24-Workforce-Study.pdf",
+      "title": "",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": 31,
+      "url": "https://publica.fraunhofer.de/bitstreams/b4d7f7d9-d274-4fc8-849c-520b913a9e85/download",
+      "title": "",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": 32,
+      "url": "https://www.grandviewresearch.com/industry-analysis/digital-twin-market",
+      "title": "",
+      "accessed": "2026-11-29"
+    }
+  ]
+}
