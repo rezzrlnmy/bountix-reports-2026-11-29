@@ -38,3 +38,16 @@ Slide decks: [social-commerce](bountix_batch2_cmx216gkx00vvkc2pnqos3d6j_deck.pdf
 | cmx27no5a011ckc2pxi5cj9nc | cmx27lqpz0116kc2p04mgtmu8 | [Consumer trust in AI product reviews](bountix_cmx27lqpz0116kc2p04mgtmu8.pdf) |
 
 Companion files: [digital health literacy DOCX](bountix_cmx27lkj4010ukc2pxkme1gep.docx), [ESG DOCX](bountix_cmx27lmmd010ykc2p5blmxm92.docx), [digital-twin DOCX](bountix_cmx27lon90112kc2p182e5sjg.docx), [digital-twin exec brief](bountix_cmx27lon90112kc2p182e5sjg_exec_brief.pdf), [AI reviews DOCX](bountix_cmx27lqpz0116kc2p04mgtmu8.docx), [AI reviews infographic](bountix_cmx27lqpz0116kc2p04mgtmu8_infographic.pdf).
+
+
+## 2026-11-29 batch 4 (research reports)
+
+| Order ID | Bounty ID | Report |
+| --- | --- | --- |
+| cmx29styf0138kc2pv1et63nc | cmx29qul3012fkc2pzfb7ajt4 | [Solid-state battery manufacturing readiness 2025-2030](bountix_cmx29qul3012fkc2pzfb7ajt4.pdf) |
+| cmx29stxp0136kc2pl2m7m7w3 | cmx29qwu6012jkc2psrhw1ut2 | [Patient-reported outcomes in digital mental-health](bountix_cmx29qwu6012jkc2psrhw1ut2.pdf) |
+| cmx29stwv0134kc2p96rk6rqe | cmx29qz2c012nkc2prjwnvfxd | [CCUS project economics & policy incentives 2024-2028](bountix_cmx29qz2c012nkc2prjwnvfxd.pdf) |
+| cmx29stw30132kc2pdk5sl78p | cmx29r17o012rkc2pyoefmm51 | [Workforce displacement & reskilling in gen-AI adoption](bountix_cmx29r17o012rkc2pyoefmm51.pdf) |
+| cmx29stuw0130kc2pe1o0uo7c | cmx29r3eq012vkc2pt0g88624 | [Cold-chain logistics gaps in pharma distribution](bountix_cmx29r3eq012vkc2pt0g88624.pdf) |
+
+Companion files: [battery company XLSX](bountix_cmx29qul3012fkc2pzfb7ajt4_companies.xlsx), [battery digest](bountix_cmx29qul3012fkc2pzfb7ajt4_digest.txt), [battery build script](bountix_cmx29qul3012fkc2pzfb7ajt4_build.py), [battery dataset](bountix_cmx29qul3012fkc2pzfb7ajt4_dataset.json), [battery timeline CSV](bountix_cmx29qul3012fkc2pzfb7ajt4_timeline_dataset.csv), [PRO bibliography DOCX](bountix_cmx29qwu6012jkc2psrhw1ut2_bibliography.docx), [PRO heat-map PNG](bountix_cmx29qwu6012jkc2psrhw1ut2_dashboard.png), [PRO build script](bountix_cmx29qwu6012jkc2psrhw1ut2_build.py), [PRO dataset](bountix_cmx29qwu6012jkc2psrhw1ut2_dataset.json), [PRO heat-map CSV](bountix_cmx29qwu6012jkc2psrhw1ut2_heatmap_dataset.csv), [CCUS workbook](bountix_cmx29qz2c012nkc2prjwnvfxd_workbook.xlsx), [CCUS infographic](bountix_cmx29qz2c012nkc2prjwnvfxd_infographic.pdf), [CCUS build script](bountix_cmx29qz2c012nkc2prjwnvfxd_build.py), [CCUS dataset](bountix_cmx29qz2c012nkc2prjwnvfxd_dataset.csv), [reskilling decision brief](bountix_cmx29r17o012rkc2pyoefmm51_decision_brief.pdf), [reskilling sources DOCX](bountix_cmx29r17o012rkc2pyoefmm51_sources.docx), [reskilling build script](bountix_cmx29r17o012rkc2pyoefmm51_build.py), [reskilling matrix dataset](bountix_cmx29r17o012rkc2pyoefmm51_matrix_dataset.json), [cold-chain workbook](bountix_cmx29r3eq012vkc2pt0g88624_workbook.xlsx), [cold-chain policy note](bountix_cmx29r3eq012vkc2pt0g88624_policy_note.txt), [cold-chain build script](bountix_cmx29r3eq012vkc2pt0g88624_build.py), [cold-chain dataset](bountix_cmx29r3eq012vkc2pt0g88624_dataset.csv).

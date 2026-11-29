@@ -1,0 +1,19 @@
+PLAIN-LANGUAGE DIGEST - SOLID-STATE BATTERIES: WHERE THINGS STAND
+
+Plain-language summary prepared 2026-11-29. All claims are from public sources listed in the full report; source numbers refer to that report's source list.
+
+Solid-state batteries replace the flammable liquid inside today's lithium-ion cells with a solid material. The promise is better safety and more range in the same space. The catch is manufacturing: making thin, reliable solid layers at car-battery scale is still hard, and peer-reviewed reviews describe scale-up, moisture sensitivity and contact between layers as open problems [43][44][45][46].
+
+Ten companies and enablers were reviewed in North America, Japan and South Korea. None was confirmed to be in mass production at the report date. The closest dates are Samsung SDI's plan to start output in the second half of 2027, Toyota's 2027-2028 window for cars using batteries with Idemitsu's electrolyte, and QuantumScape's plan for a 100 MWh line in 2028 [20][14][15][4]. SK On and LG Energy Solution talk about 2029 or 2030 [29][24]. These are company targets, not finished factories.
+
+Different companies are solving different problems. Toyota, Solid Power, Samsung SDI and SK On use sulfide materials, which conduct electricity well but need very dry factories and a reliable supply of lithium sulfide [14][7][19][28][44]. QuantumScape uses a ceramic separator and lithium-metal anode and wants battery makers to license its design; Volkswagen's PowerCo can license up to 40 GWh a year, with room to expand [1][5]. Factorial and SES AI use hybrid designs that are easier to make with today's equipment, while Honda has built a demonstration line to practise mass-production steps [35][38][33].
+
+Look for physical evidence rather than slogans. QuantumScape installed its Eagle pilot line; Solid Power commissioned a continuous electrolyte line; SK On finished a pilot plant; Honda started a demonstration line; BMW drove an i7 with solid-state cells; Stellantis validated large test cells [1][10][28][33][12][36]. Solid Power's roughly 75 tonnes a year is electrolyte material, not finished batteries [10].
+
+Southeast Asia's largest verified cell plant in this review is a Korean joint venture in Indonesia making ordinary lithium-ion cells, not solid-state ones [50][51]. Chinese manufacturers and China-only supply chains were left out of scope by the brief, so this is not a global market-share ranking.
+
+Why the timeline is slow: a solid layer that works in a small test cell can crack, lose contact or react with moisture when made into a large automotive sheet [43][44][45]. Humidity controls and lithium sulfide feedstock add cost and limit suppliers [44][48]. A pilot plant proves a process can run; it does not prove millions of cells can be made cheaply and consistently [46][47].
+
+What to watch next: customer qualification, repeated yields and factory investment, rather than target dates. Check whether a "pilot" figure counts electrolyte powder or finished cells, and whether a range claim came from a modified demonstration car.
+
+Analyst estimate: 2025-2026 is the pilot and testing phase; 2027-2028 may bring small commercial runs from a few programmes; 2029-2030 is when more target dates cluster. Broad use in everyday cars is more likely after 2030. This is an analyst reading of the dated milestones, not a company forecast.

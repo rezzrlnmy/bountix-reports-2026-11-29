@@ -1,0 +1,18 @@
+platform,role,region,Depression / PHQ-9,Anxiety / GAD-7,Well-being / WHO-5,Function / WSAS,Sleep / ISI,Clinician-rated / other,Safety / AE reporting,source_ids
+Woebot,profiled,North America,1,1,0,0,0,1,0,1;2;3
+Wysa,profiled,UK & Ireland,1,1,0,0,0,0,1,5;6
+Wysa,profiled,India/LMIC,1,1,0,0,0,0,0,4
+SilverCloud,profiled,UK & Ireland,1,1,0,1,0,1,0,7;8
+MindSpot,profiled,Australia/NZ,1,1,0,1,0,0,1,9;10;52
+THIS WAY UP,profiled,Australia/NZ,1,1,0,0,0,0,0,11;52;53
+Headspace,profiled,North America,1,1,1,0,1,0,1,8;13;14
+Calm,profiled,North America,1,1,0,0,1,0,0,23;24
+Deprexis,profiled,EU (Germany),1,0,1,1,0,0,0,15;16;17;18
+iFightDepression,profiled,EU (Germany),1,0,0,0,0,1,0,30;31
+SPARX,profiled,Australia/NZ,1,0,0,0,0,1,1,21;22
+Somryst,profiled,North America,0,0,0,0,1,0,1,25;26;38
+Therabot,profiled,North America,1,1,0,0,0,1,0,35;54
+Foundations,context comparator,UK & Ireland,0,1,1,0,1,0,0,33
+WHO Step-by-Step,context comparator,India/LMIC,1,1,1,1,0,0,0,32
+Lantern,context comparator,India/LMIC,1,1,0,0,0,0,0,34
+MoodGYM,context comparator,UK & Ireland,1,1,1,0,0,0,0,28;29

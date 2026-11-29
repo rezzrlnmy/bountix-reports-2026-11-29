@@ -1,0 +1,588 @@
+{
+  "bounty_id": "cmx29r17o012rkc2pyoefmm51",
+  "title": "Research report: workforce displacement and reskilling pipelines in generative-AI adoption across professional services",
+  "date": "2026-11-29",
+  "jurisdictions": [
+    "United States",
+    "United Kingdom",
+    "Germany",
+    "Australia",
+    "Canada",
+    "Singapore"
+  ],
+  "score_scale": "0-1; published occupation means used as proxies or labelled analyst estimates",
+  "columns": [
+    "sector",
+    "task_cluster",
+    "exposure_score",
+    "score_basis",
+    "source_ids",
+    "task_can_be_automated",
+    "job_can_be_eliminated",
+    "rationale"
+  ],
+  "matrix": [
+    {
+      "sector": "Legal",
+      "task_cluster": "Legal research and precedent retrieval",
+      "exposure_score": 0.55,
+      "score_basis": "published occupation mean used as proxy (ILO legal secretaries, mu=0.55)",
+      "source_ids": "[1]",
+      "task_can_be_automated": "Yes - high",
+      "job_can_be_eliminated": "No - role retains judgment and advocacy",
+      "rationale": "Task-level automation of search and summarisation; ILO states job transformation is the likely impact, not mass elimination.[1][2]"
+    },
+    {
+      "sector": "Legal",
+      "task_cluster": "Document review and e-discovery first pass",
+      "exposure_score": 0.55,
+      "score_basis": "analyst estimate anchored to ILO legal-secretary mean and TR use-case share",
+      "source_ids": "[1][15]",
+      "task_can_be_automated": "Yes - high",
+      "job_can_be_eliminated": "No - supervised review remains required",
+      "rationale": "74% of legal respondents using GenAI report document review as a use case.[15]"
+    },
+    {
+      "sector": "Legal",
+      "task_cluster": "Document and deposition summarisation",
+      "exposure_score": 0.55,
+      "score_basis": "analyst estimate anchored to ILO legal-secretary mean",
+      "source_ids": "[1][15]",
+      "task_can_be_automated": "Yes - high",
+      "job_can_be_eliminated": "No",
+      "rationale": "72% of legal GenAI users report summarisation use cases.[15]"
+    },
+    {
+      "sector": "Legal",
+      "task_cluster": "First-pass contract and memo drafting",
+      "exposure_score": 0.55,
+      "score_basis": "analyst estimate anchored to ILO legal-secretary mean",
+      "source_ids": "[1][15]",
+      "task_can_be_automated": "Yes - medium",
+      "job_can_be_eliminated": "No",
+      "rationale": "59% of legal GenAI users report brief/memo drafting.[15] Harvard experiment found 30% faster highlighting with no measured quality loss.[19]"
+    },
+    {
+      "sector": "Legal",
+      "task_cluster": "Hearing and deposition transcription",
+      "exposure_score": 0.55,
+      "score_basis": "published occupation mean used as proxy (ILO legal secretaries, mu=0.55)",
+      "source_ids": "[1]",
+      "task_can_be_automated": "Yes - high",
+      "job_can_be_eliminated": "Yes for the clerical role, not for lawyers",
+      "rationale": "Clerical roles sit in the top ILO exposure gradient; role risk is concentrated in support posts.[1][2]"
+    },
+    {
+      "sector": "Legal",
+      "task_cluster": "Matter administration, billing and file opening",
+      "exposure_score": 0.54,
+      "score_basis": "published occupation mean used as proxy (ILO administrative/executive secretaries, mu=0.54)",
+      "source_ids": "[1]",
+      "task_can_be_automated": "Yes - medium",
+      "job_can_be_eliminated": "No",
+      "rationale": "Administrative secretaries are gradient 3 in the ILO index.[1]"
+    },
+    {
+      "sector": "Legal",
+      "task_cluster": "Court representation and client advocacy",
+      "exposure_score": 0.1,
+      "score_basis": "analyst estimate",
+      "source_ids": "[5][18]",
+      "task_can_be_automated": "No - low",
+      "job_can_be_eliminated": "No - explicitly beyond current reach",
+      "rationale": "Anthropic notes representing clients in court remains beyond AI reach; Harvard CLP warns task rankings do not predict role automation.[5][18]"
+    },
+    {
+      "sector": "Accounting / audit",
+      "task_cluster": "Bookkeeping and transaction coding",
+      "exposure_score": 0.75,
+      "score_basis": "analyst estimate; ILO places accounting/bookkeeping clerks in the top (gradient 4) band",
+      "source_ids": "[1][2]",
+      "task_can_be_automated": "Yes - high",
+      "job_can_be_eliminated": "Yes for the clerical post, not for the qualification",
+      "rationale": "Clerical occupations have the highest ILO exposure; gradient 4 includes accounting and bookkeeping clerks.[1]"
+    },
+    {
+      "sector": "Accounting / audit",
+      "task_cluster": "Routine data entry and reconciliation",
+      "exposure_score": 0.75,
+      "score_basis": "analyst estimate; top-band clerical proxy",
+      "source_ids": "[1][2]",
+      "task_can_be_automated": "Yes - high",
+      "job_can_be_eliminated": "Yes for the clerical post",
+      "rationale": "ILO reports one in four workers in an occupation with some GenAI exposure; clerical is highest.[2]"
+    },
+    {
+      "sector": "Accounting / audit",
+      "task_cluster": "Standard tax return preparation and checking",
+      "exposure_score": 0.51,
+      "score_basis": "published occupation mean used as proxy (ILO accountants, mu=0.51)",
+      "source_ids": "[1][7]",
+      "task_can_be_automated": "Yes - medium",
+      "job_can_be_eliminated": "No",
+      "rationale": "GDPval includes tax preparation among accountant/auditor work products.[7]"
+    },
+    {
+      "sector": "Accounting / audit",
+      "task_cluster": "Audit sampling support and evidence retrieval",
+      "exposure_score": 0.51,
+      "score_basis": "published occupation mean used as proxy (ILO accountants, mu=0.51)",
+      "source_ids": "[1][22]",
+      "task_can_be_automated": "Yes - medium",
+      "job_can_be_eliminated": "No",
+      "rationale": "Only about one-third of surveyed CPA firms reported no AI use; 75% lacked a documented transformation plan.[22]"
+    },
+    {
+      "sector": "Accounting / audit",
+      "task_cluster": "Management-accounting variance commentary",
+      "exposure_score": 0.49,
+      "score_basis": "published occupation mean used as proxy (ILO accounting associate professionals, mu=0.49)",
+      "source_ids": "[1]",
+      "task_can_be_automated": "Yes - medium",
+      "job_can_be_eliminated": "No",
+      "rationale": "Specialised tasks are moving up the ILO exposure gradients.[1]"
+    },
+    {
+      "sector": "Accounting / audit",
+      "task_cluster": "Financial reporting pack drafting",
+      "exposure_score": 0.51,
+      "score_basis": "published occupation mean used as proxy (ILO accountants, mu=0.51)",
+      "source_ids": "[1][21]",
+      "task_can_be_automated": "Yes - medium",
+      "job_can_be_eliminated": "No",
+      "rationale": "56% of 1,446 finance leaders identified GenAI as the largest skills gap.[21]"
+    },
+    {
+      "sector": "Accounting / audit",
+      "task_cluster": "Control judgement, signing-off and ethics",
+      "exposure_score": 0.2,
+      "score_basis": "analyst estimate",
+      "source_ids": "[1][21]",
+      "task_can_be_automated": "No - low",
+      "job_can_be_eliminated": "No",
+      "rationale": "Professional sign-off and governance remain human accountabilities; firms report readiness gaps.[21][22]"
+    },
+    {
+      "sector": "Management consulting",
+      "task_cluster": "Meeting notes, synthesis and knowledge retrieval",
+      "exposure_score": 0.54,
+      "score_basis": "published occupation mean used as proxy (ILO administrative/executive secretaries, mu=0.54)",
+      "source_ids": "[1][12]",
+      "task_can_be_automated": "Yes - high",
+      "job_can_be_eliminated": "No",
+      "rationale": "BCG reports 72% of respondents are regular AI users but workflow redesign lags.[12]"
+    },
+    {
+      "sector": "Management consulting",
+      "task_cluster": "Desk research and market scanning",
+      "exposure_score": 0.46,
+      "score_basis": "published occupation mean used as proxy (ILO management and organisation analysts, mu=0.46)",
+      "source_ids": "[1][11]",
+      "task_can_be_automated": "Yes - medium",
+      "job_can_be_eliminated": "No",
+      "rationale": "Deloitte's 2026 survey of 3,235 leaders finds ~60% of workers have sanctioned AI access, under 60% of those use it daily.[11]"
+    },
+    {
+      "sector": "Management consulting",
+      "task_cluster": "Slide and client deliverable production",
+      "exposure_score": 0.5,
+      "score_basis": "analyst estimate anchored to ILO analyst mean",
+      "source_ids": "[1][7]",
+      "task_can_be_automated": "Yes - medium",
+      "job_can_be_eliminated": "No",
+      "rationale": "GDPval uses real consulting-style work products such as slide decks and schedules.[7]"
+    },
+    {
+      "sector": "Management consulting",
+      "task_cluster": "Data analysis and visualisation",
+      "exposure_score": 0.49,
+      "score_basis": "published occupation mean used as proxy (ILO systems analysts, mu=0.49)",
+      "source_ids": "[1]",
+      "task_can_be_automated": "Yes - medium",
+      "job_can_be_eliminated": "No",
+      "rationale": "ILO reports rising exposure in digitised professional tasks.[1]"
+    },
+    {
+      "sector": "Management consulting",
+      "task_cluster": "Financial modelling and scenario build",
+      "exposure_score": 0.51,
+      "score_basis": "published occupation mean used as proxy (ILO accountants, mu=0.51)",
+      "source_ids": "[1][7]",
+      "task_can_be_automated": "Yes - medium",
+      "job_can_be_eliminated": "No",
+      "rationale": "Model construction is within GDPval work-product coverage.[7]"
+    },
+    {
+      "sector": "Management consulting",
+      "task_cluster": "Waste identification and process mapping",
+      "exposure_score": 0.46,
+      "score_basis": "published occupation mean used as proxy (ILO management and organisation analysts, mu=0.46)",
+      "source_ids": "[1][13]",
+      "task_can_be_automated": "Yes - medium",
+      "job_can_be_eliminated": "No",
+      "rationale": "BCG 2026 finds 42% of firms in reshape/invent mode, nearly double 2025.[13]"
+    },
+    {
+      "sector": "Management consulting",
+      "task_cluster": "Client trust, negotiation and change leadership",
+      "exposure_score": 0.15,
+      "score_basis": "analyst estimate",
+      "source_ids": "[12][18]",
+      "task_can_be_automated": "No - low",
+      "job_can_be_eliminated": "No",
+      "rationale": "Value comes from workflow redesign and relationships, not tool access alone.[12][13]"
+    },
+    {
+      "sector": "Software QA / testing",
+      "task_cluster": "Synthetic test-data generation",
+      "exposure_score": 0.55,
+      "score_basis": "analyst estimate anchored to Stack Overflow task share",
+      "source_ids": "[23]",
+      "task_can_be_automated": "Yes - high",
+      "job_can_be_eliminated": "No",
+      "rationale": "35.8% of respondents use AI for generating content or synthetic data.[23]"
+    },
+    {
+      "sector": "Software QA / testing",
+      "task_cluster": "Test documentation and specification drafting",
+      "exposure_score": 0.53,
+      "score_basis": "published occupation mean used as proxy (ILO software developers, mu=0.53)",
+      "source_ids": "[1][23]",
+      "task_can_be_automated": "Yes - high",
+      "job_can_be_eliminated": "No",
+      "rationale": "30.8% use AI for documenting code; 24.8% for creating/maintaining documentation.[23]"
+    },
+    {
+      "sector": "Software QA / testing",
+      "task_cluster": "Unit/regression test case authoring",
+      "exposure_score": 0.53,
+      "score_basis": "published occupation mean used as proxy (ILO software developers, mu=0.53)",
+      "source_ids": "[1][23]",
+      "task_can_be_automated": "Yes - medium",
+      "job_can_be_eliminated": "No",
+      "rationale": "17.9% currently use AI for testing code; more plan to do so.[23]"
+    },
+    {
+      "sector": "Software QA / testing",
+      "task_cluster": "Defect triage and debugging support",
+      "exposure_score": 0.53,
+      "score_basis": "published occupation mean used as proxy (ILO software developers, mu=0.53)",
+      "source_ids": "[1][23][24]",
+      "task_can_be_automated": "Yes - medium",
+      "job_can_be_eliminated": "No",
+      "rationale": "20.7% use AI for debugging; 45% report AI-generated code debugging as time-consuming.[23][24]"
+    },
+    {
+      "sector": "Software QA / testing",
+      "task_cluster": "Knowledge search during test design",
+      "exposure_score": 0.53,
+      "score_basis": "published occupation mean used as proxy (ILO software developers, mu=0.53)",
+      "source_ids": "[1][23]",
+      "task_can_be_automated": "Yes - high",
+      "job_can_be_eliminated": "No",
+      "rationale": "54.1% use AI to search for answers; 17.9% for testing code.[23]"
+    },
+    {
+      "sector": "Software QA / testing",
+      "task_cluster": "Testing AI/LLM-based systems",
+      "exposure_score": 0.6,
+      "score_basis": "analyst estimate",
+      "source_ids": "[44]",
+      "task_can_be_automated": "Yes - medium",
+      "job_can_be_eliminated": "No - new specialism, not elimination",
+      "rationale": "ISTQB CT-AI v2.0 targets probabilistic behaviour and non-determinism in AI systems.[44]"
+    },
+    {
+      "sector": "Software QA / testing",
+      "task_cluster": "Exploratory testing and quality judgement",
+      "exposure_score": 0.2,
+      "score_basis": "analyst estimate",
+      "source_ids": "[23][24]",
+      "task_can_be_automated": "No - low",
+      "job_can_be_eliminated": "No",
+      "rationale": "46% distrust AI accuracy; 75% would still ask a human when they distrust answers.[23][24]"
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "ILO Working Paper 140: Generative AI and Jobs - A Refined Global Index of Occupational Exposure (Gmyrek et al., May 2025)",
+      "url": "https://www.ilo.org/sites/default/files/2025-05/WP140_web.pdf"
+    },
+    {
+      "id": 2,
+      "title": "ILO news release: One in four jobs at risk of being transformed by GenAI (20 May 2025)",
+      "url": "https://www.ilo.org/resource/news/one-four-jobs-risk-being-transformed-genai-new-ilo%E2%80%93nask-global-index-shows"
+    },
+    {
+      "id": 3,
+      "title": "Anthropic: Introducing the Anthropic Economic Index (10 Feb 2025)",
+      "url": "https://www.anthropic.com/research/the-anthropic-economic-index"
+    },
+    {
+      "id": 4,
+      "title": "Anthropic: Economic Index - new building blocks / economic primitives (Jan 2026)",
+      "url": "https://www.anthropic.com/research/economic-index-primitives"
+    },
+    {
+      "id": 5,
+      "title": "Anthropic: Labor market impacts of AI - a new measure and early evidence (5 Mar 2026)",
+      "url": "https://www.anthropic.com/research/labor-market-impacts"
+    },
+    {
+      "id": 6,
+      "title": "OpenAI: Measuring the performance of our models on real-world tasks (GDPval)",
+      "url": "https://www.openai.com/index/gdpval/"
+    },
+    {
+      "id": 7,
+      "title": "OpenAI: GDPval technical report (PDF)",
+      "url": "https://cdn.openai.com/pdf/d5eb7428-c4e9-4a33-bd86-86dd4bcf12ce/GDPval.pdf"
+    },
+    {
+      "id": 8,
+      "title": "Eloundou et al., GPTs are GPTs, Science 384(6702), 20 Jun 2024",
+      "url": "https://www.science.org/doi/10.1126/science.adj0998"
+    },
+    {
+      "id": 9,
+      "title": "World Economic Forum: The Future of Jobs Report 2025",
+      "url": "https://www.weforum.org/publications/the-future-of-jobs-report-2025"
+    },
+    {
+      "id": 10,
+      "title": "McKinsey: The state of AI in 2025 - agents, innovation, and transformation",
+      "url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai-2025"
+    },
+    {
+      "id": 11,
+      "title": "Deloitte: State of AI in the Enterprise 2026 (survey of 3,235 leaders, 24 countries)",
+      "url": "https://www.deloitte.com/content/dam/assets-zone3/us/en/docs/services/consulting/2026/state-of-ai-2026.pdf"
+    },
+    {
+      "id": 12,
+      "title": "BCG: AI at Work 2025 - Momentum Builds, but Gaps Remain",
+      "url": "https://www.bcg.com/publications/2025/ai-at-work-momentum-builds-but-gaps-remain"
+    },
+    {
+      "id": 13,
+      "title": "BCG: AI at Work 2026 - Why Strategy Matters More Than Tools",
+      "url": "https://www.bcg.com/publications/2026/ai-at-work-why-strategy-matters-more-than-tools"
+    },
+    {
+      "id": 14,
+      "title": "Thomson Reuters Institute: Future of Professionals Report 2025 (PDF)",
+      "url": "https://www.thomsonreuters.com/content/dam/ewp-m/documents/thomsonreuters/en/pdf/reports/future-of-professionals-report-2025.pdf"
+    },
+    {
+      "id": 15,
+      "title": "Thomson Reuters: 2025 GenAI in Professional Services - executive summary for legal professionals",
+      "url": "https://legal.thomsonreuters.com/blog/genai-report-executive-summary-for-legal-professionals-tri/"
+    },
+    {
+      "id": 16,
+      "title": "Thomson Reuters press release: AI Adoption Reality Check, 26 Jun 2025",
+      "url": "https://www.thomsonreuters.com/en/press-releases/2025/june/the-ai-adoption-reality-check-firms-with-ai-strategies-are-twice-as-likely-to-see-ai-driven-revenue-growth-those-without-risk-falling-behind"
+    },
+    {
+      "id": 17,
+      "title": "Harvard Law School Center on the Legal Profession: The Impact of AI on Law Firms' Business Models (24 Feb 2025)",
+      "url": "https://clp.law.harvard.edu/knowledge-hub/insights/the-impact-of-artificial-intelligence-on-law-law-firms-business-models/"
+    },
+    {
+      "id": 18,
+      "title": "Harvard Law School CLP: AI and the Legal Profession evidence corpus - task substitution topics",
+      "url": "https://clp.law.harvard.edu/ai-and-the-legal-profession/insights-topics.html"
+    },
+    {
+      "id": 19,
+      "title": "Nielsen et al., Building a Better Lawyer, Harvard Olin Discussion Paper 1111 (Oct 2024)",
+      "url": "https://laweconcenter.law.harvard.edu/wp-content/uploads/2025/07/1111_Nielsen.pdf"
+    },
+    {
+      "id": 20,
+      "title": "Choi, Monahan & Schwarcz, Lawyering in the Age of AI, Minnesota Law Review (2024)",
+      "url": "https://minnesotalawreview.org/wp-content/uploads/2024/11/3-ChoiMonahanSchwarcz.pdf"
+    },
+    {
+      "id": 21,
+      "title": "AICPA & CIMA: Future-Ready Finance Technology, Productivity and Skills Survey (17 Dec 2025)",
+      "url": "https://www.aicpa-cima.com/news/article/ai-transformation-opens-door-for-finance-professionals-to-build-future-ready"
+    },
+    {
+      "id": 22,
+      "title": "CPA.com / AICPA: 2025 Audit Transformation Report",
+      "url": "https://www.cpa.com/sites/cpa/files/2025-12/2025_Audit_Transformation_Report.pdf"
+    },
+    {
+      "id": 23,
+      "title": "Stack Overflow: 2025 Developer Survey - AI section",
+      "url": "https://survey.stackoverflow.co/2025/ai"
+    },
+    {
+      "id": 24,
+      "title": "Stack Overflow press release: 2025 Developer Survey - trust at all-time low",
+      "url": "https://stackoverflow.co/company/press/archive/stack-overflow-2025-developer-survey/"
+    },
+    {
+      "id": 25,
+      "title": "UK Government: AI adoption research, 2025 survey",
+      "url": "https://www.gov.uk/government/publications/ai-adoption-research/ai-adoption-research"
+    },
+    {
+      "id": 26,
+      "title": "UK Government: AI Adoption Plan - Professional and Business Services",
+      "url": "https://www.gov.uk/government/publications/ai-champions-ai-adoption-plans/ai-adoption-plan-professional-and-business-services"
+    },
+    {
+      "id": 27,
+      "title": "Destatis: Enterprises using AI technologies by employment size (2026 release)",
+      "url": "https://www.destatis.de/EN/Themes/Economic-Sectors-Enterprises/Enterprises/ICT-Enterprises-ICT-Sector/Tables/icte-new-1-enterprises-artifical-intelligence.html"
+    },
+    {
+      "id": 28,
+      "title": "Statistics Canada: AI use by businesses, second quarter 2026",
+      "url": "https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2026010-eng.htm"
+    },
+    {
+      "id": 29,
+      "title": "IMDA: Singapore Digital Economy Report 2026",
+      "url": "https://www.imda.gov.sg/assets/8e4d9951-bc53-4612-80ba-77ee4feaa6da"
+    },
+    {
+      "id": 30,
+      "title": "Singapore Ministry of Education: parliamentary reply on SkillsFuture AI training take-up (3 Feb 2026)",
+      "url": "https://www.moe.gov.sg/news/parliamentary-replies/20260203-take-up-rate-of-skillsfuture-supported-ai-related-training-course"
+    },
+    {
+      "id": 31,
+      "title": "Australian Government (Naarman/NAIC): Australia's AI ecosystem - growth and opportunities (Jun 2025)",
+      "url": "https://www.ai.gov.au/sites/default/files/2026-05/australias-artificial-intelligence-ecosystem-growth-and-opportunities-june-2025_0.pdf"
+    },
+    {
+      "id": 32,
+      "title": "Australian Parliament: Our Gen AI Transition - implications for work and skills (Aug 2025)",
+      "url": "https://static.aph.gov.au/-/media/Estimates/eet/bud2627/5_Our_Gen_AI_Transition_Implications_for_Work_and_Skills_Final_Overarching_Report_14_August_2025.pdf?rev=c15e8dce5f3b4834a8b5675422c4d635&hash=4B6708988222B4264725D5F0BB011C24"
+    },
+    {
+      "id": 33,
+      "title": "Google: Career Certificates Impact Report 2024/25 (PDF)",
+      "url": "https://services.google.com/fh/files/newsletters/impact_report.pdf"
+    },
+    {
+      "id": 34,
+      "title": "Coursera: 2025 Learner Outcomes Report (PDF, with The Harris Poll)",
+      "url": "https://assets.ctfassets.net/00atxywtfxvd/2eocGVEBKQlIHuLNaSuK1l/18f31949bff069d78a22daf8869566b7/2025-coursera-learner-outcomes-report.pdf"
+    },
+    {
+      "id": 35,
+      "title": "Coursera / Lumina Foundation: Micro-Credentials Impact Report 2025",
+      "url": "https://www.luminafoundation.org/wp-content/uploads/2025/05/Micro-Credentials-Impact-Report-25.pdf"
+    },
+    {
+      "id": 36,
+      "title": "Udacity: graduate outcomes Q2 2026 / Career Impact Report 2026",
+      "url": "https://www.udacity.com/blog/is-udacity-worth-it-what-graduate-outcomes-actually-show/"
+    },
+    {
+      "id": 37,
+      "title": "IBM SkillsBuild case study, WEF Good Work Framework (accessed 2025)",
+      "url": "https://initiatives.weforum.org/good-work-framework/case-study-details/ibm-commits-to-train-2-million-in-artificial-intelligence/aJYTG00000005Sj4AI"
+    },
+    {
+      "id": 38,
+      "title": "Microsoft Learn: Microsoft Credentials AI Challenge",
+      "url": "https://learn.microsoft.com/en-us/credentials/microsoft-credentials-ai-challenge"
+    },
+    {
+      "id": 39,
+      "title": "Microsoft Learn blog: AI Skills Fest / community record (126,151 participants)",
+      "url": "https://techcommunity.microsoft.com/tag/Announcements?nodeId=category:solutions"
+    },
+    {
+      "id": 40,
+      "title": "AWS Skill Builder: Artificial Intelligence Practitioner Learning Plan",
+      "url": "https://skillbuilder.aws/learning-plan/G8ENMJ5QBE/aws-artificial-intelligence-practitioner-learning-plan/SU2A1EJM1A"
+    },
+    {
+      "id": 41,
+      "title": "AWS Training and Certification blog: AWS Cloud Quest - Generative AI Practitioner (22 Jul 2025)",
+      "url": "https://aws.amazon.com/blogs/training-and-certification/learn-generative-ai-with-aws-cloud-quest-generative-ai-practitioner/"
+    },
+    {
+      "id": 42,
+      "title": "TacticalVC case study: Salesforce Trailhead talent ecosystem (independent)",
+      "url": "https://tacticalvc.ai/cases/salesforce-trailhead-talent-ecosystem"
+    },
+    {
+      "id": 43,
+      "title": "ISTQB: official certification scheme homepage (1.5m exams, 1.1m certifications, May 2025)",
+      "url": "https://istqb.org/"
+    },
+    {
+      "id": 44,
+      "title": "ISTQB: Certified Tester AI Testing (CT-AI) v2.0 syllabus page",
+      "url": "https://istqb.org/certifications/certified-tester-ai-testing-ct-ai/"
+    },
+    {
+      "id": 45,
+      "title": "ACCA: Certificate in Artificial Intelligence for Finance Professionals",
+      "url": "https://www.accaglobal.com/learning-and-events/acca-learning/certificate-in-artificial-intelligence-for-finance-professionals.html"
+    },
+    {
+      "id": 46,
+      "title": "Institutional Investor: CFA Institute Data Science for Investment Professionals Certificate (cost, structure)",
+      "url": "https://institutionalinvestor.com/article/2bstpo0h7569w266en56o/corner-office/cfa-institute-wants-to-fill-the-ai-skills-gap"
+    },
+    {
+      "id": 47,
+      "title": "PwC: Global Annual Review 2025 press release (315,000 people in AI upskilling)",
+      "url": "https://www.pwc.com/gx/en/news-room/press-releases/2025/pwc-global-revenues-rise.html"
+    },
+    {
+      "id": 48,
+      "title": "Accenture: How to Scale AI and Realize Value Across the Enterprise (LearnVantage)",
+      "url": "https://www.accenture.com/en/insights/consulting/how-to-scale-ai-for-value"
+    },
+    {
+      "id": 49,
+      "title": "Accenture: Learning, Reinvented - Accelerating human-AI collaboration (2 Sep 2025)",
+      "url": "https://www.accenture.com/en/insights/consulting/learning-reinvented-accelerating-human-ai-collaboration"
+    },
+    {
+      "id": 50,
+      "title": "University of Chicago Professional Education: Executive Program in AI for Legal Leaders",
+      "url": "https://online.professional.uchicago.edu/certificate/executive-program-in-ai-for-legal-leaders/"
+    },
+    {
+      "id": 51,
+      "title": "Michigan Online: AI for Lawyers and Other Advocates (four-course series)",
+      "url": "https://online.umich.edu/series/ai-for-lawyers-and-other-advocates/"
+    },
+    {
+      "id": 52,
+      "title": "Lawctopus: Online Certificate Course on AI for Legal Professionals",
+      "url": "https://www.lawctopus.com/online-certificate-course-ai-for-legal-professionals/"
+    },
+    {
+      "id": 53,
+      "title": "Thomson Reuters Australia: GenAI adoption nearly doubles in professional services (16 Apr 2025)",
+      "url": "https://www.thomsonreuters.com.au/en-au/press-releases/2025/april/from-incubation-to-integration-generative-ai-adoption-nearly-doubles-as-professional-services-reach-crossroads.html"
+    },
+    {
+      "id": 54,
+      "title": "Workforce Realigned: The Google Career Certificates Fund (Jul 2025)",
+      "url": "https://workforcerealigned.org/wp-content/uploads/2025/07/WFR2-08Gevelber-Final.pdf"
+    },
+    {
+      "id": 55,
+      "title": "CFA Institute: 2025 Graduate Outlook Survey (12 Jun 2025)",
+      "url": "https://cfainstitute.org/about/press-room/2025/graduate-outlook-survey-2025"
+    },
+    {
+      "id": 56,
+      "title": "Google blog: Google Career Certificates impact report (29 May 2025)",
+      "url": "https://blog.google/company-news/outreach-and-initiatives/grow-with-google/google-career-certificates-impact-report-may-2025/"
+    }
+  ]
+}
