@@ -1,0 +1,22 @@
+region,latitude,longitude,provider,subscriber_count,coverage_metric,source_id,retrieval_date,map_plot,note
+World,0,20,Starlink,9200000,"9.2m customers; 97.1% of global satellite Speedtest samples Q3 2025",R15,2026-11-29,no,Global total not plotted as a point
+World,0,20,Starlink,9000000,"9M+ customers; 155+ countries and markets; 4.6m added in 2025 (vendor reported)",R17,2026-11-29,no,Vendor report corroborated by R15
+United States,39.8,-98.6,Starlink,1300000,"FCC marketplace report cites 1.3m US Starlink customers December 2023",R1,2026-11-29,yes,2023 anchor later figures contested
+United States,39.8,-98.6,HughesNet,853000,"Ookla 1.22m 2022 to 853k Q1 2025 median latency 683 ms",R16,2026-11-29,yes,US consumer GEO broadband
+United States,39.8,-98.6,Viasat,189000,"FY2025 10-K about 189k US fixed broadband subscribers at 31 March 2025",R19,2026-11-29,yes,US fixed broadband only
+United Kingdom,54,-2,Starlink,87000,"Ofcom 87000 connections in 2024 majority rural 42000 in 2023",R7,2026-11-29,yes,National regulator count
+England,52.5,-1.5,Satellite broadband,90000,"Ofcom 2025 about 70000 to about 90000 connections year on year",R9,2026-11-29,no,Nested in UK row
+Scotland,56,-4,Starlink,15000,"Ofcom 2025 11000 to over 15000 connections",R9,2026-11-29,no,Nested in UK row
+Wales,52.3,-3.8,Starlink,7500,"Ofcom 2025 about 5000 to over 7500 connections",R9,2026-11-29,no,Nested in UK row
+Brazil,-14,-52,Starlink,1000000,"Ookla reports executive statement of 1m customers January 2026",R15,2026-11-29,yes,Executive reported not audited
+Sub-Saharan Africa,2,22,Eutelsat group,350000,"URD FY26 plus 350k new subscribers via Wi-Fi hotspots in Africa",R18,2026-11-29,yes,CSR target metric not direct subscribers
+World,0,20,Eutelsat group,1873035,"URD FY26 1873035 users connected and 321255 new paying subscribers",R18,2026-11-29,no,Group CSR measure not OneWeb only
+World,0,20,Iridium,2537000,"FY2025 10-K 2537000 billable subscribers at 31 December 2025",R20,2026-11-29,no,Voice and IoT majority not broadband
+World,0,20,Amazon Leo,,"No public subscriber count; over 400 satellites deployed by 24 November 2026",R22,2026-11-29,no,Pre commercial phase
+World,0,20,SES O3b mPOWER,,"No public consumer count; EIB EUR125m loan for three MEO satellites; government service via NSPA MGS",R24; R25,2026-11-29,no,Wholesale and government capacity
+Pacific islands Fiji Samoa,-18,178,Starlink,,"Independent measurement 40 to 80 Mbps mean downloads outperform incumbent satellite and cable",R28,2026-11-29,no,Performance only
+Madagascar Reunion,-21,47,Starlink,,"Independent measurement about 25 Mbps versus about 150 Mbps local ISPs",R28,2026-11-29,no,Performance only
+Haiti,18.5,-72.5,Starlink,,"Independent measurement about 50 ms latency resilient after terrestrial outages",R28,2026-11-29,no,Performance only
+Marshall Islands,7.5,168,Starlink,,"Ookla highest observed Starlink latency 282 ms Q3 2025",R15,2026-11-29,no,Performance only
+South Sudan,7,30,Starlink,,"Ookla lowest median download 15.87 Mbps Q3 2025",R15,2026-11-29,no,Performance only
+Latvia,57,25,Starlink,,"Ookla fastest median download 187.30 Mbps Q3 2025",R15,2026-11-29,no,Performance only
