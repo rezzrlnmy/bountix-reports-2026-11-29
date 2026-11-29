@@ -51,3 +51,13 @@ Companion files: [digital health literacy DOCX](bountix_cmx27lkj4010ukc2pxkme1ge
 | cmx29stuw0130kc2pe1o0uo7c | cmx29r3eq012vkc2pt0g88624 | [Cold-chain logistics gaps in pharma distribution](bountix_cmx29r3eq012vkc2pt0g88624.pdf) |
 
 Companion files: [battery company XLSX](bountix_cmx29qul3012fkc2pzfb7ajt4_companies.xlsx), [battery digest](bountix_cmx29qul3012fkc2pzfb7ajt4_digest.txt), [battery build script](bountix_cmx29qul3012fkc2pzfb7ajt4_build.py), [battery dataset](bountix_cmx29qul3012fkc2pzfb7ajt4_dataset.json), [battery timeline CSV](bountix_cmx29qul3012fkc2pzfb7ajt4_timeline_dataset.csv), [PRO bibliography DOCX](bountix_cmx29qwu6012jkc2psrhw1ut2_bibliography.docx), [PRO heat-map PNG](bountix_cmx29qwu6012jkc2psrhw1ut2_dashboard.png), [PRO build script](bountix_cmx29qwu6012jkc2psrhw1ut2_build.py), [PRO dataset](bountix_cmx29qwu6012jkc2psrhw1ut2_dataset.json), [PRO heat-map CSV](bountix_cmx29qwu6012jkc2psrhw1ut2_heatmap_dataset.csv), [CCUS workbook](bountix_cmx29qz2c012nkc2prjwnvfxd_workbook.xlsx), [CCUS infographic](bountix_cmx29qz2c012nkc2prjwnvfxd_infographic.pdf), [CCUS build script](bountix_cmx29qz2c012nkc2prjwnvfxd_build.py), [CCUS dataset](bountix_cmx29qz2c012nkc2prjwnvfxd_dataset.csv), [reskilling decision brief](bountix_cmx29r17o012rkc2pyoefmm51_decision_brief.pdf), [reskilling sources DOCX](bountix_cmx29r17o012rkc2pyoefmm51_sources.docx), [reskilling build script](bountix_cmx29r17o012rkc2pyoefmm51_build.py), [reskilling matrix dataset](bountix_cmx29r17o012rkc2pyoefmm51_matrix_dataset.json), [cold-chain workbook](bountix_cmx29r3eq012vkc2pt0g88624_workbook.xlsx), [cold-chain policy note](bountix_cmx29r3eq012vkc2pt0g88624_policy_note.txt), [cold-chain build script](bountix_cmx29r3eq012vkc2pt0g88624_build.py), [cold-chain dataset](bountix_cmx29r3eq012vkc2pt0g88624_dataset.csv).
+
+## 2026-11-29 batch 5 (research reports)
+
+| Order ID | Bounty ID | Report |
+| --- | --- | --- |
+| cmx2bxyty014mkc2pz11hru5d | cmx2bvkno013ukc2ppsz999qk | [Biodegradable household cleaning preferences 2024-2026](bountix_cmx2bvkno013ukc2ppsz999qk.pdf) |
+| cmx2bxyt4014kkc2pqjbbr479 | cmx2bvmrq013ykc2p1hfa6608 | [Remote onboarding experience design literature review](bountix_cmx2bvmrq013ykc2p1hfa6608.pdf) |
+| cmx2bxys8014ikc2p183bqi3m | cmx2bvown0142kc2phyr2xqr1 | [Pharma cold-chain logistics market 2024-2027](bountix_cmx2bvown0142kc2phyr2xqr1.pdf) |
+| cmx2bxyri014gkc2putafm790 | cmx2bvr1b0146kc2pflonrbur | [Municipal heat-island mitigation policy brief](bountix_cmx2bvr1b0146kc2pflonrbur.pdf) |
+| cmx2bxyqr014ekc2pq4kc9uq5 | cmx2bvt6l014akc2pdep9m3n1 | [Precision ag adoption among smallholders SEA & SSA](bountix_cmx2bvt6l014akc2pdep9m3n1.pdf) |

@@ -1,0 +1,9 @@
+Tool,Affordability,Connectivity & power,Skills & extension,Trust & behaviour,Data & measurement,Scale & unit economics,Evidence anchor,Source IDs
+RCM advisory (PH),L,L,M,M,M,L,Public extension delivery; no device cost; adherence to timing/rates partial. [1][2],"1,2,22"
+Drone spraying (VN),M,L,M,M,M,L,Hire model; service fee competed down; profit offset by spraying cost. [4][11][30],"4,11,30"
+Drone spraying (KH),M,M,M,H,M,M,50% fee subsidy needed for trial; ~80 clients/350 ha per provider. [5][7],"5,6,7,8"
+IoT irrigation (ID),H,H,H,M,M,H,IDR 4-50m package cost; Wi-Fi/power constraints; cooperative aggregation required. [16][17][18],"16,17,18"
+Solar irrigation PAYGO (KE),M,M,M,M,L,M,"Credit converts capex to cash flow; liquidity strain; irrigation use up, income flat. [13][21]","13,21"
+Cocoa UAV surveillance (GH),L,M,L,L,M,L,"Commodity board pays; 6 centres, 450 communities, USD 4/ha. [12]","12,23,25"
+Soil sensing/data (NG),H,H,H,M,H,H,EUR 175-525 package; site calibration; cloud and field support costs. [14][20][24][28],"14,20,24,28"
+UAV/satellite measurement (TZ),H,H,H,M,H,H,USD 3/acre drone vs USD 0.40/acre satellite; no farmer payer shown. [15][19][26],"15,19,26"
