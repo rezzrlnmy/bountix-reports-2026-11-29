@@ -61,3 +61,7 @@ Companion files: [battery company XLSX](bountix_cmx29qul3012fkc2pzfb7ajt4_compan
 | cmx2bxys8014ikc2p183bqi3m | cmx2bvown0142kc2phyr2xqr1 | [Pharma cold-chain logistics market 2024-2027](bountix_cmx2bvown0142kc2phyr2xqr1.pdf) |
 | cmx2bxyri014gkc2putafm790 | cmx2bvr1b0146kc2pflonrbur | [Municipal heat-island mitigation policy brief](bountix_cmx2bvr1b0146kc2pflonrbur.pdf) |
 | cmx2bxyqr014ekc2pq4kc9uq5 | cmx2bvt6l014akc2pdep9m3n1 | [Precision ag adoption among smallholders SEA & SSA](bountix_cmx2bvt6l014akc2pdep9m3n1.pdf) |
+
+Companion files: [exec summary](bountix_cmx2bvkno013ukc2ppsz999qk_exec.pdf), [pricing CSV](bountix_cmx2bvkno013ukc2ppsz999qk_pricing.csv), [synthesis matrix](bountix_cmx2bvmrq013ykc2p1hfa6608_matrix.pdf), [exec summary](bountix_cmx2bvown0142kc2phyr2xqr1_exec.pdf), [data appendix CSV](bountix_cmx2bvown0142kc2phyr2xqr1_data.csv), [case comparison table](bountix_cmx2bvr1b0146kc2pflonrbur_table.pdf), [checklist handout](bountix_cmx2bvr1b0146kc2pflonrbur_checklist.pdf), [barrier matrix CSV](bountix_cmx2bvt6l014akc2pdep9m3n1_matrix.csv), [scenario CSV](bountix_cmx2bvt6l014akc2pdep9m3n1_scenarios.csv).
+
+Reproduction scripts: [source_cmx2bvkno013ukc2ppsz999qk.py](source_cmx2bvkno013ukc2ppsz999qk.py), [source_cmx2bvmrq013ykc2p1hfa6608.py](source_cmx2bvmrq013ykc2p1hfa6608.py), [source_cmx2bvown0142kc2phyr2xqr1.py](source_cmx2bvown0142kc2phyr2xqr1.py), [source_cmx2bvr1b0146kc2pflonrbur.py](source_cmx2bvr1b0146kc2pflonrbur.py), [source_cmx2bvt6l014akc2pdep9m3n1.py](source_cmx2bvt6l014akc2pdep9m3n1.py).
