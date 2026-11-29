@@ -1,0 +1,60 @@
+brand_id,brand,region,market,pet_type,product_mix,entry_price,tier_structure,channel,positioning,source_ids,price_status
+1,BarkBox Classic,North America,US,Dog,Toys + treats,USD 35/mo,35 / 26 / 23,DTC + marketplace,"Themed play, 2 toys + 2 treats",S29;S30,publicly listed
+2,BarkBox Super Chewer,North America,US,Dog,Tough toys + treats,USD 45/mo,45 / 35 / 29,DTC,Durability for heavy chewers,S29,publicly listed
+3,BarkBox Classic Lite,North America,US,Dog,Toys + treats,USD 14.99/mo,14.99,DTC,Low-price entry tier,S29,publicly listed
+4,BARK Bright Dental,North America,US,Dog,Dental chews,USD 30/mo,30 / 25 / 22,DTC,Health add-on line,S29,publicly listed
+5,Meowbox,North America,US/CA,Cat,Toys + treats,USD 22-27.95/mo,Monthly / bimonthly,DTC,"Themed cat curation, no-treat option",S31;S32;S45,publicly listed
+6,KitNipBox Happy Cat,North America,US,Cat,Toys + treats + catnip,USD 22.99-27.99/mo,Tiered + prepaid,DTC,Catnip-led curation,S31;S49,publicly listed
+7,KitNipBox Multi-Cat,North America,US,Cat,Toys + treats,USD 29.99-33.99/mo,Multi-cat tier,DTC,Multi-cat household,S48;S49,publicly listed
+8,KitNipBox Purr-emium,North America,US,Cat,Premium toys + treats,USD 59.99/mo,Premium tier,DTC,High-ARPU cat tier,S49,publicly listed
+9,Pet Treater Cat Pack,North America,US,Cat,Toys + treats,USD 15/mo,Monthly,DTC + marketplace,Lowest-price cat box,S32;S47,publicly listed
+10,Pet Treater Dog Pack,North America,US,Dog,Toys + treats,n/p,Monthly,DTC,Value dog box,S03,not published
+11,BoxCat,North America,US,Cat,"Beds, scratchers, treats",USD 45/mo,Monthly / quarterly,DTC,Eco-conscious cat goods,S31;S32,publicly listed
+12,CatLadyBox,North America,US,Cat owner,Lifetime gifts,USD 27.99-44.99/mo,1/3/6-month,DTC,Owner-first gifting,S31;S49,publicly listed
+13,RescueBox,North America,US,Cat/Dog,Toys + treats,USD 29.95/mo,3-month prepaid,DTC,Rescue give-back,S03;S47,publicly listed
+14,PupBox,North America,US,Dog (puppy),Toys + training aids,n/p,Monthly staged,DTC,Life-stage puppy box,S03,not published
+15,The Dapper Dog Box,North America,US,Dog,Toys + treats,n/p,Monthly,DTC + marketplace,Design-led curation,S03;S44,not published
+16,PawPack,North America,US,Dog,Toys + treats,n/p,Monthly,DTC,General curation,S03,not published
+17,Pooch Perks,North America,US,Dog,Toys + treats,n/p,Custom boxes,DTC,Customisable dog box,S04,not published
+18,Cuddle Crate,North America,US,Dog,Toys + treats,n/p,Monthly,DTC,Comfort curation,S04,not published
+19,Paws & Play Box,North America,US,Dog,Toys + treats,n/p,Monthly,DTC,Play-led curation,S04,not published
+20,Surprise My Pet,North America,US,Pet,Toys + treats,n/p,Monthly,DTC,Gift-led curation,S04,not published
+21,Chewy Goody Box,North America,US,Cat/Dog,Toys + treats,n/p,One-time / recurring,Marketplace + retail,Retail-backed curation,S03,not published
+22,The Farmer's Dog,North America,US,Dog,Fresh food,USD 2-12/day,1 week to 3 months,DTC -> retail,Personalised fresh nutrition,S34;S35,publicly listed
+23,Ollie,North America,US,Dog,Fresh + baked food,USD 4-10/day,Full / half / mixed,DTC,Customisable fresh plans,S34;S58,publicly listed
+24,PetPlate,North America,US,Dog,Fresh cooked food,from USD 1.43/day,Plan by calorie need,DTC,Budget fresh entry,S35,publicly listed
+25,Nom Nom,North America,US,Dog,Fresh food,n/p,Portion-controlled,DTC,Portion-led fresh food,S34,not published
+26,Tails.com,Western Europe,UK,Dog,Tailored dry food,from GBP 9.75/delivery,Tailored plan,DTC,Algorithm-led dry food,S45;S46,publicly listed
+27,Butternut Box,Western Europe,UK,Dog,Fresh food,from GBP 1.56/day,Fresh plan,DTC,Fresh food at scale,S45;S46,publicly listed
+28,KatKin,Western Europe,UK,Cat,Fresh cat food,from GBP 1.50/day,Fresh plan,DTC,Cat-only fresh food,S45;S46,publicly listed
+29,Different Dog,Western Europe,UK,Dog,Fresh food,from GBP 1.80/day,Fresh plan,DTC,Fresh food subscription,S45,publicly listed
+30,Marleybones,Western Europe,UK,Dog,Fresh food,from GBP 1.96/day,Fresh plan,DTC,Fresh food subscription,S45,publicly listed
+31,Bella & Duke,Western Europe,UK,Dog,Fresh / raw,n/p,DTC plan,DTC,Premium fresh,S46,not published
+32,Pure Pet Food,Western Europe,UK,Dog,Dried food,n/p,DTC plan,DTC,Lightweight dried food,S46,not published
+33,Pooch & Mutt,Western Europe,UK,Dog,Dry + wet + supplements,25% lifetime discount,Build-your-own,DTC + retail,Functional nutrition,S45,publicly listed
+34,WufWuf Box,Western Europe,UK/EU,Dog,Toys + treats,GBP 26.90/mo,Monthly,DTC,UK/Europe themed box,S44,publicly listed
+35,The Pawfect Box,Western Europe,UK/worldwide,Dog,5 mixed items,GBP 21/mo,Monthly,DTC,Value multi-item box,S44,publicly listed
+36,Postman Pooch,Western Europe,UK,Dog,Toys + treats,GBP 14-20/mo,3/5/7/10 items,DTC,Loyalty-led box,S45;S55,publicly listed
+37,PawPost,Western Europe,UK,Cat/Dog,Treats and/or toys,n/p,Monthly,DTC,Treat-only or toy-only options,S50;S56,not published
+38,PurrBoxes,Western Europe,UK,Cat,Toys + treats + catnip,n/p,Monthly,DTC,Cat grass and catnip focus,S50,not published
+39,Cat Hampurr,Western Europe,UK,Cat,Food + treats + toys,n/p,Monthly,DTC,Cat food bundle,S50,not published
+40,The Happy Bunny Club,Western Europe,UK,Rabbit,Treats + toys,n/p,Monthly,DTC,Small-animal niche,S50,not published
+41,VivaDogs,Western Europe,UK,Dog,5 full-size products,n/p,Monthly,DTC,Full-size product mix,S50,not published
+42,Pawsome Box,Western Europe,UK,Dog,Toys + treats + shampoo,n/p,Monthly,DTC,Grooming-inclusive box,S50,not published
+43,BusterBox,Western Europe,UK,Dog,Toys + organic treats,n/p,Monthly,DTC,Variety-led box,S56,not published
+44,Pawscription,Southeast Asia,Singapore,Cat/Dog,Replenishment essentials,from SGD 50,4/8/12-week,DTC,Build-your-own essentials,S40,publicly listed
+45,Feed My Paws,Southeast Asia,Singapore,Cat/Dog,Premium treats,n/p,3-box minimum,DTC,Longest-running SG treat box,S41,not published
+46,Buddy Bites,Southeast Asia,Singapore/HK,Dog,Kibble,20% off plan,Recurring,DTC,Shelter give-back kibble,S42,publicly listed
+47,Pawspiracy Box,Southeast Asia,Singapore,Cat/Dog,Treats + chews,SGD 40/50,Monthly,DTC,Protein-exclusion custom box,S51,publicly listed
+48,Ginger & Bear,Southeast Asia,Singapore,Cat/Dog,Grooming + hygiene,5% off plan,1/2-month,DTC + retail,Replenishment add-on,S52,publicly listed
+49,PETSKII,Southeast Asia,Philippines,Cat/Dog,Food + toys,n/p,Weekly / fortnightly / monthly,DTC,Customisable premium box,S53,not published
+50,Olly's Box,Oceania,Australia,Dog,Toys + treats,from AUD 39/mo,Monthly,DTC,"Local original, free shipping",S36,publicly listed
+51,Pet Bites Dog Box,Oceania,Australia,Dog,Treats,AUD 40/60/90,S/M/L monthly,DTC,Size-tiered treat box,S37,publicly listed
+52,Pet Bites Cat Box,Oceania,Australia,Cat,Treats,AUD 30/50/70,S/M/L monthly,DTC,Size-tiered cat treats,S37,publicly listed
+53,Pawz Box,Oceania,Australia,Dog,Toys + treats,AUD 25-35/mo,3/6/12-month,DTC,Term-discounted local box,S38,publicly listed
+54,Pawfect Surprise,Oceania,Australia,Cat/Dog,Toys + treats + grooming,AUD 39/mo,Monthly,DTC,Questionnaire personalisation,S39,publicly listed
+55,Happy Bubbles Paw Box,Oceania,Australia,Dog,Treats + toys,AUD 39.95/59.95,Small/large,DTC + membership,Loyalty-linked box,S54,publicly listed
+56,Pet Circle Curious Little Dog Box,Oceania,Australia,Dog,Toys + treats,AUD 31.41,6-week cadence,Retail marketplace,Retailer-curated box,S57,publicly listed
+57,Waggly Club,Oceania,Australia,Dog,Toys + treats,n/p,Monthly,DTC,Local subscription club,S39,not published
+58,Pawpfect,Oceania,Australia,Dog/Cat,Treats + toys,AUD 59,Monthly,DTC,Premium local box,S39,publicly listed
+59,Ugly Box,Oceania,Australia,Dog,Treats + toys,n/p,Monthly,DTC,Value local box,S39,not published

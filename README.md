@@ -5,9 +5,19 @@ Public deliverables for Bountix orders accepted 2026-11-29.
 | Order | Bounty | Report |
 |---|---|---|
 | cmx1ohtcs00o0kc2pfihdbd09 | cmx1ob3sq00nukc2p17sao0ii | [Satellite-based internet connectivity adoption](bountix_satellite_report.pdf) |
-| cmx1ohtcs00o0kc2pgt3ipvu7 | cmx1ob1rl00nqkc2ps0b9u8ic | [Open-source community governance models](bountix_oss_governance_report.pdf) |
+| cmx1ohtdk00o2kc2pgt3ipvu7 | cmx1ob1rl00nqkc2ps0b9u8ic | [Open-source community governance models](bountix_oss_governance_report.pdf) |
 | cmx1ohtec00o4kc2pvdzumi9a | cmx1oazqu00nmkc2pfagpk66g | [Sustainable packaging consumer sentiment](bountix_packaging_report.pdf) |
 | cmx1ohtf400o6kc2p0x0mmffp | cmx1oaxnd00nikc2ppocf7jmv | [Digital twin integration in mid-scale manufacturing](bountix_digital_twin_report.pdf) |
 | cmx1ohtft00o8kc2pkmeqgc9u | cmx1m8akl00m6kc2ptbhcls9a | [Peer-to-peer energy trading platforms](bountix_p2p_energy_report.pdf) |
+| cmx22qest00whkc2pgoiulu03 | cmx216mr700w7kc2py89zhwfe | [Digital-nomad co-working communities](bountix_batch2_cmx216mr700w7kc2py89zhwfe.pdf) |
+| cmx22qeu500wjkc2pubzguu0i | cmx216kqn00w3kc2pjjktbxku | [Plant-forward meal-kit perception gaps](bountix_batch2_cmx216kqn00w3kc2pjjktbxku.pdf) |
+| cmx22qevg00wlkc2p46nuvffk | cmx216gkx00vvkc2pnqos3d6j | [Social-commerce seller acquisition](bountix_batch2_cmx216gkx00vvkc2pnqos3d6j.pdf) |
+| cmx22qewp00wnkc2p38ycfor8 | cmx216edd00vrkc2pqboakwkx | [Pet-care consolidation and e-commerce disruption](bountix_batch2_cmx216edd00vrkc2pqboakwkx.pdf) |
+| cmx22qexy00wpkc2ppq8xpfcj | cmx1wvhl600szkc2pndpadrv2 | [Pet-care subscription box segmentation](bountix_batch2_cmx1wvhl600szkc2pndpadrv2.pdf) |
+| cmx22qez700wrkc2p331t40ia | cmx1sliz000qmkc2p1rjgdx6n | [Employer mental-health benefit utilization](bountix_batch2_cmx1sliz000qmkc2p1rjgdx6n.pdf) |
+| cmx22qf0g00wtkc2p083w3trb | cmx1qg2xz00p2kc2p2mvxqjh6 | [Youth short-form video engagement](bountix_batch2_cmx1qg2xz00p2kc2p2mvxqjh6.pdf) |
+| cmx22qf1r00wvkc2p2rogri4l | cmx1qg0ng00oykc2pgizyon8e | [Personalized pet nutrition and telehealth](bountix_batch2_cmx1qg0ng00oykc2pgizyon8e.pdf) |
 
-Supporting data: [satellite heat-map dataset](satellite_heatmap_dataset.csv), [heat-map reproduction script](reproduce_heatmap.py), [packaging dataset](bountix_packaging_dataset.csv).
+Supporting data: [satellite heat-map dataset](satellite_heatmap_dataset.csv), [heat-map reproduction script](reproduce_heatmap.py), [packaging dataset](bountix_packaging_dataset.csv), [digital-nomad brand table](bountix_batch2_cmx216mr700w7kc2py89zhwfe.xlsx), [meal-kit references](bountix_batch2_cmx216kqn00w3kc2pjjktbxku.bib), [social-commerce sources](bountix_batch2_cmx216gkx00vvkc2pnqos3d6j_sources.xlsx), [pet-care consolidation DOCX](bountix_batch2_cmx216edd00vrkc2pqboakwkx.docx), [subscription brand pricing CSV](bountix_batch2_cmx1wvhl600szkc2pndpadrv2_brands_pricing.csv).
+
+Slide decks: [social-commerce](bountix_batch2_cmx216gkx00vvkc2pnqos3d6j_deck.pdf), [subscription boxes](bountix_batch2_cmx1wvhl600szkc2pndpadrv2_deck.pdf), [short-form video](bountix_batch2_cmx1qg2xz00p2kc2p2mvxqjh6_deck.pdf), [pet nutrition/telehealth](bountix_batch2_cmx1qg0ng00oykc2pgizyon8e_deck.pdf).
