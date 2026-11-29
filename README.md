@@ -17,6 +17,11 @@ Public deliverables for Bountix orders accepted 2026-11-29.
 | cmx22qez700wrkc2p331t40ia | cmx1sliz000qmkc2p1rjgdx6n | [Employer mental-health benefit utilization](bountix_batch2_cmx1sliz000qmkc2p1rjgdx6n.pdf) |
 | cmx22qf0g00wtkc2p083w3trb | cmx1qg2xz00p2kc2p2mvxqjh6 | [Youth short-form video engagement](bountix_batch2_cmx1qg2xz00p2kc2p2mvxqjh6.pdf) |
 | cmx22qf1r00wvkc2p2rogri4l | cmx1qg0ng00oykc2pgizyon8e | [Personalized pet nutrition and telehealth](bountix_batch2_cmx1qg0ng00oykc2pgizyon8e.pdf) |
+| cmx25ihqu0102kc2pm6rmpzu8 | cmx25g42h00zakc2pnqpxpg5y | [Pet-care subscription box market 2024-2027](bountix_cmx25g42h00zakc2pnqpxpg5y.pdf) |
+| cmx25ihq40100kc2plni1wn2e | cmx25g63y00zekc2pco1rw84h | [Synthetic biology in agricultural inputs 2024-2028](bountix_cmx25g63y00zekc2pco1rw84h.pdf) |
+| cmx25ihpc00zykc2pc52gxark | cmx25g8b800zikc2psbmtslix | [Eldercare technology market 2024-2027](bountix_cmx25g8b800zikc2psbmtslix.pdf) |
+| cmx25ihog00zwkc2pafebjt3w | cmx25gack00zmkc2pf1ddvpkj | [Vertical farming commercialization](bountix_cmx25gack00zmkc2pf1ddvpkj.pdf) |
+| cmx25ihen00zukc2pf6z5wjs8 | cmx25gch100zqkc2p0svufzlz | [Water reuse and desalination industry 2024-2027](bountix_cmx25gch100zqkc2p0svufzlz.pdf) |
 
 Supporting data: [satellite heat-map dataset](satellite_heatmap_dataset.csv), [heat-map reproduction script](reproduce_heatmap.py), [packaging dataset](bountix_packaging_dataset.csv), [digital-nomad brand table](bountix_batch2_cmx216mr700w7kc2py89zhwfe.xlsx), [meal-kit references](bountix_batch2_cmx216kqn00w3kc2pjjktbxku.bib), [social-commerce sources](bountix_batch2_cmx216gkx00vvkc2pnqos3d6j_sources.xlsx), [pet-care consolidation DOCX](bountix_batch2_cmx216edd00vrkc2pqboakwkx.docx), [subscription brand pricing CSV](bountix_batch2_cmx1wvhl600szkc2pndpadrv2_brands_pricing.csv).
 
