@@ -65,3 +65,16 @@ Companion files: [battery company XLSX](bountix_cmx29qul3012fkc2pzfb7ajt4_compan
 Companion files: [exec summary](bountix_cmx2bvkno013ukc2ppsz999qk_exec.pdf), [pricing CSV](bountix_cmx2bvkno013ukc2ppsz999qk_pricing.csv), [synthesis matrix](bountix_cmx2bvmrq013ykc2p1hfa6608_matrix.pdf), [exec summary](bountix_cmx2bvown0142kc2phyr2xqr1_exec.pdf), [data appendix CSV](bountix_cmx2bvown0142kc2phyr2xqr1_data.csv), [case comparison table](bountix_cmx2bvr1b0146kc2pflonrbur_table.pdf), [checklist handout](bountix_cmx2bvr1b0146kc2pflonrbur_checklist.pdf), [barrier matrix CSV](bountix_cmx2bvt6l014akc2pdep9m3n1_matrix.csv), [scenario CSV](bountix_cmx2bvt6l014akc2pdep9m3n1_scenarios.csv).
 
 Reproduction scripts: [source_cmx2bvkno013ukc2ppsz999qk.py](source_cmx2bvkno013ukc2ppsz999qk.py), [source_cmx2bvmrq013ykc2p1hfa6608.py](source_cmx2bvmrq013ykc2p1hfa6608.py), [source_cmx2bvown0142kc2phyr2xqr1.py](source_cmx2bvown0142kc2phyr2xqr1.py), [source_cmx2bvr1b0146kc2pflonrbur.py](source_cmx2bvr1b0146kc2pflonrbur.py), [source_cmx2bvt6l014akc2pdep9m3n1.py](source_cmx2bvt6l014akc2pdep9m3n1.py).
+
+
+## 2026-11-29 batch 6 (research reports)
+
+| Order ID | Bounty ID | Report |
+| --- | --- | --- |
+| cmx2e34lu0162kc2ptf2510wh | cmx2e0sz0015akc2p8f1ca1ue | [Tele-vet & smart feeding devices 2024-2027](bountix_cmx2e0sz0015akc2p8f1ca1ue.pdf) |
+| cmx2e34l40160kc2psi3zx46r | cmx2e0v0w015ekc2p08w35x9o | [Gamification in enterprise safety training](bountix_cmx2e0v0w015ekc2p08w35x9o.pdf) |
+| cmx2e34ke015ykc2p9y7hp62d | cmx2e0x5d015ikc2p1056o2vx | [Cold-chain biopharma market entry in LMICs 2025-2028](bountix_cmx2e0x5d015ikc2p1056o2vx.pdf) |
+| cmx2e34jp015wkc2pktdf06u5 | cmx2e0z6l015mkc2pdwkkkn80 | [Desalination byproduct reuse stakeholder perceptions](bountix_cmx2e0z6l015mkc2pdwkkkn80.pdf) |
+| cmx2e34iw015ukc2piyiqn1vv | cmx2e117q015qkc2p3tsmcd4f | [Syn-bio industrial enzymes market 2024-2027](bountix_cmx2e117q015qkc2p3tsmcd4f.pdf) |
+
+Companion files: [tele-vet source-bib DOCX](bountix_cmx2e0sz0015akc2p8f1ca1ue_sources.docx), [safety-training BibTeX](bountix_cmx2e0v0w015ekc2p08w35x9o.bib), [LMIC cold-chain dashboard XLSX](bountix_cmx2e0x5d015ikc2p1056o2vx_dashboard.xlsx), [desalination cost-benefit XLSX](bountix_cmx2e0z6l015mkc2pdwkkkn80_costbenefit.xlsx), [desalination 10-slide deck](bountix_cmx2e0z6l015mkc2pdwkkkn80_deck.pdf), [enzyme forecast XLSX](bountix_cmx2e117q015qkc2p3tsmcd4f_forecast.xlsx), [enzyme 8-slide deck](bountix_cmx2e117q015qkc2p3tsmcd4f_deck.pdf).
