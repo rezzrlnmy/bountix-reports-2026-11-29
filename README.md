@@ -127,3 +127,15 @@ Companion files: [tele-vet source-bib DOCX](bountix_cmx2e0sz0015akc2p8f1ca1ue_so
 | cmx2qy3kp01nykc2p8d1ijxwp | cmx2qwxa701nikc2p8cw5edba | [Global solid-state battery manufacturing landscape 2025-2030](bountix_cmx2qwxa701nikc2p8cw5edba.pdf) |
 | cmx2qy3jt01nwkc2p5nfjhris | cmx2qwzd501nmkc2p4ipsuvig | [Municipal waste-to-energy policy and landfill diversion (15 jurisdictions)](bountix_cmx2qwzd501nmkc2p4ipsuvig.pdf) |
 | cmx2qy3j101nukc2p9myayrx0 | cmx2qx1h801nqkc2pp5w1kg8u | [Global telemedicine reimbursement models and patient access](bountix_cmx2qx1h801nqkc2pp5w1kg8u.pdf) |
+
+## 2026-11-30 batch 10 (research reports)
+
+| Order ID | Bounty ID | Report | Raw URL |
+| --- | --- | --- | --- |
+| cmx2t39fe01q1kc2puqa35eey | cmx2t1tmu01p9kc2pevp3636m | [Pet food subscription boxes: retention, churn & unit economics 2024-2026](bountix_cmx2t1tmu01p9kc2pevp3636m.pdf) | [raw](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx2t1tmu01p9kc2pevp3636m.pdf) |
+| cmx2t39en01pzkc2ps1hhzlne | cmx2t1vwd01pdkc2pixno6si8 | [Accessibility compliance gaps in G7 & ASEAN government portals](bountix_cmx2t1vwd01pdkc2pixno6si8.pdf) | [raw](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx2t1vwd01pdkc2pixno6si8.pdf) |
+| cmx2t39dx01pxkc2pglul0oor | cmx2t1y5h01phkc2p10ceg0mr | [Modular & prefabricated construction: costs, codes & adoption barriers](bountix_cmx2t1y5h01phkc2p10ceg0mr.pdf) | [raw](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx2t1y5h01phkc2p10ceg0mr.pdf) |
+| cmx2t39d201pvkc2pubct6wu3 | cmx2t209601plkc2pp9d53sl4 | [Used construction-equipment trading platforms 2024-2027](bountix_cmx2t209601plkc2pp9d53sl4.pdf) | [raw](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx2t209601plkc2pp9d53sl4.pdf) |
+| cmx2t39c201ptkc2puceh4fgm | cmx2t22b101ppkc2pkzdbxb9o | [Remote-first hiring & urban office vacancy in 10 global cities 2022-2026](bountix_cmx2t22b101ppkc2pkzdbxb9o.pdf) | [raw](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx2t22b101ppkc2pkzdbxb9o.pdf) |
+
+Companion files: [pet-food one-page summary](bountix_cmx2t1tmu01p9kc2pevp3636m_summary.pdf), [accessibility criteria CSV](cmx2t1vwd01pdkc2pixno6si8_criteria.csv), [accessibility reproduction script](cmx2t1vwd01pdkc2pixno6si8_repro.py), [modular policy brief](bountix_cmx2t1y5h01phkc2p10ceg0mr_policy_brief.pdf), [equipment two-page data appendix](bountix_cmx2t209601plkc2pp9d53sl4_appendix.pdf), [equipment raw data CSV](bountix_cmx2t209601plkc2pp9d53sl4_data.csv), [remote-work one-page exec summary](bountix_cmx2t22b101ppkc2pkzdbxb9o_exec_summary.pdf).

@@ -1,0 +1,63 @@
+platform,model,fees,regions,verified_review_count_public,source_ids
+MachineryTrader,Classified listings; dealer subscription,Not published; third-party est. USD 99–299/listing/month; no sale commission [S17],US; international listings,"1,470 Google Play ratings (all ratings, not verified purchases) [S16]","S16,S17,S44"
+IronPlanet,Timed online auction / buy now,Buyer fee per lot; 2.95% card fee [S10]; seller commission by quote,Global,"n/d — Trustpilot profile found, total not captured [S37]","S8,S9,S10,S37"
+Ritchie Bros. Auction,Live unreserved auction + online bid,"Buyer fee 10%≤USD30k; 5.5% to USD75k; flat USD4,125 above (secondary) [S11]",~170 countries [S4],227 Trustpilot reviews (all reviews; includes Verified labels) [S36],"S4,S5,S6,S11,S36"
+Mascus,Fixed-price listing / dealer portal,Monthly or per-ad from price list [S14]; secondary est. EUR50–300/month [S43],43 sites; 27 offices; 30+ languages [S12],n/d — no verified-review count published,"S12,S13,S14,S15,S43"
+Machineryline,Classified ads; PRO dealer packages,Free ad entry; PRO price not published [S18],"80 countries, 5 continents [S18]","n/d — seller reviews offered, count not published [S18]",S18
+HeavyMart,Used-equipment listings,Not published,Asia; Singapore seller base [S31],n/d — testimonials only [S31],S31
+Cat Used / Certified Used,OEM/dealer certified resale,Dealer-managed; no public tariff,Global dealer network [S38],n/a — dealer channel,"S38,S39"
+SaleMyMachine.com,Managed listing + inspection/finance,Not published,"India, 35 states/UTs [S19]",n/d — no verified-review count published,"S19,S20"
+IronTread,Managed marketplace; auction/direct/rental,Not published,India [S21],n/d — no verified-review count published,S21
+Maquinalista,Listings + 'send proposal' leads,Not published,Brazil [S22],n/d — CNPJ check stated; no review count [S22],S22
+Elebbre,Owned inventory + auctions,Not published,"Brazil, Chile, Peru [S23]",n/d — no verified-review count published,S23
+ACM Africa,Free classifieds + dealer tiers + auctions,"Zero commission; R599 / R999 / R2,499 per month [S24]",All 54 African countries [S24],"n/d — trust score exists, count not published [S24]","S24,S25"
+Antbuildz,Rental + buy/sell marketplace,2.5% new / 5% used transaction fee [S27]; free listings [S29],"SG, MY, PH, ID, TH, VN [S26]",n/d — listings reviewed in 24h; no review count [S29],"S26,S27,S28,S29"
+Bruto Brasil,Marketplace + graded quality seal,Not published,Brazil [S30],n/d — no verified-review count published,S30
+Assetshare,Rental marketplace with escrow,Not published,South Africa [S41],n/d — no verified-review count published,S41
+
+source_id,title,url
+S1,Growth Market Reports — Used Construction Equipment Market (2024 base; 2033 forecast),https://growthmarketreports.com/report/used-construction-equipment-market
+S2,SkyQuestt — Used Construction Equipment Market (2024/2025/2033 figures),https://www.skyquestt.com/report/used-construction-equipment-market
+S3,Growth Market Reports — Heavy Equipment Auction Platform Market (2024 base; 2033 forecast),https://growthmarketreports.com/report/heavy-equipment-auction-platform-market
+S4,"RB Global Inc., Form 10-K FY2023, filed 28 Feb 2024 (SEC)",https://www.sec.gov/Archives/edgar/data/1046102/000162828024007570/rba-20231231.htm
+S5,"Ritchie Bros. Auctioneers, Form 10-K FY2022, filed 21 Feb 2023 (SEC)",https://www.sec.gov/Archives/edgar/data/1046102/000155837023001652/rba-20221231x10k.htm
+S6,"RB Global — FY2024 results press release, Business Wire, 18 Feb 2025",https://www.businesswire.com/news/home/20250218757724/en
+S7,Equipment Finance News — RB Global FY2024 revenue/GTV summary,https://equipmentfinancenews.com/news/construction/rb-global-revenue-rises-as-auction-activity-increased-at-yearend/
+S8,IronPlanet — IronClad Assurance® inspection page (official),https://www.ironplanet.com/ironclad-assurance
+S9,IronPlanet — Terms and Conditions / IronClad Assurance Policy (official),https://www.ironplanet.com/main/ironclad.jsp
+S10,IronPlanet — Buyer fees (official; fee shown per listing),https://www.ironplanet.com/buyer-fees
+S11,Machinery List — published fee comparison for heavy-equipment channels (secondary),https://machinerylist.com/blog/cost-to-sell-heavy-equipment-fees
+S12,"RB Global / Mascus press release — 25 years and 10 years with Ritchie Bros., Prowly, 22 Sep 2026",https://ritchie-bros.prowly.com/471828-mascus-marks-25-years-of-taking-used-equipment-online-and-a-decade-with-ritchie-bros
+S13,Mascus — About Mascus (official scale figures),https://www.mascus.co.uk/about-mascus
+S14,"Mascus — General Terms of Service, last modified 1 Jul 2020 (official)",https://www.mascus.com/general-terms
+S15,"Ritchie Bros. blog — '5 reasons to sell your equipment on a listing website: Mascus', 16 Nov 2023",https://blog.rbauction.com/5-reasons-to-sell-your-equipment-on-a-listing-website-mascus/
+S16,Google Play — MachineryTrader: Buy Equipment app (review and download counts),https://play.google.com/store/apps/details?id=sandhills.machinery.app
+S17,FleetNow — Machinery Trader cost guide (third-party estimate; not a seller quote),https://buyfleetnow.com/news/how-much-does-machinery-trader-cost/
+S18,Machineryline — About us / seller services (official scale figures),https://machineryline.ph/
+S19,SaleMyMachine.com — About Us (official company-reported counts and services),https://salemymachine.com/about-us
+S20,India Manufacturing Review — SaleMyMachine vendor profile (interview figures),https://www.indiamanufacturingreview.com/magazine/vendor/salemymachine-indias-first-marketplace-for-used-construction-equipments-cid-10426.html
+S21,IronTread — LinkedIn company page (self-described managed marketplace),https://www.linkedin.com/company/irontread
+S22,Maquinalista — used-machine search results (official listing count and CNPJ verification),https://www.maquinalista.com/buscar/
+S23,"Revista MT — Elebbre marketplace revenue and auction scale, Brazil/Chile/Peru",https://revistamt.com.br/Noticias/Exibir/elebbre-oferece-equipamentos-por-meio-de-marketplace
+S24,"ACM Africa — FAQ (fees, 54 countries, verification, explicit no-inspection disclaimer)",https://acmafrica.com/faq
+S25,ACM Africa — homepage (pan-African positioning),https://acmafrica.com/
+S26,"Antbuildz — homepage (founding year, AI positioning, 100,000+ listings, country coverage)",https://antbuildz.com/
+S27,Antbuildz — Buy and Sell Agreement (published transaction fees and staged payment release),https://antbuildz.com/pages/buy_sell_agreement
+S28,Antbuildz — FAQ (free sign-up; no commission statement applies to rental side),https://antbuildz.com/faq
+S29,Antbuildz — Become a Partner (free listings; 24-hour review),https://antbuildz.com/partnersguide
+S30,Bruto Brasil / usadosmaquinas.com.br — Selo Bruto de Qualidade seal rules,https://usadosmaquinas.com.br/
+S31,HeavyMart — homepage (Asia used-equipment marketplace; seller testimonials),https://www.heavymart.com/
+S32,"Autocar Professional — ICEMA on used-equipment imports and CEV Stage V, India",https://www.autocarpro.in/news/clean-rules-for-new-machines-open-doors-for-old-ones-construction-equipment-makers-flag-used-import-surge-133644
+S33,IMARC Group — India CE emission norms: cost step-up and demand shift to used/rental,https://www.imarcgroup.com/insight/emission-norms-impact-on-india-construction-equipment-market
+S34,Global Infrastructure Hub — Global Infrastructure Outlook ($94tn need / $15tn gap to 2040),https://outlook.gihub.org/
+S35,Equipment India — Off-Highway Research India CE unit forecasts and NIP INR 111 lakh crore,https://equipmentindia.com/construction-machinery-news/top-equipment-news/webexclusive/Chasing-Growth-/128008
+S36,Trustpilot — Ritchie Bros review profile (227 reviews displayed),https://www.trustpilot.com/review/www.rbauction.com
+S37,Trustpilot — IronPlanet review profile,https://www.trustpilot.com/review/www.ironplanet.com
+S38,Caterpillar — Warranty Coverage and Registration (Cat Certified Used),https://www.cat.com/en_US/support/maintenance/warranty.html
+S39,Cat Used — Certified Used value page (up to 140-point inspection),https://catused.cat.com/content.aspx?content=valuePage
+S40,Arizton press release via ABNewswire — Southeast Asia used CE market 2024/2030,https://www.abnewswire.com/pressreleases/southeast-asia-used-construction-equipment-market-to-reach-usd-239-billion-by-2030-indonesia-vietnam-philippines-lead-expansion-fueled-by-455-gdp-growth-arizton_769605.html
+S41,TuksNovation — Assetshare portfolio page (South African escrow rental marketplace),https://tuksnovation.co.za/portfolio/assetshare/
+S42,For Construction Pros — RDO on used-equipment supply and longer machine lives,https://www.forconstructionpros.com/business/business-services/financing-insurance-leasing/article/22926720/rdo-equipment-co-what-a-difference-a-year-makes-the-state-of-used-equipment-market
+S43,Iron Mart Online — secondary fee comparison with Mascus subscription range,https://www.ironmartonline.com/blog/best-platforms-for-selling-used-dozers-2026-guide/
+S44,MachineTrader UK / Sandhills East — advertising information (official),https://www.machinerytrader.co.uk/info/advertising
+S45,Construction Technology Today — post-Budget 2024 industry quotes (INR 100 crore MSME machinery guarantee fund),https://www.constructiontechnology.in/public/productsdetail/key-quotes-on-indias-post-budget-2024-raction
