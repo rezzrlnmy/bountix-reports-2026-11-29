@@ -1,0 +1,55 @@
+bounty_id,cmx2mobzp01j7kc2p8ob5tglb
+
+common_input,optimistic,conservative,basis
+horizon_years,10,10,analyst-set; 10-year NPV per vehicle
+discount_rate_real,0.04,0.08,"analyst-set; anchored to ICCT 9.5% [5] and HM Treasury 3.5%/3% [25,26]"
+annual_km,60000,30000,"analyst-set; ICCT 15,000 km case, sensitivity to 60,000 km [5]"
+currency,real 2026 USD,real 2026 USD,analyst-set; FX assumption 1 EUR = 1.10 USD
+
+city,scenario,pathway,energy_price,energy_unit,consumption_per_km,capex_usd,infra_allocated_usd,maintenance_usd_per_km,residual_share,npv_usd
+Los Angeles metro,optimistic,Battery-electric van,0.14,kWh/km,0.3,62000,4000,0.06,0.2,107262
+Los Angeles metro,optimistic,Hydrogen fuel-cell van,6.0,kg H2/km,0.035,85000,12000,0.09,0.15,234383
+Los Angeles metro,optimistic,Drop-in HVO van,1.1,L/km,0.16,48000,500,0.11,0.18,181846
+Los Angeles metro,conservative,Battery-electric van,0.24,kWh/km,0.38,78000,14000,0.08,0.1,122850
+Los Angeles metro,conservative,Hydrogen fuel-cell van,14.0,kg H2/km,0.045,120000,45000,0.13,0.05,315211
+Los Angeles metro,conservative,Drop-in HVO van,1.6,L/km,0.2,48000,2000,0.15,0.1,142389
+London,optimistic,Battery-electric van,0.16,kWh/km,0.3,62000,4000,0.06,0.2,110182
+London,optimistic,Hydrogen fuel-cell van,7.0,kg H2/km,0.035,85000,12000,0.09,0.15,251416
+London,optimistic,Drop-in HVO van,1.25,L/km,0.16,48000,500,0.11,0.18,193526
+London,conservative,Battery-electric van,0.3,kWh/km,0.38,78000,14000,0.08,0.1,127440
+London,conservative,Hydrogen fuel-cell van,16.0,kg H2/km,0.045,120000,45000,0.13,0.05,333328
+London,conservative,Drop-in HVO van,1.75,L/km,0.2,48000,2000,0.15,0.1,148428
+Shanghai,optimistic,Battery-electric van,0.1,kWh/km,0.3,62000,4000,0.06,0.2,101422
+Shanghai,optimistic,Hydrogen fuel-cell van,6.0,kg H2/km,0.035,85000,12000,0.09,0.15,234383
+Shanghai,optimistic,Drop-in HVO van,1.15,L/km,0.16,48000,500,0.11,0.18,185739
+Shanghai,conservative,Battery-electric van,0.16,kWh/km,0.38,78000,14000,0.08,0.1,116730
+Shanghai,conservative,Hydrogen fuel-cell van,12.0,kg H2/km,0.045,120000,45000,0.13,0.05,297093
+Shanghai,conservative,Drop-in HVO van,1.45,L/km,0.2,48000,2000,0.15,0.1,136350
+Dubai,optimistic,Battery-electric van,0.09,kWh/km,0.3,62000,4000,0.06,0.2,99962
+Dubai,optimistic,Hydrogen fuel-cell van,8.0,kg H2/km,0.035,85000,12000,0.09,0.15,268448
+Dubai,optimistic,Drop-in HVO van,0.95,L/km,0.16,48000,500,0.11,0.18,170166
+Dubai,conservative,Battery-electric van,0.16,kWh/km,0.38,78000,14000,0.08,0.1,116730
+Dubai,conservative,Hydrogen fuel-cell van,18.0,kg H2/km,0.045,120000,45000,0.13,0.05,351445
+Dubai,conservative,Drop-in HVO van,1.35,L/km,0.2,48000,2000,0.15,0.1,132324
+
+matrix_criterion,weight
+10-year NPV TCO,0.3
+Well-to-wheel GHG,0.2
+Infrastructure readiness,0.2
+Range / uptime fit,0.15
+Policy compliance,0.1
+Fuel resilience,0.05
+
+city,pathway,tco_score,ghg_score,infra_score,uptime_score,policy_score,resilience_score,weighted_total
+Los Angeles metro,Battery-electric van,4,4,5,4,5,4,4.3
+Los Angeles metro,Hydrogen fuel-cell van,1,4,2,3,4,2,2.45
+Los Angeles metro,Drop-in HVO van,2,2,5,5,1,3,3.0
+London,Battery-electric van,4,4,5,5,5,4,4.45
+London,Hydrogen fuel-cell van,1,4,3,4,4,2,2.8
+London,Drop-in HVO van,2,2,5,5,1,3,3.0
+Shanghai,Battery-electric van,4,3,5,5,4,4,4.15
+Shanghai,Hydrogen fuel-cell van,1,3,3,3,4,2,2.45
+Shanghai,Drop-in HVO van,2,2,4,5,3,3,3.0
+Dubai,Battery-electric van,4,3,3,3,4,4,3.45
+Dubai,Hydrogen fuel-cell van,1,3,1,3,4,2,2.05
+Dubai,Drop-in HVO van,2,2,5,5,3,3,3.2
