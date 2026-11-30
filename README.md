@@ -97,3 +97,14 @@ Companion files: [tele-vet source-bib DOCX](bountix_cmx2e0sz0015akc2p8f1ca1ue_so
 | cmx2idg6j01f3kc2p8c1hze1k | cmx2ibczd018hkc2pq3cyvtkr | [DTC specialty coffee market entry SEA & Middle East](bountix_cmx2ibczd018hkc2pq3cyvtkr.pdf) | [raw](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx2ibczd018hkc2pq3cyvtkr.pdf) |
 | cmx2idg5t01f1kc2pqcm8jwah | cmx2ibf6g018lkc2p1u03zoog | [Remote-first onboarding & 90-day retention](bountix_cmx2ibf6g018lkc2p1u03zoog.pdf) | [raw](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx2ibf6g018lkc2p1u03zoog.pdf) |
 | cmx2idg5101ezkc2pvqvsv3el | cmx2ibh9q018pkc2pdagpfa79 | [VR fitness platform landscape 2024-2026](bountix_cmx2ibh9q018pkc2pdagpfa79.pdf) | [raw](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx2ibh9q018pkc2pdagpfa79.pdf) |
+
+
+## 2026-11-30 batch 8 (research reports)
+
+| Order ID | Bounty ID | Report | Raw URL |
+| --- | --- | --- | --- |
+| cmx2kns4a01hxkc2pbtdckwua | cmx2kmkwc01gtkc2py5wwc6f7 | [Employee upskilling platforms & skill-outcome gaps in mid-size tech firms](bountix_cmx2kmkwc01gtkc2py5wwc6f7.pdf) | [raw](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx2kmkwc01gtkc2py5wwc6f7.pdf) |
+| cmx2kns3j01hvkc2plrlbx60f | cmx2kmn9601gxkc2p8b1oy0kr | [Water scarcity impacts on agricultural export supply chains](bountix_cmx2kmn9601gxkc2p8b1oy0kr.pdf) | [raw](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx2kmn9601gxkc2p8b1oy0kr.pdf) |
+| cmx2kns2t01htkc2prexnex78 | cmx2kmpe001h1kc2pg79mcfc5 | [Consumer trust & default-risk perception in P2P lending](bountix_cmx2kmpe001h1kc2pg79mcfc5.pdf) | [raw](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx2kmpe001h1kc2pg79mcfc5.pdf) |
+| cmx2kns2401hrkc2pq0o0uo6o | cmx2kmrm201h5kc2p8yfkwzzi | [Open-source foundation model adoption in enterprise R&D labs](bountix_cmx2kmrm201h5kc2p8yfkwzzi.pdf) | [raw](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx2kmrm201h5kc2p8yfkwzzi.pdf) |
+| cmx2kns1901hpkc2pvlyagsz0 | cmx2kmtp101h9kc2p501wd22w | [Workplace safety tech adoption in construction & last-mile logistics](bountix_cmx2kmtp101h9kc2p501wd22w.pdf) | [raw](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx2kmtp101h9kc2p501wd22w.pdf) |
