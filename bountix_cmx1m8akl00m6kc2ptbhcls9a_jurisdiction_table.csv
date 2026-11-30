@@ -1,0 +1,19 @@
+Jurisdiction,Country,Regulatory model,Governing framework,P2P permitted status,Notes
+England and Wales,United Kingdom,Sandbox,Ofgem Innovation Link / regulatory sandbox since 2017,Permitted under trial,"P2P under Ofgem-approved sandbox; Elexon settlement. Piclo, Electron, UrbanChain licensed [25]."
+France,France,Statutory framework,Energy Code (Ordinance n&deg; 2021-236 of 3 March 2021),Permitted,RECs and CECs recognised; self-consumption within same legal entity and LV substation [25].
+Germany,Germany,Statutory framework + exemptions,EEG 2023; SINTEG; E-Energy,Permitted,Energy community definition reformed; regulatory derogations via preselected showcase regions [25].
+Netherlands,Netherlands,Sandbox + statutory,Laboratorium (waivers); Energy Communities Act 2021,Permitted,Regulatory waivers for pilot projects; community energy statute [25].
+Denmark,Denmark,Pilot (real-time market),Energinet.dk; Bornholm DSO,Permitted,EcoGrid EU 2011/2013 real-time flexibility market on Bornholm [4][21].
+Poland,Poland,Statutory framework,Energy Law amendment of 28 July 2023,Permitted,Partner trade (P2P) codified in the Energy Law [12].
+Switzerland,Switzerland,Pilot / statutory,Cantonal + Swiss utility regulation,Permitted,INTELLIGENT pilots in Zug; limited commercial rollout [17].
+Ireland,Ireland,Pilot,Utility regulation; GO-P2P,Permitted,Inis M&oacute;r island pilot under INTELLIGENT [17].
+Portugal,Portugal,Pilot,EU Clean Energy Package,Permitted,Valverde pilot under U2DEMO and INTELLIGENT [18][17].
+Italy,Italy,Pilot,EU Clean Energy Package,Permitted,Vallevignale pilot under INTELLIGENT [17][18].
+Belgium,Belgium,Pilot,EU Clean Energy Package,Permitted,Klimaan pilot in Mechelen social housing [17][18].
+Australia,Australia,Commercial / regulatory,Australian federal and state regulation,Permitted,Power Ledger CESC trial and commercial deployment [8][23].
+New Zealand,New Zealand,Pilot terminated,Power Ledger,Pilot ended,Trial concluded; platform continues in other countries [8].
+Singapore,Singapore,Pilot,Retailer and utility regulation,Permitted,"SolarShare / ELECTRIFY pilot, July 2020&ndash;June 2021, 100 participants [15]."
+Malaysia,Malaysia,Regulatory sandbox,Energy Commission approval (1 Oct 2019),Permitted,NEM prosumers with TNB settlement; 8-month pilot [16].
+United States,United States,State-by-state; sandbox,State public utility commissions; NY sandbox,Permitted,Brooklyn Microgrid 2019 sandbox; varies by state [7][25].
+Japan,Japan,Pilot,Ministry partnership; utility trials,Permitted,"Osaka pilot with KEPCO, phase 1 ~10 households [8]."
+India,India,Pilot,Uttar Pradesh regulation,Permitted,"UPPCL / ISGF / Kazam Lucknow pilot, 2025 [23]."

@@ -1,0 +1,8 @@
+scenario,arithmetic,estimated_2027_mid_scale_spend_usd,basis
+conservative,USD 64.5bn x 25% x 20%,3200,Global twin market 2027 low USD 64.5bn (GVR 2025 back-calc from USD 328.51bn in 2033 at 31.1% CAGR) x 25% manufacturing share x 20% mid-scale share. Hermes (2026) estimate.
+central,USD 69bn x 30% x 25%,5200,Central case; same low market figure x 30% manufacturing share x 25% mid-scale share. Hermes (2026) estimate.
+aggressive,USD 73.5bn x 35% x 30%,7700,Global twin market 2027 high USD 73.5bn (MarketsandMarkets 2022 forecast) x 35% manufacturing share x 30% mid-scale share. Hermes (2026) estimate.
+input: global twin market 2027 low,USD 64.5bn,,Hermes (2026) back-calculation from Grand View Research (2025) USD 328.51bn in 2033 at 31.1% CAGR [5]
+input: global twin market 2027 high,USD 73.5bn,,MarketsandMarkets (2022) direct forecast [4]
+input: manufacturing share of twin spend,25% / 30% / 35%,,Hermes (2026) assumption. GVR (2025) lists manufacturing as an end-use segment but publishes no share on the public page [5]
+input: mid-scale share of manufacturing spend,20% / 25% / 30%,,Hermes (2026) assumption. GVR (2025) says large enterprises dominated in 2025 [5]; MarketsandMarkets (2022) says SMEs grow faster [4]

@@ -1,0 +1,15 @@
+workload_concern,public_cloud,on_premise,hybrid,evidence_and_caveat
+Geometry and line-layout design,Good,Good,Best,Cloud scales compute; on-prem keeps CAD data local; [5] notes cloud growth
+Physics simulation / CFD,Best,Fair,Good,Foxconn reports up to 150x faster CFD with cloud AI models — NVIDIA (2025) claim [19]
+Real-time line control and safety,Poor,Best,Best,Latency and deterministic requirements favour local execution; [42] on validation
+Predictive maintenance inference,Good,Best,Best,Bosch/HPE edge-AI pattern — HPE case (n.d.) [32]
+Regulated pharma data / GxP records,Fair,Best,Best,GVR (2025) attributes on-premise leadership to security and compliance [5]
+IP-sensitive automotive component data,Fair,Best,Best,Supplier programs favour local control; [25] and [21] keep models on-site
+Multi-site production replication,Best,Fair,Good,Foxconn OpenUSD line migration — NVIDIA (2025) claim [19]
+Vendor collaboration / shared twins,Best,Fair,Good,Gartner (2025): APIs used by 20% of finalists vs 12% overall [6]
+Legacy PLC / OT integration,Fair,Good,Best,Rockwell virtual commissioning pattern — Rockwell case (n.d.) [30]
+Data residency and sovereignty,Fair,Best,Best,GVR (2025) compliance finding [5]
+Cost variability and budget control,Fair,Good,Fair,Cloud opex vs capex; no sourced total-cost benchmark in corpus
+Disaster recovery and backup,Best,Fair,Best,General cloud property; no plant-specific sourced metric
+Operator training and visualisation,Good,Good,Best,INVISTA training twin — AWS blog (n.d.) [29]; Yara — Microsoft (2026) [28]
+Model validation and audit trail,Fair,Good,Best,V&V review identifies unresolved objectives — academic (2024) [42]
