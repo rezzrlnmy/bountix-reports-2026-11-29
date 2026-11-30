@@ -112,3 +112,13 @@ Companion files: [tele-vet source-bib DOCX](bountix_cmx2e0sz0015akc2p8f1ca1ue_so
 | cmx2mqcau01jxkc2pfcc0by8x | cmx2mobzp01j7kc2p8ob5tglb | [Decarbonization pathways for last-mile delivery fleets](bountix_cmx2mobzp01j7kc2p8ob5tglb.pdf) | [raw](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx2mobzp01j7kc2p8ob5tglb.pdf) |
 | cmx2mqca201jvkc2prorjliq1 | cmx2moe2501jbkc2pgau898ez | [Workforce retention and upskilling in remote-first fintech](bountix_cmx2moe2501jbkc2pgau898ez.pdf) | [raw](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx2moe2501jbkc2pgau898ez.pdf) |
 | cmx2mqc9701jtkc2pen21s3eb | cmx2mog5301jfkc2p9lnjdh4r | [Consumer trust in biometric payment systems 2024-2027](bountix_cmx2mog5301jfkc2p9lnjdh4r.pdf) | [raw](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx2mog5301jfkc2p9lnjdh4r.pdf) |
+
+## 2026-11-30 batch 9 (research reports)
+
+| Order ID | Bounty ID | Report | Raw URL |
+| --- | --- | --- | --- |
+| cmx2osxqi01m5kc2pqrhyblw9 | cmx2ork7101l1kc2pgl93eyei | [Global accessibility gaps in digital public services 2023-2026](bountix_cmx2ork7101l1kc2pgl93eyei.pdf) | [raw](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx2ork7101l1kc2pgl93eyei.pdf) |
+| cmx2osxps01m3kc2pmeqhxwdt | cmx2ormbs01l5kc2pjwh97phg | [Urban air-quality citizen-science networks: data quality & policy uptake in 15 cities](bountix_cmx2ormbs01l5kc2pjwh97phg.pdf) | [raw](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx2ormbs01l5kc2pjwh97phg.pdf) |
+| cmx2osxoz01m1kc2pt6f5k2ng | cmx2orogt01l9kc2pi7wl1gw7 | [Short-term rental regulation & community impact across 20 markets 2022-2025](bountix_cmx2orogt01l9kc2pi7wl1gw7.pdf) | [raw](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx2orogt01l9kc2pi7wl1gw7.pdf) |
+| cmx2osxo701lzkc2pj8jrtdwo | cmx2orqiz01ldkc2pasnlrfhw | [Workforce reskilling in logistics amid automation 2024-2027](bountix_cmx2orqiz01ldkc2pasnlrfhw.pdf) | [raw](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx2orqiz01ldkc2pasnlrfhw.pdf) |
+| cmx2osxnd01lxkc2pbh2s49gv | cmx2orsm401lhkc2pjhdpnsm6 | [Pharmaceutical cold-chain logistics: excursions, costs & mitigation](bountix_cmx2orsm401lhkc2pjhdpnsm6.pdf) | [raw](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx2orsm401lhkc2pjhdpnsm6.pdf) |
