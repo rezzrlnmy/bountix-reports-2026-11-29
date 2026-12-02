@@ -163,5 +163,20 @@ Companion files: [AI code-gen sources XLSX](bountix_cmx2v773d01r5kc2ptucknjxy_so
 | cmx1ohtft00o8kc2pkmeqgc9u | cmx1m8akl00m6kc2ptbhcls9a | [Peer-to-peer energy trading platforms](bountix_cmx1m8akl00m6kc2ptbhcls9a.pdf) | [raw](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx1m8akl00m6kc2ptbhcls9a.pdf) |
 | cmx1lbfrp00kskc2pwstf0f01 | cmx1hwa8600hqkc2p0d2ashdz | [Global adoption of solar-PV](bountix_cmx1hwa8600hqkc2p0d2ashdz.pdf) | [raw](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx1hwa8600hqkc2p0d2ashdz.pdf) |
 
-Companion files: [satellite heat-map dataset](bountix_cmx1ob3sq00nukc2p17sao0ii_heatmap.csv), [satellite heat-map](bountix_cmx1ob3sq00nukc2p17sao0ii_heatmap.png), [satellite sources XLSX](bountix_cmx1ob3sq00nukc2p17sao0ii_sources.xlsx), [open-source governance matrix CSV](bountix_cmx1ob1rl00nqkc2ps0b9u8ic_matrix.csv), [open-source governance recommendation DOCX](bountix_cmx1ob1rl00nqkc2ps0b9u8ic_recommendation.docx), [packaging dataset CSV](bountix_cmx1oazqu00nmkc2pfagpk66g_dataset.csv), [packaging R&D brief PDF](bountix_cmx1oazqu00nmkc2pfagpk66g_rd_brief.pdf), [digital-twin matrix CSV](bountix_cmx1oaxnd00nikc2ppocf7jmv_matrix.csv), [digital-twin spend estimate CSV](bountix_cmx1oaxnd00nikc2ppocf7jmv_spend_estimate.csv), [P2P energy jurisdiction table CSV](bountix_cmx1m8akl00m6kc2ptbhcls9a_jurisdiction_table.csv), [P2P energy policy recommendations PDF](bountix_cmx1m8akl00m6kc2ptbhcls9a_policy_recommendations.pdf), [solar-PV annex PDF](bountix_cmx1hwa8600hqkc2p0d2ashdz_annex.pdf), [solar-PV interactive dashboard HTML](bountix_cmx1hwa8600hqkc2p0d2ashdz_dashboard.html).
+## 2026-12-01 batch 13 (Bountix pipeline — 10 orders)
+
+| Order ID | Bounty ID | Report |
+| --- | --- | --- |
+| cmx52lxfs02jjkc2pgbp5mrfk | cmx52lxfs02jjkc2pgbp5mrfk | [Credential adoption & stackable certifications](bountix_cmx52lxfs02jjkc2pgbp5mrfk.pdf) |
+| cmx52lxez02jhkc2ptzlhjuyn | cmx52kxr402ijkc2pp51uu4hf | [Workforce cybersecurity skills shortage](bountix_cmx52lxez02jhkc2ptzlhjuyn.pdf) |
+| cmx52lxe802jfkc2pmqhxwkls | cmx52kzyw02inkc2p0pz9f6sp | [DeSci funding & open-access dissemination](bountix_cmx52lxe802jfkc2pmqhxwkls.pdf) |
+| cmx52lxde02jdkc2pv4bigw2m | cmx52l2f402irkc2po2qendow | [AI diagnostics adoption by health-system income](bountix_cmx52lxde02jdkc2pv4bigw2m.pdf) |
+| cmx52lxci02jbkc2piruztds3 | cmx52l4o602ivkc2pdobosjsl | [Single-use packaging & consumer expectations](bountix_cmx52lxci02jbkc2piruztds3.pdf) |
+| cmx50grua02i1kc2p56exbj59 | cmx50fi3o02gxkc2pqgtyri7l | [Wearable health monitors & elderly uptake](bountix_cmx50grua02i1kc2p56exbj59.pdf) |
+| cmx50grtk02hzkc2pt679es93 | cmx50fkdn02h1kc2pr275ma63 | [Rooftop solar cost-benefit in mid-density cities](bountix_cmx50grtk02hzkc2pt679es93.pdf) |
+| cmx50grss02hxkc2psmzlp3a8 | cmx50fmnq02h5kc2pbxnndpsl | [Alternative-protein growth & consolidation 2022-2026](bountix_cmx50grss02hxkc2psmzlp3a8.pdf) |
+| cmx50grs202hvkc2pz8fztq13 | cmx50foti02h9kc2p03pv1azd | [Hybrid work psychological toll & benefit](bountix_cmx50grs202hvkc2pz8fztq13.pdf) |
+| cmx50grr802htkc2putsrwbnd | cmx50fqxv02hdkc2pl92fd5xk | [Autonomous drone-last-mile regulatory landscape](bountix_cmx50grr802htkc2putsrwbnd.pdf) |
+
+Companion files: [summary CSV per order](bountix_cmx50grr802htkc2putsrwbnd_sources.md), [sources per order](bountix_cmx50grs202hvkc2pz8fztq13_sources.md), [sources per order](bountix_cmx50grss02hxkc2psmzlp3a8_sources.md), [sources per order](bountix_cmx50grua02i1kc2p56exbj59_sources.md), [sources per order](bountix_cmx52lxci02jbkc2piruztds3_sources.md), [sources per order](bountix_cmx52lxde02jdkc2pv4bigw2m_sources.md), [sources per order](bountix_cmx52lxez02jhkc2ptzlhjuyn_sources.md), [sources per order](bountix_cmx52lxfs02jjkc2pgbp5mrfk_sources.md), [timeline figure](fig_ai_diagnostics_timeline.png), [AI-diagnostics timeline PNG](fig_ai_diagnostics_timeline.png), [report HTML](bountix_cmx50grtk02hzkc2pt679es93.html).
 
