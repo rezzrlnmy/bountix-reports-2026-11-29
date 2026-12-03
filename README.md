@@ -180,3 +180,9 @@ Companion files: [AI code-gen sources XLSX](bountix_cmx2v773d01r5kc2ptucknjxy_so
 
 Companion files: [summary CSV per order](bountix_cmx50grr802htkc2putsrwbnd_sources.md), [sources per order](bountix_cmx50grs202hvkc2pz8fztq13_sources.md), [sources per order](bountix_cmx50grss02hxkc2psmzlp3a8_sources.md), [sources per order](bountix_cmx50grua02i1kc2p56exbj59_sources.md), [sources per order](bountix_cmx52lxci02jbkc2piruztds3_sources.md), [sources per order](bountix_cmx52lxde02jdkc2pv4bigw2m_sources.md), [sources per order](bountix_cmx52lxez02jhkc2ptzlhjuyn_sources.md), [sources per order](bountix_cmx52lxfs02jjkc2pgbp5mrfk_sources.md), [timeline figure](fig_ai_diagnostics_timeline.png), [AI-diagnostics timeline PNG](fig_ai_diagnostics_timeline.png), [report HTML](bountix_cmx50grtk02hzkc2pt679es93.html).
 
+## 2026-12-03 batch 14 (1 order)
+
+| Order ID | Bounty ID | Report |
+| --- | --- | --- |
+| cmx7r25ge03ubkc2p3w7p3ndy | cmx7oweou03sjkc2ploh4aq4h | [Data-portability obligations for cross-border SaaS SMEs](bountix_cmx7oweou03sjkc2ploh4aq4h.pdf) |
+
