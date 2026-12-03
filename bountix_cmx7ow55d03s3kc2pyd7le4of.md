@@ -1,0 +1,186 @@
+# Global Trends in Gig-Economy Worker Classification Policies, 2020-2025
+
+A comparative analysis of six jurisdictions, with legislative trends, enforcement mechanisms and reported impacts
+
+*Research report  |  Prepared for Bountix  |  3 December 2026  |  Junior industry research*
+
+## Executive summary
+
+Between 2020 and 2025 the central question in platform labour regulation shifted from whether platform workers are employees to how, and where, that question should be decided. Six jurisdictions examined here - the United Kingdom, Australia, Spain, California, India and the European Union - converge on three trends. First, statutory and judicial authority has moved toward a rebuttable presumption of employment, placing the burden on the platform to prove genuine self-employment. Spain's Riders' Law and the EU Platform Work Directive do this most explicitly, while the UK Supreme Court's Uber decision and California's ABC test reach similar effects through fact-finding and a strict three-part test. Second, jurisdictions have diversified beyond reclassification. Australia created a distinct category of employee-like workers with access to minimum standards and unfair-deactivation remedies; India built a registration-and-welfare architecture financed by aggregator contributions; California preserved contractor status in exchange for earnings guarantees, health subsidies and accident insurance through Proposition 22. Third, algorithmic management has become a regulatory object in its own right, triggering transparency, human-oversight and data-protection duties in Spain and the EU. The practical consequence is fragmentation. A driver in Madrid may be presumed an employee, a driver in California may be an independent contractor with a statutory earnings floor, an employee-like worker in Australia may receive Fair Work Commission-backed protections without employment, and a worker in India may be entitled to a state welfare fund without any reclassification. For remote-first marketplace operators, compliance cannot be designed at the level of a single global policy: entity choice, pricing, scheduling, deactivation and data flows each carry jurisdictional consequences. This report maps the rules, dates and enforcement mechanisms, profiles two contrasting cases, and identifies where the evidence on worker and operator outcomes remains thin. All figures are attributed to named public sources or labelled as illustrative assumptions.
+
+## 1. Scope, method and what this report does not do
+
+This report examines how six jurisdictions regulated the employment status of people working through digital platforms between 2020 and 2025, across driver-delivery, freelance-creative and care work. The United Kingdom, Australia, Spain, California, India and the European Union were chosen because each produced a documented statutory, constitutional or judicial development that changed the practical stakes of classification. Together they span common-law and civil-law systems, federal and unitary structures, and courts, legislatures, ballot initiatives and transnational regulation.
+
+The method is documentary. Primary sources were used where they exist: statutes, statutory instruments, reported judgments, the EU directive text, and official gazette or register notices. Secondary commentary explains context and reception only. No interviews or proprietary platform data were used. Dates follow their legal meaning: enactment, publication, and commencement or transposition deadline; where emergency legislation was later ratified, both dates are noted. Freelance-creative and care work are covered only where classification rules reach them, so those segments are areas of partial coverage rather than fully comparable categories. The report is policy and legal analysis, not legal advice.
+
+## 2. Why classification is contestable
+
+Classification disputes disagree about which facts matter and who must prove them. Four features explain the divergence.
+
+The substantive tests differ in structure. The UK uses a statutory category of worker between employment and self-employment, defined by personal service and subordination. Australia has historically tested control, organisation, financial risk and tools at common law, and since 2024 requires an explicit whole-of-relationship assessment. California uses a bright-line three-part test. Spain and the EU use rebuttable presumptions that reverse the ordinary burden of proof. India often begins with social-security definitions rather than an employment test, shifting the question from contract status to eligibility for a welfare scheme.
+
+A presumption is not a test. It changes who must prove what, not the relationship itself. Spain presumes dependent employment where delivery is algorithmically managed, but the platform can rebut the presumption by showing that an exclusion applies. The EU directive does the same: a rebuttable presumption applies where facts indicate direction and control, and the platform must prove that no employment relationship exists. California's ABC test differs in form: the hiring entity must satisfy all three prongs, and failure of any one makes the worker an employee. The practical effect can resemble a presumption, but the architecture matters for appeals, evidence and remedy.
+
+Algorithms now supply the evidence. Ratings, dispatch logic, acceptance rates and deactivation triggers are treated as control. In Spain algorithmic management is a condition of the presumption; in the EU it triggers separate transparency and human-oversight duties regardless of classification. The more a platform manages work through software, the stronger the case for employment and the greater its disclosure obligations.
+
+## 3. The six jurisdictions
+
+### 3.1 United Kingdom: worker status and the factual inquiry
+
+English law distinguishes employees, workers and the self-employed. The category that mattered most here is worker, an intermediate status entitling a person to certain protections, most importantly the national minimum wage and paid holiday, without all employment rights.
+
+Uber BV v Aslam [2021] UKSC 5 (19 February 2021) is the leading authority. The Supreme Court held unanimously that private hire drivers using the Uber application were workers under section 230(3)(b) of the Employment Rights Act 1996, not employees or independent contractors. It rejected Uber's reliance on the written service agreement: terms purporting to characterise the relationship or exclude statutory rights were void where inconsistent with the factual arrangement. A driver was working, for working-time purposes, whenever the application was on, the driver was within the licensed territory and was ready and willing to accept trips, not only while driving.
+
+The judgment confirms that written labels are not determinative, establishes a factual and time-based working-time rule, and shows that a platform can be liable where the contracting entity is a different offshore group company. It did not create a general presumption; it applied a statutory definition to detailed findings. Enforcement runs through employment tribunals, subject to access, time and cost limits. Its practical significance is therefore largest for drivers who can realistically bring claims, and for platforms that must price waiting time and on-duty hours.
+
+### 3.2 Australia: whole-of-relationship test and employee-like workers
+
+Australia has long treated employee and contractor status as a common-law question, with statutory definitions layered on top. The Closing Loopholes reforms made classification more explicit.
+
+From 26 August 2024, section 15AA of the Fair Work Act 2009 (Cth) requires the ordinary meanings of employee and employer to be determined by the real substance, practical reality and true nature of the relationship, having regard to the totality of the relationship. The contract remains relevant but is not decisive. A contractor above the contractor high income threshold may opt out and remain a contractor; the threshold was A$175,000 from 1 July 2024 and is indexed. Below it, contractors gained access to the Fair Work Commission's unfair contract terms jurisdiction, and from 26 February 2025 a worker below the threshold with six months' service could seek unfair deactivation or unfair termination remedies.
+
+The reforms also created employee-like workers, a deliberate alternative to reclassification. The Fair Work Commission can set minimum standards for certain road transport contractors and digital platform workers and resolve services-contract disputes. Australia chose protection without status: a worker may receive enforceable minimums and procedural rights while remaining outside employment. Commencement was staged between 2024 and 2025, so the table treats 26 August 2024 as the key update and 26 February 2025 as a subsequent phase.
+
+### 3.3 Spain: statutory presumption for algorithmic delivery
+
+Spain moved fastest. Royal Decree-Law 9/2021 of 11 May 2021, the Riders' Law, was published on 12 May 2021 and came into force on 12 August 2021; it was ratified by Law 12/2021 of 28 September 2021. It added Additional Provision 23 to the Workers' Statute.
+
+The provision presumes that paid delivery or distribution of consumer products is within employment law where the employer exercises organisational, management and control powers, directly, indirectly or implicitly, through algorithmic management of the service or working conditions via a digital platform. The presumption is rebuttable. Works councils also gain a right to information about the parameters, rules and instructions on which algorithms and AI systems affecting working conditions, access to and maintenance of employment are based.
+
+The law responded to Spanish case law, including the Supreme Court's 2020 Glovo judgment, which had already treated some riders as employees. Its contribution is a statutory trigger keyed to algorithmic management rather than a fact-specific inquiry. Coverage is the trade-off: it targets delivery and distribution of consumer products, not all platform work, and excludes certain activities such as transport under administrative authorisation. Algorithmic design is therefore legally consequential; a platform claiming flexibility must show how work is actually organised.
+
+### 3.4 California: the ABC test and the Proposition 22 bargain
+
+California's approach is the most explicit doctrinally. In Dynamex Operations West, Inc. v. Superior Court (2018) 4 Cal.5th 903, the California Supreme Court adopted the ABC test for wage-order purposes, reversing the older common-law weighting and placing the burden on the hiring entity. A worker is an employee unless the entity proves all three prongs: the worker is free from control and direction, both under contract and in fact; the work is outside the usual course of the entity's business; and the worker is customarily engaged in an independently established trade, occupation or business of the same nature.
+
+Assembly Bill 5, signed in September 2019, codified the ABC test in the Labor Code and related statutes from 1 January 2020, subject to exemptions. Reclassification and litigation rose sharply. Many network companies reclassified drivers as employees, and the industry responded with a ballot initiative.
+
+Proposition 22, the Protect App-Based Drivers and Services Act, passed in November 2020 with 58 per cent of the vote and was codified at Business and Professions Code sections 7448-7467, effective 16 December 2020. It preserves independent-contractor status if the network company does not unilaterally set specific dates, times or minimum logged-on hours; does not require acceptance of any specific request as a condition of access; allows work for other network companies outside engaged time; and does not restrict other lawful work. In return it provides guaranteed minimum earnings, quarterly health care subsidies and occupational accident insurance, while excluding drivers from most labour-code protections and from workers' compensation.
+
+In Castellanos v. State of California, the California Supreme Court unanimously upheld Proposition 22 on 25 July 2024. It held that voters may legislate on workers' compensation, that the term 'unlimited' was ambiguous, and that the Legislature lacks sole authority to create and enforce a workers' compensation system. It left open whether future legislation granting such benefits would be constitutional.
+
+### 3.5 India: definitions, registration and a welfare architecture
+
+India embeds classification in social-security law rather than a general employment test. The Code on Social Security, 2020 defines a gig worker as a person who performs work or participates in a work arrangement and earns from it outside a traditional employer-employee relationship. Platform work is a work arrangement outside that relationship in which organisations or individuals use an online platform to access others to solve specific problems or provide services for payment; a platform worker is a person engaged in platform work. Aggregators must contribute 1-2 per cent of turnover, capped at 5 per cent of payouts, to fund welfare schemes, and the Code contemplates registration and a social-security fund.
+
+The Rajasthan Platform Based Gig Workers (Registration and Welfare) Act, 2023 (Act No. 29 of 2023) is the first state law of its kind. It received assent on 24 July 2023 and was notified on 14 September 2023. It requires registration of gig workers, aggregators and certain primary employers, establishes a Welfare Board and Welfare Fund, and provides a cess of 1-2 per cent per booking. Its focus is eligibility and financing, not reclassification: a registered gig worker is not thereby an employee.
+
+The distinction matters. A worker can be covered by a welfare scheme and receive contributory benefits while remaining outside employment. That is a portable-benefit model in embryo, complementing rather than replacing classification. The Code supplies definitions by notification; state laws and rules supply the machinery, so the effective date of any entitlement varies and should not be inferred from the parent statute.
+
+### 3.6 European Union: the Platform Work Directive
+
+The EU produced the first transnational framework. Directive (EU) 2024/2831 of 23 October 2024 on improving working conditions in platform work was published on 11 November 2024 and entered into force shortly after; Member States had to transpose it by 2 December 2026.
+
+Article 5 creates a rebuttable legal presumption of employment. The relationship between a digital labour platform and a person performing platform work is presumed to be employment where facts indicating direction and control, under national law, collective agreements or practice and with reference to Court of Justice case law, are found. The platform bears the burden of proving no employment relationship. The presumption applies in administrative and judicial status proceedings, but not in tax, criminal or social-security proceedings unless a Member State decides otherwise.
+
+Algorithmic management is separately regulated. Platforms must disclose the systems they use, the main parameters and the grounds for significant decisions, ensure ongoing human oversight, and take account-restriction, suspension or termination decisions through a human being. Workers may demand an explanation, human review with a substantiated response within two weeks, and rectification or adequate compensation. Prohibited uses include automated monitoring of emotional or psychological state and predictive systems that identify people likely to exercise fundamental rights such as union membership or striking.
+
+Other duties cover risk assessment, violence and harassment, information and consultation of workers' representatives, and declaration of platform work to authorities at least every six months. Member States must impose effective, dissuasive penalties and may not reduce existing protection. The directive's significance is procedural as much as substantive: a common compliance calendar and a transparency right for representatives that did not previously exist at EU level.
+
+## 4. Comparison table
+
+The table maps each jurisdiction's key rule and the date it was enacted, commenced or last updated. Adoption and commencement are distinguished because several measures entered force after a delay.
+
+| Jurisdiction | Key classification rule (label) | Instrument | Date enacted / updated | Enforcement and consequence |
+|---|---|---|---|---|
+| United Kingdom | Worker status (intermediate category); factual inquiry; no statutory presumption | Employment Rights Act 1996, s.230; Uber BV v Aslam [2021] UKSC 5 | Judgment 19 Feb 2021 | Employment tribunal; minimum wage and paid holiday for on-app time; inconsistent contract terms void |
+| Australia | Employee vs independent contractor; whole-of-relationship test; separate employee-like worker category | Fair Work Act 2009 (Cth) ss.15AA-15AD; Closing Loopholes No. 2 Act 2024 | s.15AA from 26 Aug 2024; employee-like remedies from 26 Feb 2025 | FWC minimum standards; unfair contract terms; unfair deactivation/termination; opt-out above income threshold |
+| Spain | Rebuttable presumption of dependent employment for algorithmic delivery | Workers' Statute, Additional Provision 23; RDL 9/2021; ratified by Law 12/2021 | In force 12 Aug 2021 (adopted 11 May 2021; ratified 28 Sep 2021) | Presumption; platform bears rebuttal; works-council algorithmic information; OSH duties |
+| California, USA | ABC test (all three prongs); Proposition 22 contractor carve-out with benefits | Dynamex (2018) 4 Cal.5th 903; AB5 (2019); Prop 22, B&P; Code ss.7448-7467 | AB5 from 1 Jan 2020; Prop 22 from 16 Dec 2020; upheld 25 Jul 2024 | Wage claims; guaranteed earnings, health subsidies, accident insurance; no workers' compensation |
+| India | Statutory definitions of gig/platform worker; registration and welfare; no reclassification | Code on Social Security 2020 ss.2(35), 2(60), 2(61), 113-114; Rajasthan Act 29 of 2023 | Rajasthan assent 24 Jul 2023; notified 14 Sep 2023 | Registration; Welfare Board and Fund; 1-2% turnover contribution (cap 5% of payouts); 1-2% cess per booking |
+| European Union | Rebuttable legal presumption of employment; algorithmic management duties | Directive (EU) 2024/2831 of 23 Oct 2024 (OJ 11 Nov 2024) | Adopted 23 Oct 2024; transposition by 2 Dec 2026 | National implementing procedures; burden on platform; human review; penalties; declaration duty |
+
+Table 1. Classification rules, dates and enforcement consequences across the six jurisdictions. Dates are commencement or operative dates unless labelled as adoption, assent or judgment.
+
+## 5. Enforcement mechanisms
+
+Six mechanisms recur, operating in combination.
+
+Burden allocation is the most consequential. Where the law presumes employment the platform must prove the contrary; under a strict conjunctive test the hiring entity must prove all elements; where the law is silent the worker bears the ordinary burden. The choice shapes strategy more than the wording of a definition, because it determines what evidence a platform must assemble and how early.
+
+Forum determines procedure and remedy. UK tribunals, the Fair Work Commission and civil courts in California and India decide status claims; the EU requires effective and impartial dispute resolution; inspectorates and regulators handle registration, reporting and penalties. One operating model can generate parallel proceedings: unpaid wages, an algorithmic decision-making inquiry and a social-security assessment.
+
+Evidence has become algorithmic. Rating distributions, dispatch logs, acceptance thresholds, shift offers and deactivation records are central exhibits. Platforms must be able to obtain and explain them. This is why human-oversight and explanation duties matter even where the classification test is unchanged: they create a documentary record for a later status dispute.
+
+Sanctions vary. Unpaid wages and holiday pay are the common monetary remedy; some regimes add penalties for algorithmic or reporting breaches; registration and contribution failures can trigger fund liability. In Spain, misclassification can trigger occupational-safety and health duties that would not otherwise apply. In India, unregistered aggregators lose access to the welfare mechanism rather than facing a direct employment penalty.
+
+Protection can be portable without status. India's fund, California's benefits and Australia's minimum standards provide floors or benefits without employment. The design question is whether benefits attach to the platform, the worker or the transaction. Transaction-level contributions are easier to administer but less portable; worker-level entitlements are more portable but harder to finance. Enforcement capacity remains the weakest link: claims are costly, time limits short, and many workers unaware of a claim. Cross-border platforms complicate jurisdiction and enforcement of judgments.
+
+## 6. Case snapshots
+
+### 6.1 Favourable to reclassification: Uber BV v Aslam [2021] UKSC 5
+
+The case began as a claim by two London private-hire drivers for minimum wage and holiday pay. Uber argued that drivers contracted with passengers, with Uber as booking agent only, and that the written agreements confirmed that structure. The Supreme Court rejected both: Uber London contracted as principal and drivers worked for it under workers' contracts. The agreements could not determine the question because they conflicted with the actual arrangement - drivers could not practically negotiate terms, Uber set pay, and drivers had to perform the work personally.
+
+The reasoning treats factual substance over contractual form, examining price control, term-setting, substitution and how the application functioned. It also treated time when the application was active, the driver was in the licensed area and ready to accept work as working time, converting availability into payable time.
+
+For the comparative record the case is favourable to reclassification: it moved drivers into the protected worker category with minimum-wage and holiday entitlements, without making them employees or creating a blanket presumption. Its force lies in the depth of inquiry and the principle that a platform cannot contract out of statutory protection through a sophisticated service agreement. It is now a standard reference in challenges to algorithmic scheduling and deactivation, even where the statutory test differs.
+
+### 6.2 Resistant to reclassification: Castellanos v. State of California (2024)
+
+Proposition 22 was a legislative answer, passed by voters rather than courts, to the reclassification wave set by Dynamex and AB5. It preserved contractor status for app-based drivers in exchange for guaranteed minimum earnings, health care subsidies and occupational accident insurance. Challengers argued it violated the state constitution's workers' compensation provisions by removing drivers from that system and limiting the Legislature's ability to restore protections.
+
+The California Supreme Court rejected the challenge on 25 July 2024. Voters may exercise initiative power on workers' compensation; the term 'unlimited' was ambiguous; and the Legislature lacks sole authority to create and enforce a workers' compensation system. The Court declined to decide whether future legislation granting such benefits would be constitutional, leaving the question open.
+
+The case is resistant in an important sense: protection is delivered without employment status. The result is hybrid, with the platform free to classify drivers as contractors while bearing specified financial obligations. Ballot initiatives can thus produce durable policy without legislative consensus, and constitutional litigation may confirm rather than overturn a political settlement. The limits are real: benefits are platform-specific, exclusions are broad, and the room for future legislation remains unsettled.
+
+## 7. Reported impacts and the limits of the evidence
+
+Policy reports assert that reclassification raises costs, reduces flexibility or suppresses demand. The evidence is uneven, and this report is cautious about causal claims.
+
+For workers, the clearest effects are procedural and relational. Reclassification changes access to minimum wage, holiday, sick pay and unfair-dismissal protection, and changes the tribunal or agency a worker can approach. Intermediate categories can deliver some benefits while preserving flexibility, which may explain their appeal. But benefits are only as good as enforcement: a right requiring a contested claim, an adviser and months of proceedings may deliver less than its text suggests. Uber illustrates the reverse - entitlements that depend on drivers being able to bring and prove claims.
+
+For operators, reported effects cluster around pricing, product design and risk allocation. Platforms respond to classification risk by changing scheduling, acceptance rules, deactivation thresholds, insurance and contract language. Some changes are lawful responses to new duties; others move the factual indicators that courts examine. A platform that reshapes its interface to avoid the appearance of control may also reduce management quality and worker transparency.
+
+At market level, the defensible observation is fragmentation: different cost structures for the same service create incentives for operating-model differentiation, regulatory arbitrage and sometimes consolidation. These are plausible mechanisms, not measured effects. The evidence gap is itself a finding: few credible causal estimates exist of a specific rule's effect on earnings, costs or entry, and studies rely on self-reported surveys, platform disclosures or litigation-selected outcomes. Rigorous work would need worker-platform panel data, administrative welfare records and designs that separate classification from concurrent wage, tax and immigration policy.
+
+## 8. Implications for remote-first marketplace companies
+
+Three practical conclusions follow. First, jurisdiction is a design variable, not a back-office parameter. Entity structure, the worker's location, the contracting entity, payment routes and data flows all affect the applicable rule and forum. A global contract assuming one classification will fail in some markets; a jurisdiction-specific classification memorandum for each material segment, updated on statutory or judicial change, is the safer approach.
+
+Second, observable facts matter more than labels. Scheduling controls, minimum log-on times, mandatory acceptance, route assignment, pricing and deactivation authority evidence control. A company seeking flexibility should document why those features are absent or limited, and avoid designs whose only effect is to look flexible. A company accepting employment-style control should price the resulting obligations rather than assume a contractual label will prevail.
+
+Third, separate status from benefits. Classification determines the core relationship; benefits, insurance, registration and reporting can be designed separately and ported more easily. India's welfare model and California's benefit package show that status and protection differ. A benefits layer can operate across jurisdictions while classification is conceded jurisdiction by jurisdiction. That is no substitute for getting status right, but it reduces the cost of error at the periphery.
+
+The EU deadline of 2 December 2026 is a forcing event: platforms must map algorithmic systems, assess risks, design human oversight and prepare disclosure. The work is evidentiary and procedural, manageable if started early. The risk is treating transposition as documentation while leaving operations unchanged; the substantive presumption will still be applied through national law.
+
+## 9. Limitations
+
+The analysis is limited to six jurisdictions and to publicly available sources. It does not cover all platform activities: care work and freelance-creative platforms are mentioned only where the classification rules reach them, and many have little platform-specific regulation. It does not assess the tax, social-security or immigration consequences of reclassification, which often differ from employment-law outcomes. It relies on secondary sources for reception and implementation, which may lag statutory change. The report should be read as a map of the legal architecture, not as a prediction of individual outcomes.
+
+## Sources
+
+1. 1. European Union, Directive (EU) 2024/2831 of the European Parliament and of the Council of 23 October 2024 on improving working conditions in platform work, OJ L, 2024/2831, 11 November 2024. https://eur-lex.europa.eu/eli/dir/2024/2831/oj
+
+2. 2. Publications Office of the European Union, Directive (EU) 2024/2831, OJ L series, 11 November 2024 (CELEX 32024L2831). https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024L2831
+
+3. 3. International Labour Organization, Gig economy (topic page). https://www.ilo.org/topics/gig-economy
+
+4. 4. Supreme Court of the United Kingdom, Uber BV and others v Aslam and others [2021] UKSC 5, judgment of 19 February 2021. https://www.supremecourt.uk/cases/uksc-2019-0029
+
+5. 5. The National Archives (UK), Caselaw: Uber BV and others v Aslam and others, [2021] UKSC 5. https://caselaw.nationalarchives.gov.uk/uksc/2021/5
+
+6. 6. UK Parliament, House of Commons Library, Uber at the Supreme Court: Who is a worker? Research Briefing CBP-11385, 22 February 2021. https://commonslibrary.parliament.uk/research-briefings/cbp-11385/
+
+7. 7. Fair Work Ombudsman, Independent contractor changes, published 12 April 2024, updated 26 August 2024. https://www.fairwork.gov.au/about-us/workplace-laws/legislation-changes/closing-loopholes/independent-contractor-changes
+
+8. 8. Federal Register of Legislation (Australia), Fair Work Legislation Amendment (Closing Loopholes No. 2) Act 2024 (Cth), 2024. https://www.legislation.gov.au/C2024A00002/latest
+
+9. 9. European Agency for Safety and Health at Work, Spain: the Riders' Law, new regulation on digital platform work (policy case study), 2021. https://healthy-workplaces.osha.europa.eu/sites/hwc/files/hwc/publication/Spain_Riders_Law_new_regulation_digital_platform_work.pdf
+
+10. 10. Eurofound, Riders' law, Platform Work Repository, 2021. https://apps.eurofound.europa.eu/platformeconomydb/riders-law-105142
+
+11. 11. California Department of Industrial Relations, Independent contractor versus employee (ABC test guidance), 2020. https://www.dir.ca.gov/dlse/FAQ_IndependentContractor.htm
+
+12. 12. Duane Morris LLP, California's Supreme Court Decides Gig Economy Drivers Are Independent Contractors, 12 August 2024. https://www.duanemorris.com/alerts/californias_supreme_court_decides_gig_economy_drivers_are_independent_contractors_0824.html
+
+13. 13. Evans, Blight & Galletly LLP, The Gig Continues: California Supreme Court Upholds Proposition 22, 2024. https://www.ebglaw.com/workforce-bulletin/the-gig-continues-california-supreme-court-upholds-proposition-22
+
+14. 14. PRS India, The Rajasthan Platform Based Gig Workers (Registration and Welfare) Act, 2023 (Act No. 29 of 2023), 2023. https://prsindia.org/files/bills_acts/acts_states/rajasthan/2023/Act29of2023Rajasthan.pdf
+
+15. 15. PRS India, The draft Karnataka Platform based Gig Workers (Social Security and Welfare) Bill, 2024 (legislative brief), 2024. https://prsindia.org/bills/state-legislative-briefs/the-draft-karnataka-platform-based-gig-workers-social-security-and-welfare-bill-2024
+
+16. 16. Government of India, Ministry of Labour and Employment, The Code on Social Security, 2020 (Act No. 36 of 2020), 2020. https://www.labour.gov.in/static/uploads/2025/07/b0620548445580767b5c0d18c95c26f7.pdf
+
+17. 17. India Code, The Code on Social Security, 2020 (Act No. 36 of 2020), 2020. https://www.indiacode.nic.in/handle/123456789/22074
