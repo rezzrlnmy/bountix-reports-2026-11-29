@@ -248,3 +248,9 @@ Companion files: [summary CSV per order](bountix_cmx50grr802htkc2putsrwbnd_sourc
 | cmx4f15lx0216kc2palqafqw6 | cmx4f06z7020qkc2p9dj4yncd | [cmx4f06z7020qkc2p9dj4yncd, 7333 words](bountix_cmx4f06z7020qkc2p9dj4yncd.pdf) |
 | cmx4f15mp0218kc2p1gy6ofs6 | cmx4f04q5020mkc2pxj4aaxgg | [cmx4f04q5020mkc2pxj4aaxgg, 5984 words](bountix_cmx4f04q5020mkc2pxj4aaxgg.pdf) |
 | cmx4f15ni021akc2p8vf3wmwu | cmx4f02dg020ikc2pfblujhkm | [cmx4f02dg020ikc2pfblujhkm, 5854 words](bountix_cmx4f02dg020ikc2pfblujhkm.pdf) |
+
+## 2026-12-03 batch 23b (1 order)
+
+| Order ID | Bounty ID | Report |
+| --- | --- | --- |
+| cmx4cvzs50209kc2pipo4ytq7 | cmx4cunqc01zzkc2pnepbci4x | [Water-treatment membrane technologies: innovation pipelines and municipal adoption barriers (7,583 words)](bountix_cmx4cunqc01zzkc2pnepbci4x.pdf) |
