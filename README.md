@@ -184,7 +184,7 @@ Companion files: [summary CSV per order](bountix_cmx50grr802htkc2putsrwbnd_sourc
 
 | Order ID | Bounty ID | Report |
 | --- | --- | --- |
-| cmx7r25ge03ubkc2p3w7p3ndy | cmx7oweou03sjkc2ploh4aq4h | [Data-portability obligations for cross-border SaaS SMEs](bountix_cmx7oweou03sjkc2ploh4aq4h.pdf) |
+| cmx7owzbd03snkc2plk0814ar | cmx7oweou03sjkc2ploh4aq4h | [Data-portability obligations for cross-border SaaS SMEs](bountix_cmx7oweou03sjkc2ploh4aq4h.pdf) |
 
 
 ## 2026-12-03 batch 15 (1 order)
