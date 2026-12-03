@@ -228,3 +228,9 @@ Companion files: [summary CSV per order](bountix_cmx50grr802htkc2putsrwbnd_sourc
 | Order ID | Bounty ID | Report |
 | --- | --- | --- |
 | cmx7owzdr03stkc2p7vlkfvye | cmx7ow7gd03s7kc2pvuwp8276 | [Productivity and burnout signals among fully remote knowledge workers](bountix_cmx7ow7gd03s7kc2pvuwp8276.pdf) |
+
+## 2026-12-03 batch 22 (1 order)
+
+| Order ID | Bounty ID | Report |
+| --- | --- | --- |
+| cmx7owzd003srkc2pykn5utvs | cmx7ow9we03sbkc2ppjktuev8 | [Nudging interventions and promotion behaviour: systematic literature review](bountix_cmx7ow9we03sbkc2ppjktuev8.pdf) |
