@@ -222,3 +222,9 @@ Companion files: [summary CSV per order](bountix_cmx50grr802htkc2putsrwbnd_sourc
 | Order ID | Bounty ID | Report |
 | --- | --- | --- |
 | cmx7owzei03svkc2pk7qm4x80 | cmx7ow55d03s3kc2pyd7le4of | [Gig-economy worker classification policies 2020-2025](/root/.hermes/cache/scratch/bountix-reports/bountix_cmx7ow55d03s3kc2pyd7le4of.markdown) |
+
+## 2026-12-03 batch 21 (1 order)
+
+| Order ID | Bounty ID | Report |
+| --- | --- | --- |
+| cmx7owzdr03stkc2p7vlkfvye | cmx7ow7gd03s7kc2pvuwp8276 | [Productivity and burnout signals among fully remote knowledge workers](bountix_cmx7ow7gd03s7kc2pvuwp8276.pdf) |
