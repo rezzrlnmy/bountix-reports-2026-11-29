@@ -204,3 +204,9 @@ Companion files: [summary CSV per order](bountix_cmx50grr802htkc2putsrwbnd_sourc
 | Order ID | Bounty ID | Report |
 | --- | --- | --- |
 | cmx7r25e403u5kc2pph7s3ex9 | cmx7r1e6p03tvkc2pndsynsnh | [Return-rate reduction in sustainable apparel retail](bountix_cmx7r1e6p03tvkc2pndsynsnh.pdf) |
+
+## 2026-12-03 batch 18 (1 order)
+
+| Order ID | Bounty ID | Report |
+| --- | --- | --- |
+| cmx7r25d903u3kc2pinud043o | cmx7r1gny03tzkc2ped960i5i | [Digital identity verification standards and consumer trust](bountix_cmx7r1gny03tzkc2ped960i5i.pdf) |
