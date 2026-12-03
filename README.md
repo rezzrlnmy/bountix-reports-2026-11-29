@@ -198,3 +198,9 @@ Companion files: [summary CSV per order](bountix_cmx50grr802htkc2putsrwbnd_sourc
 | Order ID | Bounty ID | Report |
 | --- | --- | --- |
 | cmx7r25ex03u7kc2pk6huknr5 | cmx7r1brl03trkc2pfusqiykj | [Monetization diversity in niche micro-SaaS acquisitions](bountix_cmx7r1brl03trkc2pfusqiykj.pdf) |
+
+## 2026-12-03 batch 17 (1 order)
+
+| Order ID | Bounty ID | Report |
+| --- | --- | --- |
+| cmx7r25e403u5kc2pph7s3ex9 | cmx7r1e6p03tvkc2pndsynsnh | [Return-rate reduction in sustainable apparel retail](bountix_cmx7r1e6p03tvkc2pndsynsnh.pdf) |
