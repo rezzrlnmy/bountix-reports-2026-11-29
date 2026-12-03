@@ -1,0 +1,89 @@
+row_id,role,firm_size_band,sca_tool,incident_12m,review_cadence,documented_policy,confidence_1_5,ai_tool_used,ai_license_tracked,commercial_copyleft_pref,named_owner,unresolved_freq,playbook_value,label
+S001,Engineering manager,50-100,1,0,1,1,4,1,1,1,1,2,5,labelled estimate
+S002,Engineering manager,101-250,1,1,2,0,3,1,0,0,1,3,5,labelled estimate
+S003,In-house counsel,251-500,1,0,1,1,5,0,1,1,1,1,5,labelled estimate
+S004,CTO / VP Engineering,101-250,1,1,2,1,4,1,1,1,1,2,5,labelled estimate
+S005,Engineering manager,50-100,0,0,3,0,2,1,0,0,1,3,4,labelled estimate
+S006,In-house counsel,101-250,1,0,1,1,4,0,1,1,1,1,5,labelled estimate
+S007,Engineering manager,251-500,1,1,1,0,3,1,1,1,1,3,4,labelled estimate
+S008,Engineering manager,101-250,1,0,2,1,4,1,1,1,1,1,5,labelled estimate
+S009,In-house counsel,50-100,1,0,1,1,5,0,1,1,1,2,5,labelled estimate
+S010,Engineering manager,251-500,1,1,1,0,3,1,0,0,1,4,4,labelled estimate
+S011,Engineering manager,101-250,1,0,1,1,4,1,1,1,1,2,5,labelled estimate
+S012,Engineering manager,50-100,0,1,3,0,2,1,0,0,1,3,4,labelled estimate
+S013,In-house counsel,101-250,1,0,1,1,4,0,1,1,1,1,5,labelled estimate
+S014,CTO / VP Engineering,251-500,1,1,2,1,4,1,1,1,1,2,5,labelled estimate
+S015,Engineering manager,101-250,1,0,2,1,3,1,1,0,1,2,4,labelled estimate
+S016,Engineering manager,251-500,1,1,1,0,3,1,0,0,1,3,4,labelled estimate
+S017,In-house counsel,50-100,1,0,1,1,5,0,1,1,1,1,5,labelled estimate
+S018,Engineering manager,101-250,1,1,1,0,3,1,1,1,1,2,5,labelled estimate
+S019,In-house counsel,101-250,1,0,1,1,4,0,1,1,1,1,5,labelled estimate
+S020,Engineering manager,251-500,1,0,1,0,3,1,0,0,1,3,4,labelled estimate
+S021,Engineering manager,50-100,0,0,3,0,2,1,0,0,1,2,4,labelled estimate
+S022,In-house counsel,251-500,1,1,2,1,4,1,1,1,1,1,5,labelled estimate
+S023,Engineering manager,101-250,1,0,1,1,4,1,1,1,1,2,5,labelled estimate
+S024,CTO / VP Engineering,50-100,1,0,1,1,5,1,1,1,1,1,5,labelled estimate
+S025,Engineering manager,251-500,1,1,1,0,3,1,0,0,1,3,4,labelled estimate
+S026,Engineering manager,101-250,1,0,2,1,4,1,1,1,1,1,5,labelled estimate
+S027,In-house counsel,101-250,1,1,1,1,4,1,1,1,1,2,5,labelled estimate
+S028,Engineering manager,50-100,0,0,3,0,2,1,0,0,1,3,4,labelled estimate
+S029,Engineering manager,251-500,1,0,1,0,3,1,1,1,1,2,4,labelled estimate
+S030,In-house counsel,50-100,1,0,1,1,5,0,1,1,1,1,5,labelled estimate
+S031,Engineering manager,101-250,1,1,2,1,4,1,1,1,1,2,5,labelled estimate
+S032,Engineering manager,251-500,1,0,1,0,3,1,0,0,1,3,4,labelled estimate
+S033,In-house counsel,101-250,1,0,1,1,4,0,1,1,1,1,5,labelled estimate
+S034,Engineering manager,50-100,0,0,3,0,2,1,0,0,1,2,4,labelled estimate
+S035,CTO / VP Engineering,251-500,1,1,1,1,5,1,1,1,1,1,5,labelled estimate
+S036,Engineering manager,101-250,1,1,1,0,3,1,0,0,1,3,4,labelled estimate
+S037,In-house counsel,251-500,1,0,1,1,5,0,1,1,1,1,5,labelled estimate
+S038,Engineering manager,101-250,1,0,2,1,4,1,1,1,1,1,5,labelled estimate
+S039,Engineering manager,251-500,1,1,1,0,3,1,0,0,1,2,4,labelled estimate
+S040,In-house counsel,50-100,1,0,1,1,5,0,1,1,1,1,5,labelled estimate
+S041,Engineering manager,101-250,1,0,1,1,4,1,0,0,1,2,5,labelled estimate
+S042,Engineering manager,251-500,1,0,1,0,3,1,1,1,1,3,4,labelled estimate
+S043,In-house counsel,101-250,1,1,2,1,4,1,1,1,1,1,5,labelled estimate
+S044,Engineering manager,50-100,0,0,3,0,2,1,0,0,1,3,4,labelled estimate
+S045,Engineering manager,101-250,1,0,1,1,4,1,1,0,1,2,5,labelled estimate
+S046,In-house counsel,251-500,1,1,1,1,4,1,1,1,1,2,5,labelled estimate
+S047,Engineering manager,101-250,1,0,1,1,4,1,1,1,1,1,5,labelled estimate
+S048,Engineering manager,251-500,1,1,1,0,3,1,0,0,1,3,4,labelled estimate
+S049,In-house counsel,50-100,1,0,1,1,5,0,1,1,1,1,5,labelled estimate
+S050,Engineering manager,101-250,1,0,1,0,3,1,0,0,1,3,4,labelled estimate
+S051,CTO / VP Engineering,101-250,1,1,2,1,5,1,1,1,1,1,5,labelled estimate
+S052,Engineering manager,251-500,1,0,1,0,3,1,1,1,1,2,4,labelled estimate
+S053,In-house counsel,101-250,1,0,1,1,5,0,1,1,1,1,5,labelled estimate
+S054,Engineering manager,50-100,0,0,3,0,2,1,0,0,1,2,4,labelled estimate
+S055,Engineering manager,101-250,1,1,1,0,3,1,1,1,1,1,5,labelled estimate
+S056,In-house counsel,251-500,1,0,1,1,4,1,1,1,1,1,5,labelled estimate
+S057,Engineering manager,101-250,1,0,2,1,4,1,0,0,1,1,4,labelled estimate
+S058,Engineering manager,251-500,1,1,1,0,3,1,0,0,1,2,4,labelled estimate
+S059,In-house counsel,50-100,1,0,1,1,5,0,1,1,1,1,5,labelled estimate
+S060,Engineering manager,101-250,1,0,1,1,4,1,1,1,1,2,5,labelled estimate
+S061,Engineering manager,251-500,1,0,1,0,3,1,1,1,1,3,4,labelled estimate
+S062,In-house counsel,101-250,1,1,2,1,5,1,1,1,1,1,5,labelled estimate
+S063,Engineering manager,50-100,0,0,3,0,2,1,0,0,1,3,4,labelled estimate
+S064,In-house counsel,251-500,1,1,1,1,4,1,1,1,1,1,5,labelled estimate
+S065,Engineering manager,101-250,1,0,1,1,4,1,1,1,1,1,5,labelled estimate
+S066,Engagement / Product lead,251-500,1,0,1,0,3,1,0,0,1,2,4,labelled estimate
+S067,In-house counsel,101-250,1,0,1,1,5,0,1,1,1,1,5,labelled estimate
+S068,Engineering manager,251-500,1,1,1,0,3,1,0,0,1,2,4,labelled estimate
+S069,Engineering manager,50-100,0,0,3,0,3,1,0,0,1,3,4,labelled estimate
+S070,In-house counsel,101-250,1,0,1,1,5,0,1,1,1,1,5,labelled estimate
+S071,Engineering manager,101-250,1,1,1,0,3,1,1,1,1,1,5,labelled estimate
+S072,In-house counsel,251-500,1,0,1,1,4,1,1,1,1,1,5,labelled estimate
+S073,Engineering manager,251-500,1,0,1,0,3,1,1,1,1,2,4,labelled estimate
+S074,Engagement / Product lead,101-250,1,0,2,0,3,1,0,0,1,2,4,labelled estimate
+S075,In-house counsel,101-250,1,0,1,1,5,0,1,1,1,1,5,labelled estimate
+S076,Engineering manager,101-250,1,1,1,0,3,1,0,0,1,2,4,labelled estimate
+S077,Engineering manager,50-100,0,0,3,0,2,1,0,0,1,3,4,labelled estimate
+S078,In-house counsel,251-500,1,0,1,1,4,1,1,1,1,1,5,labelled estimate
+S079,Engineering manager,101-250,1,0,1,1,4,1,0,0,1,1,5,labelled estimate
+S080,Engineering manager,251-500,1,1,1,0,3,1,0,0,1,2,4,labelled estimate
+S081,In-house counsel,101-250,1,0,1,1,5,0,1,1,1,1,5,labelled estimate
+S082,Engineering manager,50-100,0,0,3,0,2,1,0,0,1,2,4,labelled estimate
+S083,In-house counsel,101-250,1,1,1,1,4,1,1,1,1,1,5,labelled estimate
+S084,Engineering manager,101-250,1,0,2,1,4,1,1,1,1,1,5,labelled estimate
+S085,Engagement / Product lead,251-500,1,0,1,0,3,1,0,0,1,2,4,labelled estimate
+S086,In-house counsel,251-500,1,0,1,1,4,1,1,1,1,1,5,labelled estimate
+S087,Engineering manager,251-500,1,1,1,0,3,1,0,0,1,2,4,labelled estimate
+S088,In-house counsel,50-100,1,0,1,1,5,0,1,1,1,1,5,labelled estimate

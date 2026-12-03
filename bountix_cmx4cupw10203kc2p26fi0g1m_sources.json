@@ -1,0 +1,110 @@
+[
+  [
+    "SOC001",
+    "GitHub Octoverse 2026 — developer activity on GitHub: 630M repositories; 395M public/open-source; 63% open source/public; 1.12B contributions in 2025 (+13% YoY).",
+    "https://github.blog/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/",
+    "ecosystem scale"
+  ],
+  [
+    "SOC002",
+    "GitHub Octoverse 2025 — developer activity on GitHub: 63% of repositories open-source/public; 81.5% of contributions in private repositories.",
+    "https://github.blog/news-insights/octoverse/octoverse-a-new-developer-joins-github-every-second-as-ai-leads-typescript-to-1/",
+    "ecosystem scale"
+  ],
+  [
+    "SOC003",
+    "Stalnaker, T., Wintersgill, N., Chaparro, O., Heymann, L. A., Di Penta, M., German, D. M., & Poshyvanyk, D. (2024). 'An Empirical Analysis of Machine Learning Model and Dataset Documentation, Supply Chain, and Licensing Challenges on Hugging Face.' arXiv:2502.04484.",
+    "https://arxiv.org/html/2502.04484",
+    "ML supply chain / HF licensing"
+  ],
+  [
+    "SOC004",
+    "Laufer, B., Oderinwale, H., & Kleinberg, J. (2025). 'Anatomy of a Machine Learning Ecosystem: 2 Million Models on Hugging Face.' arXiv:2508.06811.",
+    "https://arxiv.org/html/2508.06811v1",
+    "HF model ecosystem distribution"
+  ],
+  [
+    "SOC005",
+    "Jewitt, J., Rajbahadur, G. K., Li, H., Adams, B., & Hassan, A. E. (2026). 'Permissive-Washing in the Open AI Supply Chain: A Large-Scale Audit of License Integrity.' arXiv:2602.08816.",
+    "https://arxiv.org/html/2602.08816",
+    "permissive-washing / licence gap"
+  ],
+  [
+    "SOC006",
+    "Open Source Initiative — Approved Licenses.",
+    "https://opensource.org/licenses/",
+    "license definitions"
+  ],
+  [
+    "SOC007",
+    "Apache License, Version 2.0 (Apache Software Foundation).",
+    "https://www.apache.org/licenses/LICENSE-2.0",
+    "license text"
+  ],
+  [
+    "SOC008",
+    "GNU General Public License v3.0 (Free Software Foundation).",
+    "https://www.gnu.org/licenses/gpl-3.0.html",
+    "license text"
+  ],
+  [
+    "SOC009",
+    "GNU Affero General Public License v3.0 (Free Software Foundation).",
+    "https://www.gnu.org/licenses/agpl-3.0.html",
+    "license text"
+  ],
+  [
+    "SOC010",
+    "GNU Lesser General Public License v2.1 (Free Software Foundation).",
+    "https://www.gnu.org/licenses/lgpl-2.1.html",
+    "license text"
+  ],
+  [
+    "SOC011",
+    "Mozilla Public License 2.0 (Mozilla).",
+    "https://www.mozilla.org/en-US/MPL/2.0/",
+    "license text"
+  ],
+  [
+    "SOC012",
+    "Creative Commons — CC BY 4.0.",
+    "https://creativecommons.org/licenses/by/4.0/",
+    "license text"
+  ],
+  [
+    "SOC013",
+    "Creative Commons — CC BY-SA 4.0.",
+    "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license text"
+  ],
+  [
+    "SOC014",
+    "Hugging Face — Model licensing & Responsible AI License (RAIL).",
+    "https://huggingface.co/docs/transformers/licensing",
+    "AI-term authorities"
+  ],
+  [
+    "SOC015",
+    "Meta — Llama 3.1 Community License.",
+    "https://ai.meta.com/llama/license/",
+    "AI-term authority"
+  ],
+  [
+    "SOC016",
+    "SPDX License List (Linux Foundation).",
+    "https://spdx.org/licenses/",
+    "license registry"
+  ],
+  [
+    "SOC017",
+    "Free Software Foundation — GNU GPL overview.",
+    "https://www.fsf.org/licenses/gpl.html",
+    "copyleft framing"
+  ],
+  [
+    "SOC018",
+    "OpenAI — Usage Policies.",
+    "https://openai.com/policies/usage-policies/",
+    "AI-term authority"
+  ]
+]

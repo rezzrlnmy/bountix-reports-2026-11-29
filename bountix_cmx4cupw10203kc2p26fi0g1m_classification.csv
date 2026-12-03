@@ -1,0 +1,29 @@
+model,type,licence,risk_tier,rationale,source
+REPO:react/react,code repository,MIT,low,Permissive; no copyleft; commercial-free; only attribution required.,SOC006/SOC007/SOC016
+REPO:vuejs/core,code repository,MIT,low,Permissive; no copyleft; commercial-free; only attribution required.,SOC006/SOC007/SOC016
+REPO:tensorflow/tensorflow,code repository,Apache-2.0,low,Permissive plus express patent grant; strong commercial friendliness; no copyleft.,SOC006/SOC007/SOC016
+REPO:pytorch/pytorch,code repository,BSD-3-Clause,low,Permissive; copyright/patent grant; no copyleft; short condition list.,SOC006/SOC007/SOC016
+REPO:numpy/numpy,code repository,BSD-3-Clause,low,Permissive; copyright/patent grant; no copyleft; short condition list.,SOC006/SOC007/SOC016
+REPO:pandas-dev/pandas,code repository,BSD-3-Clause,low,Permissive; copyright/patent grant; no copyleft; short condition list.,SOC006/SOC007/SOC016
+REPO:nodejs/node,code repository,MIT,low,Permissive; no copyleft; commercial-free; only attribution required.,SOC006/SOC007/SOC016
+REPO:expressjs/express,code repository,MIT,low,Permissive; no copyleft; commercial-free; only attribution required.,SOC006/SOC007/SOC016
+REPO:axios/axios,code repository,MIT,low,Permissive; no copyleft; commercial-free; only attribution required.,SOC006/SOC007/SOC016
+REPO:lodash/lodash,code repository,MIT,low,Permissive; no copyleft; commercial-free; only attribution required.,SOC006/SOC007/SOC016
+REPO:moment/moment,code repository,MIT,low,Permissive; no copyleft; commercial-free; only attribution required.,SOC006/SOC007/SOC016
+REPO:webpack/webpack,code repository,MIT,low,Permissive; no copyleft; commercial-free; only attribution required.,SOC006/SOC007/SOC016
+REPO:vitejs/vite,code repository,MIT,low,Permissive; no copyleft; commercial-free; only attribution required.,SOC006/SOC007/SOC016
+REPO:babel/babel,code repository,MIT,low,Permissive; no copyleft; commercial-free; only attribution required.,SOC006/SOC007/SOC016
+REPO:eslint/eslint,code repository,MIT,low,Permissive; no copyleft; commercial-free; only attribution required.,SOC006/SOC007/SOC016
+REPO:prettier/prettier,code repository,MIT,low,Permissive; no copyleft; commercial-free; only attribution required.,SOC006/SOC007/SOC016
+REPO:jestjs/jest,code repository,MIT,low,Permissive; no copyleft; commercial-free; only attribution required.,SOC006/SOC007/SOC016
+REPO:reduxjs/redux,code repository,MIT,low,Permissive; no copyleft; commercial-free; only attribution required.,SOC006/SOC007/SOC016
+REPO:tailwindlabs/tailwindcss,code repository,MIT,low,Permissive; no copyleft; commercial-free; only attribution required.,SOC006/SOC007/SOC016
+REPO:django/django,code repository,BSD-3-Clause,low,Permissive; copyright/patent grant; no copyleft; short condition list.,SOC006/SOC007/SOC016
+TERM:MIT,AI model distribution term,Permissive,low,Ultra-permissive; attribution only; no copyleft; no AI-output restriction.,SOC014/SOC015
+TERM:Apache-2.0,AI model distribution term,Permissive,low,"Permissive, commercial-free, with express patent grant; no copyleft.",SOC014/SOC015
+TERM:GPL-3.0,AI model distribution term,Strong copyleft,high,Strong copyleft; derivative works must be GPL; patent retaliation clause; source disclosure.,SOC014/SOC015
+TERM:LGPL-2.1,AI model distribution term,Weak copyleft,medium,Weak copyleft for libraries via dynamic linking; relinkable at runtime.,SOC014/SOC015
+TERM:AGPL-3.0,AI model distribution term,Network copyleft,critical,Network copyleft — network service triggers source disclosure; highest SaaS risk.,SOC014/SOC015
+TERM:CC-BY-SA-4.0,AI model distribution term,Creative Commons (share-alike),medium,Creative Commons share-alike; derivative works must share under same terms; not software-native.,SOC014/SOC015
+TERM:OpenRAIL,AI model distribution term,AI-specific (RAIL),medium,AI-specific; restricts commercial/service redistribution and requires responsible-use clauses; scope ambiguous for code-derived models.,SOC014/SOC015
+TERM:Llama-Community,AI model distribution term,Meta community licence,high,Meta community licence; academic + approved commercial use; distribution threshold triggers source release.,SOC014/SOC015

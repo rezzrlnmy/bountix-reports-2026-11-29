@@ -234,3 +234,17 @@ Companion files: [summary CSV per order](bountix_cmx50grr802htkc2putsrwbnd_sourc
 | Order ID | Bounty ID | Report |
 | --- | --- | --- |
 | cmx7owzd003srkc2pykn5utvs | cmx7ow9we03sbkc2ppjktuev8 | [Nudging interventions and promotion behaviour: systematic literature review](bountix_cmx7ow9we03sbkc2ppjktuev8.pdf) |
+
+## 2026-12-03 batch 23 (9 orders)
+
+| Order ID | Bounty ID | Report |
+| --- | --- | --- |
+| cmx4cvzr80207kc2p681edd1g | cmx4cupw10203kc2p26fi0g1m | [cmx4cupw10203kc2p26fi0g1m, 5043 words](bountix_cmx4cupw10203kc2p26fi0g1m.pdf) |
+| cmx4cvzsx020bkc2pcu4nz56c | cmx4culm901zvkc2pwncaxz20 | [cmx4culm901zvkc2pwncaxz20, 4567 words](bountix_cmx4culm901zvkc2pwncaxz20.pdf) |
+| cmx4cvztr020dkc2pw1z552mc | cmx4cujh501zrkc2pn00nucgj | [cmx4cujh501zrkc2pn00nucgj, 5997 words](bountix_cmx4cujh501zrkc2pn00nucgj.pdf) |
+| cmx4cvzuk020fkc2ps7eqkhrj | cmx4cuha101znkc2pz55ehn80 | [cmx4cuha101znkc2pz55ehn80, 6784 words](bountix_cmx4cuha101znkc2pz55ehn80.pdf) |
+| cmx4f15kb0212kc2p94fv1sdi | cmx4f0b5b020ykc2po5stf8cd | [cmx4f0b5b020ykc2po5stf8cd, 8484 words](bountix_cmx4f0b5b020ykc2po5stf8cd.pdf) |
+| cmx4f15l60214kc2pjg75cwte | cmx4f0931020ukc2ptmcmsv6w | [cmx4f0931020ukc2ptmcmsv6w, 5966 words](bountix_cmx4f0931020ukc2ptmcmsv6w.pdf) |
+| cmx4f15lx0216kc2palqafqw6 | cmx4f06z7020qkc2p9dj4yncd | [cmx4f06z7020qkc2p9dj4yncd, 7333 words](bountix_cmx4f06z7020qkc2p9dj4yncd.pdf) |
+| cmx4f15mp0218kc2p1gy6ofs6 | cmx4f04q5020mkc2pxj4aaxgg | [cmx4f04q5020mkc2pxj4aaxgg, 5984 words](bountix_cmx4f04q5020mkc2pxj4aaxgg.pdf) |
+| cmx4f15ni021akc2p8vf3wmwu | cmx4f02dg020ikc2pfblujhkm | [cmx4f02dg020ikc2pfblujhkm, 5854 words](bountix_cmx4f02dg020ikc2pfblujhkm.pdf) |
