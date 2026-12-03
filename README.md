@@ -192,3 +192,9 @@ Companion files: [summary CSV per order](bountix_cmx50grr802htkc2putsrwbnd_sourc
 | Order ID | Bounty ID | Report |
 | --- | --- | --- |
 | cmx7r25fn03u9kc2puabjw7aw | cmx7r19cf03tnkc2pozxmeidg | [Consumer trust in user-generated reviews](bountix_cmx7r19cf03tnkc2pozxmeidg.pdf) |
+
+## 2026-12-03 batch 16 (1 order)
+
+| Order ID | Bounty ID | Report |
+| --- | --- | --- |
+| cmx7r25ex03u7kc2pk6huknr5 | cmx7r1brl03trkc2pfusqiykj | [Monetization diversity in niche micro-SaaS acquisitions](bountix_cmx7r1brl03trkc2pfusqiykj.pdf) |
