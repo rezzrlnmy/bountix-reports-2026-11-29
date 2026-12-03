@@ -216,3 +216,9 @@ Companion files: [summary CSV per order](bountix_cmx50grr802htkc2putsrwbnd_sourc
 | Order ID | Bounty ID | Report |
 | --- | --- | --- |
 | cmx7r25ge03ubkc2p3w7p3ndy | cmx7r16wd03tjkc2pb9h8mc76 | [Async-first communication tool adoption in distributed startups](bountix_cmx7r16wd03tjkc2pb9h8mc76.pdf) |
+
+## 2026-12-03 batch 20 (1 order)
+
+| Order ID | Bounty ID | Report |
+| --- | --- | --- |
+| cmx7owzei03svkc2pk7qm4x80 | cmx7ow55d03s3kc2pyd7le4of | [Gig-economy worker classification policies 2020-2025](/root/.hermes/cache/scratch/bountix-reports/bountix_cmx7ow55d03s3kc2pyd7le4of.markdown) |
