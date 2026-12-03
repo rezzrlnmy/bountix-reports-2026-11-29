@@ -320,3 +320,15 @@ Companion files: [summary CSV per order](bountix_cmx50grr802htkc2putsrwbnd_sourc
 | cmx4h6bhg0222kc2pa3i85ayz | 5,447 | [cmx4h6bhg0222kc2pa3i85ayz](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx4h6bhg0222kc2pa3i85ayz.pdf) |
 | cmx4jbh9r022wkc2ptuhz3o6k | 6,714 | [cmx4jbh9r022wkc2ptuhz3o6k](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx4jbh9r022wkc2ptuhz3o6k.pdf) |
 | cmx54r30z02kukc2pi7dopa3b | 3,463 | [cmx54r30z02kukc2pi7dopa3b](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx54r30z02kukc2pi7dopa3b.pdf) |
+
+
+## 2026-12-03 batch 26 (6 orders)
+
+| Order ID | Report (words) |
+| --- | --- |
+| cmx4h6bf8021wkc2pf0vy1d2h | 6,816 | [cmx4h6bf8021wkc2pf0vy1d2h](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx4h6bf8021wkc2pf0vy1d2h.pdf) |
+| cmx4h6bgq0220kc2pnb2d360e | 5,357 | [cmx4h6bgq0220kc2pnb2d360e](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx4h6bgq0220kc2pnb2d360e.pdf) |
+| cmx4h6bi70224kc2pvqd17y84 | 5,164 | [cmx4h6bi70224kc2pvqd17y84](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx4h6bi70224kc2pvqd17y84.pdf) |
+| cmx4jbh7f022qkc2p86ikvykd | 5,997 | [cmx4jbh7f022qkc2p86ikvykd](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx4jbh7f022qkc2p86ikvykd.pdf) |
+| cmx4jbh88022skc2pcr7l1ss0 | 6,997 | [cmx4jbh88022skc2pcr7l1ss0](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx4jbh88022skc2pcr7l1ss0.pdf) |
+| cmx4jbh8z022ukc2pi934pl86 | 6,462 | [cmx4jbh8z022ukc2pi934pl86](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx4ja2jx022ekc2pjt779bv3.pdf) |
