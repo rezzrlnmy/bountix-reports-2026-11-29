@@ -430,3 +430,18 @@ Companion files: [summary CSV per order](bountix_cmx50grr802htkc2putsrwbnd_sourc
 | cmx4rw49g02bwkc2p1wsjpncg | 13,145 | [bountix_cmx4rv2q002b4kc2ph8fwevvi.pdf](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx4rv2q002b4kc2ph8fwevvi.pdf) |
 | cmx4rw4ac02bykc2pzbwv5yf7 | 12,202 | [bountix_cmx4rv0hy02b0kc2p8njfzxrm.pdf](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx4rv0hy02b0kc2p8njfzxrm.pdf) |
 | cmx4rw4b302c0kc2pn5kubjza | 12,196 | [bountix_cmx4ruya202awkc2puqk6a3dr.pdf](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx4ruya202awkc2puqk6a3dr.pdf) |
+
+## 2026-12-04 batch 35 (10 orders)
+
+| Order ID | Report (words) | Link |
+| --- | --- | --- |
+| cmx4nltgv028skc2pjqdsuowd | 14,179 | [bountix_cmx4nk3on0240kc2p08xybt6k.pdf](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx4nk3on0240kc2p08xybt6k.pdf) |
+| cmx4pqyrd02ackc2pakh7ibfp | 7,947 | [bountix_cmx4pq6gw029mkc2pnxnlnmiv_full.pdf](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx4pq6gw029mkc2pnxnlnmiv_full.pdf) |
+| cmx4pqys602aekc2pjtfe8y88 | 6,375 | [bountix_cmx4pq4bn029ikc2pu0afgaph.pdf](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx4pq4bn029ikc2pu0afgaph.pdf) |
+| cmx4u1b8c02dakc2pagrm04dd | 4,968 | [bountix_cmx4u0gsi02cukc2pb5ki9ddc.pdf](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx4u0gsi02cukc2pb5ki9ddc.pdf) |
+| cmx4u1b9502dckc2pi1pvu3ai | 4,373 | [bountix_cmx4u0eok02cqkc2pkxi3burp.pdf](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx4u0eok02cqkc2pkxi3burp.pdf) |
+| cmx4u1b9x02dekc2pyyel8321 | 4,936 | [bountix_cmx4u0cil02cmkc2pscp6ovp0.pdf](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx4u0cil02cmkc2pscp6ovp0.pdf) |
+| cmx4u1bap02dgkc2p70ynefth | 4,992 | [bountix_cmx4u0abp02cikc2p63390592.pdf](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx4u0abp02cikc2p63390592.pdf) |
+| cmx4u1bbg02dikc2pva4rr3gz | 4,950 | [bountix_cmx4u082k02cekc2pxkhqybbg.pdf](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx4u082k02cekc2pxkhqybbg.pdf) |
+| cmx4w6gb202etkc2pvqb8h6lr | 2,952 | [bountix_cmx4w5jkb02edkc2pf3hd8jfz.pdf](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx4w5jkb02edkc2pf3hd8jfz.pdf) |
+| cmx4w6gbw02evkc2pgir32hx2 | 3,205 | [bountix_cmx4w5h8p02e9kc2p6yc3unkf.pdf](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx4w5h8p02e9kc2p6yc3unkf.pdf) |
