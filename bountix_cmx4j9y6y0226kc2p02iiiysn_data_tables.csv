@@ -1,0 +1,89 @@
+table,table_title,section,row,cell
+table_1,Sector,Section 3,row1_col1,Sector
+table_1,Sector,Section 3,row1_col2,Evidence base
+table_1,Sector,Section 3,row1_col3,Model and scale
+table_1,Sector,Section 3,row1_col4,Reported outcomes
+table_1,Sector,Section 3,row1_col5,Caveats
+table_1,Sector,Section 3,row2_col1,Technology / IT
+table_1,Sector,Section 3,row2_col2,Microsoft Japan (2019); German pilot (2024)
+table_1,Sector,Section 3,row2_col3,"One month, 2,300 office workers; 45 German orgs across sectors"
+table_1,Sector,Section 3,row2_col4,Sales per employee +39.9%; printing -58.7%; electricity -23.1%; 92.1% favourable
+table_1,Sector,Section 3,row2_col5,"One month, one subsidiary, sales metric, simultaneous meeting redesign; vendor-reported"
+table_1,Sector,Section 3,row3_col1,Professional services
+table_1,Sector,Section 3,row3_col2,Fan et al. (2025); Backmann et al. (2024)
+table_1,Sector,Section 3,row3_col3,"2,896 employees / 141 orgs; 45 German orgs"
+table_1,Sector,Section 3,row3_col4,Burnout -0.44; satisfaction +0.52; stable revenue and profit with -3.95 hours
+table_1,Sector,Section 3,row3_col5,46% of sample; self-reported wellbeing; no output measure
+table_1,Sector,Section 3,row4_col1,Manufacturing
+table_1,Sector,Section 3,row4_col2,Backmann et al. (2024); UK cohort (2022-23)
+table_1,Sector,Section 3,row4_col3,45 German orgs incl. manufacturing; 61 UK orgs
+table_1,Sector,Section 3,row4_col4,No significant change in revenue or profit; hours -3.95 per week
+table_1,Sector,Section 3,row4_col5,Not evaluated separately; shift coverage and line stoppages untested
+table_1,Sector,Section 3,row5_col1,Healthcare / social services
+table_1,Sector,Section 3,row5_col2,Haraldsson & Kellam (2021); Backmann et al. (2024)
+table_1,Sector,Section 3,row5_col3,"2,500+ staff across offices, schools, care homes, hospitals; 45 German orgs"
+table_1,Sector,Section 3,row5_col4,Productivity and service provision same or improved in most workplaces; no strong absenteeism evidence
+table_1,Sector,Section 3,row5_col5,Shift and coverage constraints; small samples in many settings
+table_1,Sector,Section 3,row6_col1,Public sector
+table_1,Sector,Section 3,row6_col2,Haraldsson & Kellam (2021); Hindustan Times (2025)
+table_1,Sector,Section 3,row6_col3,"2,500+ Icelandic staff; 160,000 Tokyo employees from 2025"
+table_1,Sector,Section 3,row6_col4,Revenue neutral; service provision same or improved in most; 86% of Icelandic workforce covered by shorter hours or a right to request
+table_1,Sector,Section 3,row6_col5,"Public-service mandates; Tokyo is a flexitime option, not a mandate"
+table_2,Jurisdiction / region,Section 3,row1_col1,Jurisdiction / region
+table_2,Jurisdiction / region,Section 3,row1_col2,Instrument
+table_2,Jurisdiction / region,Section 3,row1_col3,Enabler
+table_2,Jurisdiction / region,Section 3,row1_col4,Obstacle
+table_2,Jurisdiction / region,Section 3,row2_col1,United Kingdom
+table_2,Jurisdiction / region,Section 3,row2_col2,"Employer-led voluntary pilot; 61 orgs, ~2,900 workers (2022)"
+table_2,Jurisdiction / region,Section 3,row2_col3,"Campaign infrastructure, workshops, small professional-services base"
+table_2,Jurisdiction / region,Section 3,row2_col4,No legal mandate; coverage-dependent roles; 5 discontinued and 2 non-responses at 12 months
+table_2,Jurisdiction / region,Section 3,row3_col1,Germany
+table_2,Jurisdiction / region,Section 3,row3_col2,"Company pilot with academic evaluation; 45 orgs, 41 with data (2024)"
+table_2,Jurisdiction / region,Section 3,row3_col3,"Objective measurement, SME participation, mixed implementation"
+table_2,Jurisdiction / region,Section 3,row3_col4,Heterogeneous models; about one third removed a full day; 20% discontinued; no absenteeism or environmental benefit
+table_2,Jurisdiction / region,Section 3,row4_col1,Iceland
+table_2,Jurisdiction / region,Section 3,row4_col2,Union-led public-sector trials 2015-2019; permanent reductions 2019-2021
+table_2,Jurisdiction / region,Section 3,row4_col3,"High union density, public-sector precedent, service-provision argument"
+table_2,Jurisdiction / region,Section 3,row4_col4,Sector-by-sector negotiation; weak coverage of non-union and frontline roles
+table_2,Jurisdiction / region,Section 3,row5_col1,Japan
+table_2,Jurisdiction / region,Section 3,row5_col2,Employer pilot (2019); Tokyo option from April 2025
+table_2,Jurisdiction / region,Section 3,row5_col3,Overwork and demographic policy agenda; large public employers as signals
+table_2,Jurisdiction / region,Section 3,row5_col4,No uniform statutory reduction; Tokyo is a flexitime option; long-hours norm outside participants
+table_2,Jurisdiction / region,Section 3,row6_col1,Belgium / EU
+table_2,Jurisdiction / region,Section 3,row6_col2,Right to request compressed week (2022); pilots and agreements 2020-early 2024; Spain proposal blocked 2025; Italy public-sector agreement 2024
+table_2,Jurisdiction / region,Section 3,row6_col3,Legal protection from detriment; social partnership; agency review; targeted funding (Poland)
+table_2,Jurisdiction / region,Section 3,row6_col4,"Employer refusal right; 40-hour week needs a collective agreement; cost, sectoral limits, legislative churn, unequal union participation"
+table_2,Jurisdiction / region,Section 3,row7_col1,North America / Oceania
+table_2,Jurisdiction / region,Section 3,row7_col2,Company trials within the pooled multinational cohort
+table_2,Jurisdiction / region,Section 3,row7_col3,Flexibility preferences and employer branding
+table_2,Jurisdiction / region,Section 3,row7_col4,No separate national evaluation identified; pooled results only
+table_3,Study (year),Section 3,row1_col1,Study (year)
+table_3,Study (year),Section 3,row1_col2,Design and sample
+table_3,Study (year),Section 3,row1_col3,Delivered hours
+table_3,Study (year),Section 3,row1_col4,Wellbeing and output
+table_3,Study (year),Section 3,row1_col5,Retention and cost
+table_3,Study (year),Section 3,row2_col1,"Fan et al. (2025), Nature Human Behaviour"
+table_3,Study (year),Section 3,row2_col2,"Prospective pre-post with 12 non-equivalent US comparison companies; 2,896 employees at 141 orgs; six countries"
+table_3,Study (year),Section 3,row2_col3,"Company 39.21 to 34.01 hours (-5.20); individual 38.98 to 34.26 (-4.72); about 13% of baseline, not 20%"
+table_3,Study (year),Section 3,row2_col4,"Burnout -0.44 (95% CI -0.47 to -0.42; ES 0.55); satisfaction +0.52; mental health +0.39; physical health +0.28; all significant vs controls. No output, revenue or service measure"
+table_3,Study (year),Section 3,row2_col5,Recruitment and retention perceived as improved; ~90% continued; 12-month follow-up sustained wellbeing
+table_3,Study (year),Section 3,row3_col1,"Backmann et al. (2024), University of M&uuml;nster"
+table_3,Study (year),Section 3,row3_col2,"Six-month pilot with surveys, interviews, smartwatch/hair physiology and financial data; 45 orgs, 41 with data; manufacturing and healthcare included"
+table_3,Study (year),Section 3,row3_col3,-0.45 workdays and -3.95 hours per week; overtime -1.58 hours per month
+table_3,Study (year),Section 3,row3_col4,"Mental and physical health improved; -89 stress minutes/week vs control; +1,848 steps; +24.45 min activity; +38 min sleep; life satisfaction up. Revenue and profit not significantly different, read by authors as suggesting some gain"
+table_3,Study (year),Section 3,row3_col5,"No significant absenteeism effect; no solid objective turnover improvement; 73% continue/extend, 20% discontinue, 7% undecided; 83% employees want to continue"
+table_3,Study (year),Section 3,row4_col1,4 Day Week Global et al. (2023)
+table_3,Study (year),Section 3,row4_col2,"Pre-post evaluation of 61 UK organisations, ~2,900 workers, June-December 2022; 100-80-100"
+table_3,Study (year),Section 3,row4_col3,20% hours reduction by design
+table_3,Study (year),Section 3,row4_col4,71% lower burnout; 39% less stressed; 43% better mental health; 37% better physical health; 46% less fatigue. Business performance and productivity 7.5/10 each; revenue +1.4% average (23 orgs) and +35% vs prior-year comparable period; not controlled
+table_3,Study (year),Section 3,row4_col5,Sick days -65%; staff leaving -57% vs prior year; 56/61 intended to continue; 18 permanent
+table_3,Study (year),Section 3,row5_col1,Autonomy (2024); Haraldsson & Kellam (2021)
+table_3,Study (year),Section 3,row5_col2,"12-month UK follow-up of the same 61 orgs (28 in deeper follow-up); mixed-methods Icelandic trials 2015-2019 with 2,500+ staff and comparison workplaces"
+table_3,Study (year),Section 3,row5_col3,UK: policy still operating in at least 54/61 (89%); 31 (51%) permanent; 7% chose a 4.5-day week. Iceland: 40 to 35/36 hours with no pay cut
+table_3,Study (year),Section 3,row5_col4,"UK: benefits described as lasting; no new outcome measures. Iceland: productivity and service provision same or improved in most workplaces; revenue neutral; better stress, burnout, health and balance"
+table_3,Study (year),Section 3,row5_col5,"UK: 5 discontinued, 2 non-responses; 89% operating, 51% permanent. Iceland: union-negotiated permanent reductions; about 86% of the workforce with shorter hours or a right to request"
+table_3,Study (year),Section 3,row6_col1,Campbell (2024); Jahal et al. (2024)
+table_3,Study (year),Section 3,row6_col2,"Systematic and scoping reviews: 31 academic articles; 1,769 records over 52 years"
+table_3,Study (year),Section 3,row6_col3,"Assorted, including compressed and reduced-hours designs"
+table_3,Study (year),Section 3,row6_col4,"Favourable morale and job satisfaction in most studies, but benefits may fade; productivity inconclusive, with intensified monitoring and scheduling problems as negatives"
+table_3,Study (year),Section 3,row6_col5,Reduced turnover and cost reductions reported in many studies; not pooled

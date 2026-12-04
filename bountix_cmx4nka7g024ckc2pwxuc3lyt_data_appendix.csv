@@ -1,0 +1,36 @@
+id,parameter,value,basis,type
+A1,Cohort base: EU-27 mid-sized (50-249) workforce,24500000,"Eurostat (2023), 15% of 163m business-economy employment",input
+A2,Vertical shares: manufacturing / logistics / industrial services / energy construction / other,0.33;0.19;0.21;0.12;0.15,Analyst allocation,assumption
+A3,Exposure intensity by vertical (same order),0.193;0.150;0.180;0.380;0.026,IEA 2023/2025; JRC 2023; EURES 2025; World Bank 2025,assumption
+A4,"Weighted exposure, moderate pathway",0.1795,Sum of A2 x A3,derived
+A5,Scenario multipliers,0.65;1.00;1.45,Analyst policy and capital-support assumptions,assumption
+A6,Reskilling share of exposed workers,0.55,Between ILO 2019 and World Bank 2025,assumption
+A7,High-gap share of reskilling need,0.45,World Bank 2025 severity rate,assumption
+A8,Base training cost per completer (EUR),6200,Planning placeholder,assumption
+A9,"Delivery premium, stalled / moderate / accelerated",1.45;1.15;1.05,Analyst assumptions,assumption
+A10,"Completion curves (2026-2030), stalled",0.10;0.22;0.36;0.50;0.55,Stated assumption,assumption
+A11,"Completion curves (2026-2030), moderate",0.14;0.32;0.50;0.68;0.80,Stated assumption,assumption
+A12,"Completion curves (2026-2030), accelerated",0.18;0.40;0.62;0.81;0.95,Stated assumption,assumption
+A13,Cost exclusions,wages; productivity; management time; fees,Model limitation,limitation
+
+scenario,exposure,exposed,need,high_gap,reskilled_2030,unmet,cost_per_completer_eur,total_cost_eur
+Stalled,0.116668,2858378,1572108,707449,864659,707449,8990.00,7773288191.42
+Moderate,0.179490,4397505,2418628,1088382,1934902,483726,7130.00,13795852686.00
+Accelerated,0.260260,6376382,3507010,1578155,3331660,175351,6510.00,21689104813.82
+
+year,Stalled,Moderate,Accelerated
+year,Stalled_cumulative,Moderate_cumulative,Accelerated_cumulative
+2026,157211,338608,631262
+2027,345864,773961,1402804
+2028,565959,1209314,2174346
+2029,786054,1644667,2840678
+2030,864659,1934902,3331660
+
+sensitivity,completers,cost_per_completer_eur,total_cost_eur
+base,1934902,6200.00,13795852686.00
+exposure -30%,1354432,6200.00,9657096880.20
+exposure +30%,2515373,6200.00,17934608491.80
+cost -25%,1934902,4650.00,10346889514.50
+cost +25%,1934902,7750.00,17244815857.50
+combined low,1354432,4650.00,7242822660.15
+combined high,2515373,7750.00,22418260614.75
