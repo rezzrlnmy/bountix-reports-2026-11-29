@@ -482,3 +482,17 @@ Companion files: [summary CSV per order](bountix_cmx50grr802htkc2putsrwbnd_sourc
 | --- | --- | --- |
 | cmx7xhmds03yvkc2pb31sr4lk | 3,960 | [bountix_cmx7xhmds03yvkc2pb31sr4lk.pdf](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx7xhmds03yvkc2pb31sr4lk.pdf) |
 | cmx7xhmcc03yrkc2pxz7yqpik | 4,395 | [bountix_cmx7xhmcc03yrkc2pxz7yqpik.pdf](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx7xhmcc03yrkc2pxz7yqpik.pdf) |
+
+## Batch 2026-12-04
+
+| Order | Bounty | Report |
+|---|---|---|
+| cmx591eie02nukc2p5bq8xfty | cmx590pzc02nekc2p8bdhvkjx | [Open-source LLM licensing and enterprise adoption thresholds](bountix_cmx591eie02nukc2p5bq8xfty.pdf) |
+| cmx591ej702nwkc2p0b9szl8b | cmx590nqb02nakc2pty6t3dvj | [Cross-border data-localization mandates and mid-market costs](bountix_cmx591ej702nwkc2p0b9szl8b.pdf) |
+| cmx591ejz02nykc2p7jjwy2fw | cmx590lij02n6kc2p7p90l0bo | [Algorithmic management and worker well-being](bountix_cmx591ejz02nykc2p7jjwy2fw.pdf) |
+| cmx591ekq02o0kc2p86x5v8sc | cmx590j9u02n2kc2pyx3m7pl4 | [Direct-air-capture economics and incentive landscapes](bountix_cmx591ekq02o0kc2p86x5v8sc.pdf) |
+| cmx591eli02o2kc2pe60h098w | cmx590h0i02mykc2p0nqaieom | [Cybersecurity insurance growth and SME adoption gaps](bountix_cmx591eli02o2kc2pe60h098w.pdf) |
+| cmx5b6k9h02pckc2psuvj1p1d | cmx5b5rba02owkc2prwkojsg8 | [Decentralized renewable microgrids for off-grid communities](bountix_cmx5b6k9h02pckc2psuvj1p1d.pdf) |
+| cmx5b6kab02pekc2p8j5la89p | cmx5b5p4e02oskc2prn06w6jy | [Regulatory landscapes and consumer acceptance of cultured meat](bountix_cmx5b6kab02pekc2p8j5la89p.pdf) |
+| cmx5b6kb302pgkc2pa2tn4x48 | cmx5b5mtk02ookc2plv5lj813 | [Digital detox and screen-time trends among Gen-Z](bountix_cmx5b6kb302pgkc2pa2tn4x48.pdf) |
+| cmx5b6kcr02pkkc2ptnehpnqa | cmx5b5icj02ogkc2pdistfd35 | [Global CCUS adoption barriers and cost trajectories](bountix_cmx5b6kcr02pkkc2ptnehpnqa.pdf) |
