@@ -496,3 +496,10 @@ Companion files: [summary CSV per order](bountix_cmx50grr802htkc2putsrwbnd_sourc
 | cmx5b6kab02pekc2p8j5la89p | cmx5b5p4e02oskc2prn06w6jy | [Regulatory landscapes and consumer acceptance of cultured meat](bountix_cmx5b6kab02pekc2p8j5la89p.pdf) |
 | cmx5b6kb302pgkc2pa2tn4x48 | cmx5b5mtk02ookc2plv5lj813 | [Digital detox and screen-time trends among Gen-Z](bountix_cmx5b6kb302pgkc2pa2tn4x48.pdf) |
 | cmx5b6kcr02pkkc2ptnehpnqa | cmx5b5icj02ogkc2pdistfd35 | [Global CCUS adoption barriers and cost trajectories](bountix_cmx5b6kcr02pkkc2ptnehpnqa.pdf) |
+
+## 2026-12-04 batch 42b (2 orders)
+
+| Order ID | Report | Link |
+| --- | --- | --- |
+| | cmx7vbpij03x3kc2pbndicll2 | Student-debt restructuring programs in post-secondary education | [bountix_cmx7vbpij03x3kc2pbndicll2.pdf |](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx7vbpij03x3kc2pbndicll2.pdf |) |
+| | cmx7vbrxr03x7kc2pm7mkct67 | Public-subsidy incentives for rural broadband deployment | [bountix_cmx7vbrxr03x7kc2pm7mkct67.pdf |](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx7vbrxr03x7kc2pm7mkct67.pdf |) |
