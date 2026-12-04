@@ -460,3 +460,10 @@ Companion files: [summary CSV per order](bountix_cmx50grr802htkc2putsrwbnd_sourc
 | cmx4yblrk02gjkc2p9l1wkz7j | 12,720 | [bountix_cmx4yalod02ffkc2p01xw3nk2.pdf](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx4yalod02ffkc2p01xw3nk2.pdf) |
 | cmx56w8qj02mekc2p5lumayoq | 10,042 | [bountix_cmx56va7w02lskc2pumyd8q17.pdf](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx56va7w02lskc2pumyd8q17.pdf) — data: [`bountix_cmx56va7w02lskc2pumyd8q17_dataset.csv`](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx56va7w02lskc2pumyd8q17_dataset.csv); charts: [`chart_pack/`](https://github.com/rezzrlnmy/bountix-reports-2026-11-29/tree/main/chart_pack) |
 | cmx56w8pi02mckc2pqejkn0p5 | 10,772 | [bountix_cmx56vchw02lwkc2pmlq6jorq.pdf](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx56vchw02lwkc2pmlq6jorq.pdf) |
+## 2026-12-04 batch 37 (3 orders)
+
+| Order ID | Report (words) | Link |
+| --- | --- | --- |
+| cmx8l18vz04iokc2pgmjn6wyv | 3,974 | [bountix_cmx8l18vz04iokc2pgmjn6wyv.pdf](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx8l18vz04iokc2pgmjn6wyv.pdf) |
+| cmx7zm5hp040skc2pog7ksto6 | 2,979 | [bountix_cmx7zm5hp040skc2pog7ksto6.pdf](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx7zm5hp040skc2pog7ksto6.pdf) |
+| cmx7zm7wv040wkc2pi53tv08b | 2,791 | [bountix_cmx7zm7wv040wkc2pi53tv08b.pdf](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx7zm7wv040wkc2pi53tv08b.pdf) |
