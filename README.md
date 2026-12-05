@@ -564,3 +564,12 @@ Companion files: [summary CSV per order](bountix_cmx50grr802htkc2putsrwbnd_sourc
 | cmx5hm1tb02v9kc2pgw325ww7 | cmx5hl4i502u5kc2pajx6ei74 | AI Governance Frameworks and Startup Innovation Velocity | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx5hl4i502u5kc2pajx6ei74.pdf) | 14 pages, 27 refs |
 | cmx5jr80m02wjkc2pi0plke4c | cmx5jqoe502w3kc2pyjo1wib2 | Algorithmic-transparency obligations for platform intermediaries (EU/OECD) | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx5jqoe502w3kc2pyjo1wib2.pdf) | 4 pages, 12 refs |
 | cmx5jr81g02wlkc2ptcikc6lk | cmx5jqm4102vzkc2pmp4kkncf | AI-Powered Code Review: Accuracy and Developer Productivity Gains, 2019–2026 | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx5jqm4102vzkc2pmp4kkncf.pdf) | 11 pages, 13 refs |
+
+
+## 2026-12-05 batch 14 (4 orders)
+
+| Order ID | Bounty | Report | Link | Size |
+| --- | --- | --- | --- | --- |
+| cmx5lwd4y02xukc2p0hp3r3as | cmx5lw8mp02xqkc2pky9fpp3e | Policy brief: token concentration and voter apathy in global DAOs | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx5lw8mp02xqkc2pky9fpp3e.pdf) | 8 pages, 21 refs |
+| cmx77rp8h03h2kc2prpl8lj3m | cmx77rhdo03gykc2pxb0c97vm | Community Solar Access Inequality: Who Benefits and Who Is Locked Out | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx77rhdo03gykc2pxb0c97vm.pdf) | 28 pages, 24 refs |
+| cmx77rpaq03h8kc2pv35iu5on | cmx77ra9t03gmkc2pj4tpntuz | Subscription Fatigue: Consumer Decision Friction and Churn in Streaming | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx77ra9t03gmkc2pj4tpntuz.pdf) | 26 pages, 31 refs |
