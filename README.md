@@ -402,3 +402,17 @@ Companion files: [summary CSV per order](bountix_cmx50grr802htkc2putsrwbnd_sourc
 | cmx8emx6c04e1kc2pzrr2lbd6 | 7,634 | [bountix_cmx8elyoz04dlkc2per5x0gp2.pdf](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx8elyoz04dlkc2per5x0gp2.pdf) |
 | cmx8emx5m04dzkc2pydz6iqyx | 7,852 | [bountix_cmx8em15h04dpkc2p8p4dy66h.pdf](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx8em15h04dpkc2p8p4dy66h.pdf) |
 | cmx7zmsd0041ckc2po26utytc | 2,881 | [bountix_cmx7zm0li040kkc2pdjsg1noa.pdf](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx7zm0li040kkc2pdjsg1noa.pdf) |
+
+## 2026-12-05 pending batch (API offline, deliverables staged)
+
+| Order | Bounty | Report |
+|---|---|---|
+| cmx7t7azt03vjkc2pmzfk50xy | cmx7t6y0j03urkc2p7jp9wmwj | [Industry Research Report: Competitive Dynamics of AI-Powered Content Creation Tools for Small Businesses Worldwide (2023–2026)](bountix_cmx7t6y0j03urkc2p7jp9wmwj.pdf) |
+| cmx7t7az203vhkc2p6c9z6fa0 | cmx7t70b703uvkc2pff3ef6ca | [Policy Brief: Harmonization Efforts for Cross-Border Digital Service Taxes Among Emerging Economies](bountix_cmx7t70b703uvkc2pff3ef6ca.pdf) |
+| cmx7vcgqr03xhkc2puq7jlw31 | cmx7vbkmm03wvkc2pbkspldhf | [Research report: Classification of gig-economy workers across national labor-law regimes — rights gaps and reform trajectories](bountix_cmx7vbkmm03wvkc2pbkspldhf.pdf) |
+| cmx7vcgq003xfkc2pync0akpu | cmx7vbn2u03wzkc2pculu4p10 | [Research report: Barriers to commercial-scale vertical farming — technology readiness, capital costs, and market access for urban food producers](bountix_cmx7vbn2u03wzkc2pculu4p10.pdf) |
+| cmx7vcgp803xdkc2p8scd9r9k | cmx7vbpij03x3kc2pbndicll2 | [Research report: Student-debt restructuring programs in post-secondary education — default reduction, payment-burden relief, and borrower outcome evidence world](bountix_cmx7vbpij03x3kc2pbndicll2.pdf) |
+| cmx7vcgoe03xbkc2p5fm73ewz | cmx7vbrxr03x7kc2pm7mkct67 | [Research report: Effectiveness of public-subsidy incentives for rural broadband deployment — rollout speed, cost efficiency, and connectivity-equity outcomes ac](bountix_cmx7vbrxr03x7kc2pm7mkct67.pdf) |
+| cmx7xhmek03yxkc2plc6p97oa | cmx7xgout03y5kc2pwrc73oju | [Research report: gig-economy platform fee structures and their impact on freelancer earnings-retention rates across global freelance marketplaces](bountix_cmx7xgout03y5kc2pwrc73oju.pdf) |
+| cmx7zmsbl0418kc2pz6q3av0s | cmx7zm5hp040skc2pog7ksto6 | [Research Report: Mental-Health Support Gaps in Platform-Mediated Gig Work Across Low-Income Urban Centers](bountix_cmx7zm5hp040skc2pog7ksto6.pdf) |
+| cmx7zmsav0416kc2p5nce0a2w | cmx7zm7wv040wkc2pi53tv08b | [Research Report: Community Solar Adoption Barriers and Enablers in Mid-Sized European Municipalities](bountix_cmx7zm7wv040wkc2pi53tv08b.pdf) |
