@@ -544,3 +544,8 @@ Companion files: [summary CSV per order](bountix_cmx50grr802htkc2putsrwbnd_sourc
 | cmxahwj5100dao30xndidwvo0 | cmxahvx7g00coo30xkkbp6na0 | Research report: Adoption drivers and ROI challenges of predictive maintenance IoT solutions | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxahvx7g00coo30xkkbp6na0.pdf) | 6 pages, 14 refs |
 | cmxahwj4800d8o30x3o1b7fww | cmxahvzwi00cso30xoo7qx28w | Research report: Commercial viability and safety standards for second-life electric vehicle batteries | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxahvzwi00cso30xoo7qx28w.pdf) | 14 pages, 28 refs |
 | cmxahwj3f00d6o30xiahsupfh | cmxahw2c300cwo30xb70en03k | Research report: Economic impact and regulatory challenges of digital nomad visa programs | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxahw2c300cwo30xb70en03k.pdf) | 8 pages, 20 refs |
+## 2026-12-05 batch 11 (1 order)
+
+| Order ID | Bounty | Report | Link | Size |
+| --- | --- | --- | --- | --- |
+| cmx5fgvso02slkc2pc8sihbz6 | cmx5ffm9v02rhkc2p5jyr0hou | Sustainable Aviation Fuel Adoption Barriers and Incentive Landscapes for Commercial Airlines | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx5ffm9v02rhkc2p5jyr0hou.pdf) | 10 pages, 17 refs |
