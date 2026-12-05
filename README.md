@@ -480,3 +480,10 @@ Companion files: [summary CSV per order](bountix_cmx50grr802htkc2putsrwbnd_sourc
 | cmx7kmnwt03qfkc2pd27kbq74 | cmx7km00403pzkc2plqx4vjxf | Research report: AI-assisted freelance work — productivity gains, tool adoption rates, and skill-shift expectations among independent knowledge workers globally | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx7km00403pzkc2plqx4vjxf.pdf) |
 | cmx7kmnw203qdkc2pioeiz7n2 | cmx7km2go03q3kc2pnqrnvu24 | Research report: urban e-scooter and micro-mobility regulation — policy frameworks, safety outcomes, and city-level compliance mechanisms worldwide post-2020 | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx7km2go03q3kc2pnqrnvu24.pdf) |
 | cmx7kmnv603qbkc2p8swafuvk | cmx7km4tm03q7kc2pedlatzap | Research report: alternative-protein market growth outside western markets — consumer adoption drivers, pricing barriers, and regional supply-chain dynamics | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx7km4tm03q7kc2pedlatzap.pdf) |
+
+## 2026-12-05 batch 4 (2 orders)
+
+| Order ID | Bounty | Report | Link |
+| --- | --- | --- | --- |
+| cmx7kmny703qjkc2p18ud1q7b | cmx7klv7d03prkc2pcmwozq1e | Research report: subscription service churn drivers and retention strategies across streaming, software, and membership platforms worldwide | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx7klv7d03prkc2pcmwozq1e.pdf) |
+| cmx7ihigf03npkc2pqx35gxu7 | cmx7igjf203mxkc2pu0yl93ou | Research report: four-day-workweek implementation frameworks for small and medium enterprises across northern europe and north america | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx7igjf203mxkc2pu0yl93ou.pdf) |
