@@ -519,3 +519,15 @@ Companion files: [summary CSV per order](bountix_cmx50grr802htkc2putsrwbnd_sourc
 | cmx7gccfm03mfkc2pg6f4s8n8 | cmx7gbk4y03ltkc2pdbgzgz6u | [research report: decentralized autonomous organization (DAO) governanc](bountix_cmx7gbk4y03ltkc2pdbgzgz6u.pdf) |
 | cmx7gcce303mbkc2pj273y5c6 | cmx7gbova03m1kc2pw03lmsye | [research report: B Corp certification outcomes for early-stage startup](bountix_cmx7gbova03m1kc2pw03lmsye.pdf) |
 | cmx7gccd803m9kc2pszrw0w9x | cmx7gbra003m5kc2p8hle1n9i | [research report: platform-cooperative growth trajectory and funding la](bountix_cmx7gbra003m5kc2p8hle1n9i.pdf) |
+
+## 2026-12-05 batch 7 (7 orders)
+
+| Order ID | Bounty | Report | Link | Size |
+| --- | --- | --- | --- | --- |
+| cmxadm7hi00b8o30xjwgkj2vu | cmxadlh0e00ago30x5wxn3osd | Research report: comparative efficacy of watermarking standards and adversarial detection tools for synthetic media verification in newsrooms | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxadlh0e00ago30x5wxn3osd.pdf) | 8 pages, 18 refs |
+| cmxadm7gm00b6o30x89f88td2 | cmxadljlf00ako30x9o2w2srf | Research report: market penetration and user-trust dynamics of ambient-assistive living technologies | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxadljlf00ako30x9o2w2srf.pdf) | 11 pages, 24 refs |
+| cmxadm7fp00b4o30x0yg83mpr | cmxadlmas00aoo30xbbnoadq3 | Research report: workforce transition mapping for long-haul freight operators facing automation | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxadlmas00aoo30xbbnoadq3.pdf) | 10 pages, 16 refs |
+| cmxadm7dv00b0o30xhyxn9e75 | cmxadlr9u00awo30xxde2wp5t | Research report: comparative analysis of assurance methodologies and credibility ratings for net-zero pathway disclosures | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxadlr9u00awo30xxde2wp5t.pdf) | 8 pages, 18 refs |
+| cmxabh1rk009vo30xaukkbhsa | cmxabg4ct0093o30xg4zwmh1w | Research report: emerging trends in micro-influencer marketing contracts and compliance across the US, EU and China | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxabg4ct0093o30xg4zwmh1w.pdf) + [DOCX](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxabg4ct0093o30xg4zwmh1w.docx) | 8 pages, 18 refs |
+| cmxabh1qs009to30x3ohh3erw | cmxabg6rx0097o30x2nbq12tz | Research report: operational challenges and scalability constraints of community solar programmes | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxabg6rx0097o30x2nbq12tz.pdf) | 11 pages, 17 refs |
+| cmxabh1p7009po30x8okggj59 | cmxabgbth009fo30x3src9ajr | Research report: market maturation and consumer trust dynamics in direct-to-consumer genetic testing | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxabgbth009fo30x3src9ajr.pdf) | 8 pages, 22 refs |
