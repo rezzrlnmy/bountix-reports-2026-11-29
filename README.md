@@ -557,3 +557,10 @@ Companion files: [summary CSV per order](bountix_cmx50grr802htkc2putsrwbnd_sourc
 | cmx5hm1r402v3kc2ptebx0aw5 | cmx5hlbdg02uhkc2pocnvl8wz | Precision-Irrigation Adoption Barriers among Smallholder Farmers in Sub-Saharan Africa and South Asia | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx5hlbdg02uhkc2pocnvl8wz.pdf) | 15 pages, 12 refs |
 | cmx5hm1rv02v5kc2pq1ycjvv5 | cmx5hl92c02udkc2py4ximd0l | Charging Infrastructure and Consumer Adoption in Western EV Markets | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx5hl92c02udkc2py4ximd0l.pdf) | 13 pages, 8 refs |
 | cmx5hm1sm02v7kc2pi9rexv0f | cmx5hl6t702u9kc2p97574u4f | The Green Premium: Global Green-Building Certification and CRE Valuations | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx5hl6t702u9kc2p97574u4f.pdf) | 17 pages, 39 refs |
+## 2026-12-05 batch 13 (3 orders)
+
+| Order ID | Bounty | Report | Link | Size |
+| --- | --- | --- | --- | --- |
+| cmx5hm1tb02v9kc2pgw325ww7 | cmx5hl4i502u5kc2pajx6ei74 | AI Governance Frameworks and Startup Innovation Velocity | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx5hl4i502u5kc2pajx6ei74.pdf) | 14 pages, 27 refs |
+| cmx5jr80m02wjkc2pi0plke4c | cmx5jqoe502w3kc2pyjo1wib2 | Algorithmic-transparency obligations for platform intermediaries (EU/OECD) | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx5jqoe502w3kc2pyjo1wib2.pdf) | 4 pages, 12 refs |
+| cmx5jr81g02wlkc2ptcikc6lk | cmx5jqm4102vzkc2pmp4kkncf | AI-Powered Code Review: Accuracy and Developer Productivity Gains, 2019–2026 | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx5jqm4102vzkc2pmp4kkncf.pdf) | 11 pages, 13 refs |
