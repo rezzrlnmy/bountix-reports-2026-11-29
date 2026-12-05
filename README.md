@@ -494,3 +494,13 @@ Companion files: [summary CSV per order](bountix_cmx50grr802htkc2putsrwbnd_sourc
 | --- | --- | --- | --- |
 | cmx7ihifk03nnkc2p99ehqevu | cmx7iglww03n1kc2p076nts36 | Research report: consumer willingness-to-pay for verified secondhand luxury goods among millennial and gen z buyers in western markets | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx7iglww03n1kc2p076nts36.pdf) |
 | cmx7ihie103njkc2p8nozch4i | cmx7igqm703n9kc2pgkq0wuu9 | Research report: adolescent engagement drivers and clinical safety considerations in gamified mental-health applications used in high-income countries | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx7igqm703n9kc2pgkq0wuu9.pdf) |
+
+
+## 2026-12-05 batch 6 (4 orders)
+
+| Order ID | Bounty | Report | Link | Size |
+| --- | --- | --- | --- | --- |
+| cmx7gbho303lpkc2pr7va90a3 | cmx7gccgf03mhkc2pcvnhf2mn | Research report: sustainable-supply-chain adoption barriers among mid-market manufacturers | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx7gccgf03mhkc2pcvnhf2mn.pdf) | 5,161 words / 11 pages |
+| cmx7gbmhd03lxkc2phfrlpc4k | cmx7gcceu03mdkc2pnelexsq1 | Research report: cross-border data-privacy enforcement divergence — regulatory fragmentation and compliance design | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx7gcceu03mdkc2pnelexsq1.pdf) | 5,412 words / 10 pages |
+| cmx7ihiet03nlkc2pf8g6ndho | cmx7igo8803n5kc2pp5ir38mi | Research report: decentralized physical infrastructure network (depin) investment and governance models outside crypto-speculation contexts | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx7igo8803n5kc2pp5ir38mi.pdf) | 8,884 words / 21 pages |
+| cmx7ihicx03nhkc2p2atd7dbk | cmx7igtbl03ndkc2pm4huypnx | Research report: residential heat-pump adoption trajectories in cold-climate regions — incentives, financing, and bottlenecks | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx7igtbl03ndkc2pm4huypnx.pdf) | 7,713 words / 16 pages |
