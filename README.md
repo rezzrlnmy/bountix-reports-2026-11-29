@@ -487,3 +487,10 @@ Companion files: [summary CSV per order](bountix_cmx50grr802htkc2putsrwbnd_sourc
 | --- | --- | --- | --- |
 | cmx7kmny703qjkc2p18ud1q7b | cmx7klv7d03prkc2pcmwozq1e | Research report: subscription service churn drivers and retention strategies across streaming, software, and membership platforms worldwide | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx7klv7d03prkc2pcmwozq1e.pdf) |
 | cmx7ihigf03npkc2pqx35gxu7 | cmx7igjf203mxkc2pu0yl93ou | Research report: four-day-workweek implementation frameworks for small and medium enterprises across northern europe and north america | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx7igjf203mxkc2pu0yl93ou.pdf) |
+
+## 2026-12-05 batch 5 (2 orders)
+
+| Order ID | Bounty | Report | Link |
+| --- | --- | --- | --- |
+| cmx7ihifk03nnkc2p99ehqevu | cmx7iglww03n1kc2p076nts36 | Research report: consumer willingness-to-pay for verified secondhand luxury goods among millennial and gen z buyers in western markets | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx7iglww03n1kc2p076nts36.pdf) |
+| cmx7ihie103njkc2p8nozch4i | cmx7igqm703n9kc2pgkq0wuu9 | Research report: adolescent engagement drivers and clinical safety considerations in gamified mental-health applications used in high-income countries | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx7igqm703n9kc2pgkq0wuu9.pdf) |
