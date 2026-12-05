@@ -531,3 +531,9 @@ Companion files: [summary CSV per order](bountix_cmx50grr802htkc2putsrwbnd_sourc
 | cmxabh1rk009vo30xaukkbhsa | cmxabg4ct0093o30xg4zwmh1w | Research report: emerging trends in micro-influencer marketing contracts and compliance across the US, EU and China | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxabg4ct0093o30xg4zwmh1w.pdf) + [DOCX](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxabg4ct0093o30xg4zwmh1w.docx) | 8 pages, 18 refs |
 | cmxabh1qs009to30x3ohh3erw | cmxabg6rx0097o30x2nbq12tz | Research report: operational challenges and scalability constraints of community solar programmes | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxabg6rx0097o30x2nbq12tz.pdf) | 11 pages, 17 refs |
 | cmxabh1p7009po30x8okggj59 | cmxabgbth009fo30x3src9ajr | Research report: market maturation and consumer trust dynamics in direct-to-consumer genetic testing | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxabgbth009fo30x3src9ajr.pdf) | 8 pages, 22 refs |
+## 2026-12-05 batch 9 (2 orders)
+
+| Order ID | Bounty | Report | Link | Size |
+| --- | --- | --- | --- | --- |
+| cmxahwj5u00dco30xh9rn15zp | cmxahvumn00cko30xg0c3tjpw | Research report: Energy economics and scalability barriers of vertical farming systems in arid regions worldwide | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxahvumn00cko30xg0c3tjpw.pdf) | 35 pages, 21 refs |
+| cmxafrdbq00cio30xwchlgff8 | cmxafqh4e00bqo30xrpfjuviy | Research report: Offshore wind lease conflicts with marine conservation zones: policy trade-offs | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxafqh4e00bqo30xrpfjuviy.pdf) | 29 pages, 44 refs |
