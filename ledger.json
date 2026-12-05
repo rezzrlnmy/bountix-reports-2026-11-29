@@ -1,0 +1,311 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://iris.who.int/server/api/core/bitstreams/f50c915e-afcc-4f8b-8684-011c5de81f6d/content",
+      "title": "WHO Evidence Brief: Temperature study on vaccines in selected countries, WHO/IVB/18.04",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": 2,
+      "url": "https://iris.who.int/bitstream/handle/10665/183583/WHO_IVB_15.04_eng.pdf",
+      "title": "WHO Vaccine Management Handbook: How to monitor temperatures in the vaccine supply chain, WHO/IVB/15.04",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": 3,
+      "url": "https://iris.who.int/bitstream/handle/10665/70752/WHO_IVB_05.01_REV.1_eng.pdf",
+      "title": "WHO Study protocol for vaccine temperature monitoring, WHO/IVB/05.01 Rev.1",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": 4,
+      "url": "https://iris.who.int/bitstream/handle/10665/338012/9789240015432-eng.pdf",
+      "title": "WHO Guide for international transport of vaccines and related supplies, 2020",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": 5,
+      "url": "https://extranet.who.int/prequal/sites/default/files/document_files/WHO%20PQS%20E003%20RF01.4_2021.pdf",
+      "title": "WHO PQS performance specification E003/RF01.4: vaccine refrigerators",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": 6,
+      "url": "https://extranet.who.int/prequal/sites/default/files/media_document/e006_1.pdf",
+      "title": "WHO PQS E006: temperature monitoring devices",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": 7,
+      "url": "https://iris.who.int/bitstream/handle/10665/272854/WHO-IVB-18.02-eng.pdf",
+      "title": "WHO Evidence Brief: 30-day temperature recorders, WHO/IVB/18.02",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": 8,
+      "url": "https://iris.who.int/bitstream/handle/10665/272855/WHO-IVB-18.03-eng.pdf",
+      "title": "WHO Evidence Brief: remote temperature monitoring, WHO/IVB/18.03",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": 9,
+      "url": "https://iris.who.int/bitstream/handle/10665/254715/WHO-IVB-17.01-eng.pdf",
+      "title": "WHO Evidence Brief: solar direct-drive vaccine refrigerators, WHO/IVB/17.01",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": 10,
+      "url": "https://www.who.int/teams/immunization-vaccines-and-biologicals/essential-programme-on-immunization/supply-chain/controlled-temperature-chain-%28ctc%29",
+      "title": "WHO Controlled temperature chain (CTC) overview",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": 11,
+      "url": "https://cdn.who.int/media/docs/default-source/immunization/supply-chain/ctc_faq_english_2023.pdf?sfvrsn=fd671be7_5",
+      "title": "WHO Controlled temperature chain: frequently asked questions, 2023",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": 12,
+      "url": "https://www.afro.who.int/news/mass-campaign-first-vaccine-allowed-outside-cold-chain-africa-protects-remotest-african",
+      "title": "WHO AFRO: Mass campaign with first vaccine allowed outside cold chain in Africa",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": 13,
+      "url": "https://iris.who.int/bitstream/handle/10665/361309/PMC9306389.pdf?sequence=1&isAllowed=y",
+      "title": "WHO Bulletin 2022: Controlled temperature chain realist synthesis",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": 14,
+      "url": "https://test-www.iqvia.com/-/media/iqvia/pdfs/emea/library/whitepaper/tip-of-the-iceberg-economic-and-environmental-impact-of-the-vaccine-cold-chain.pdf",
+      "title": "IQVIA white paper: Tip of the Iceberg — economic and environmental impact of the vaccine cold chain",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": 15,
+      "url": "https://ersj.eu/journal/2772/download/Loss+and+Damage+Analysis+in+International+Transport++of+Pharmaceutical+Products.pdf",
+      "title": "Klopott (2021), Loss and Damage Analysis in International Transport of Pharmaceutical Products, ERSJ",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": 16,
+      "url": "https://www.um.edu.mt/library/oar/bitstream/123456789/108254/1/ERSJ24(4B)A54.pdf",
+      "title": "Klopott (2024), risk analysis in pharma cargo insurance, ERSJ 24(4B) A54",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": 17,
+      "url": "https://www.swedishclub.com/news/press-release/container-focus-refrigerated-cargo-analysis",
+      "title": "The Swedish Club, Container Focus: Refrigerated Cargo Analysis, 2022 press release",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": 18,
+      "url": "https://www.swedishclub.com/uploads/2023/12/TSC_Container_focus_Reefers_2022_WEB.pdf",
+      "title": "The Swedish Club, Container Focus: Refrigerated Cargo Analysis, 2022 report",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": 19,
+      "url": "https://www.ttclub.com/news-and-resources/news/press-releases/2020/tt-club-focusses-on-temperature-controlled-cargo-losses",
+      "title": "TT Club, Temperature-controlled cargo losses claims analysis, 2020",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": 20,
+      "url": "https://www.iata.org/contentassets/59143376299842a6a2f64d88f9633953/transport-of-vaccines-webinar.pdf",
+      "title": "IATA, Transport of Vaccines webinar, 2020",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": 21,
+      "url": "http://www.ateiaaragon.org/wp-content/uploads/2017/12/IATA_CEIV-Pharma_Fra-ACC-28Nov17.pdf",
+      "title": "IATA CEIV Pharma presentation, Frankfurt Air Cargo Forum",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": 22,
+      "url": "https://www.iata.org/contentassets/494bc14afd934b0193735e9a47091d72/ceiv-pharma-infographic.pdf",
+      "title": "IATA CEIV Pharma infographic",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": 23,
+      "url": "https://www.elpro.com/en/learn/beyond-monitoring-optimizing-pharma-cold-chain-shipments-with-smarter-data-use",
+      "title": "ELPRO, Beyond monitoring: optimising pharma cold chain shipments with smarter data use",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": 24,
+      "url": "https://www.pharmaceuticalcommerce.com/view/why-temperature-control-is-now-pharma-s-make-or-break-variable",
+      "title": "Pharmaceutical Commerce, Why temperature control is now pharma make-or-break variable",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": 25,
+      "url": "https://www.senseanywhere.com/what-is-the-cost-of-a-cold-chain-failure-in-the-pharmaceutical-industry",
+      "title": "SenseAnywhere, Cost of a cold chain failure in the pharmaceutical industry",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": 26,
+      "url": "https://skycell.ch/products/1500x",
+      "title": "SkyCell, 1500X temperature-controlled container product page",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": 27,
+      "url": "https://www.makingpharma.com/skycell-launches-second-generation-temperature-controlled-container",
+      "title": "Making Pharma, SkyCell second-generation container and global lanes",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": 28,
+      "url": "https://coralogix.com/case-studies/controlant",
+      "title": "Coralogix case study: Controlant real-time monitoring",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": 29,
+      "url": "https://www.controlant.com/distica",
+      "title": "Controlant, Distica distribution monitoring case study",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": 30,
+      "url": "https://media.path.org/documents/TS_update_vvm.pdf",
+      "title": "PATH, Vaccine Vial Monitors technical brief",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": 31,
+      "url": "https://www.gavi.org/news/media-room/who-and-unicef-urge-donors-and-member-states-fund-and-expand-use-vaccine-vial",
+      "title": "GAVI/WHO/UNICEF, vaccine vial monitors scale-up news release",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": 32,
+      "url": "https://www.path.org/resources/vaccine-vial-monitors-availability",
+      "title": "PATH, Vaccine Vial Monitors availability by WHO region",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": 33,
+      "url": "https://www.mdpi.com/2305-6290/8/3/84",
+      "title": "Mangini et al. (2024), Risk Prediction Score for Thermal Mapping of Pharmaceutical Transport Routes in Brazil, Logistics",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": 34,
+      "url": "https://journals.lww.com/ijph/fulltext/2019/63020/temperature_integrity_and_exposure_to_freezing.9.aspx",
+      "title": "Indian Journal of Public Health (2019), Temperature integrity and exposure to freezing during vaccine transport in India",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": 35,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9943028",
+      "title": "Kenyatta et al. (2023), vaccine cold chain temperature monitoring in Kenya",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": 36,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10921237/pdf/main.pdf",
+      "title": "Nepal study (2024), freeze-preventive cold boxes in vaccine transport",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": 37,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7024728",
+      "title": "Ng et al. (2020), simulated vaccine transport freezing exposure in Cameroon and India",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": 38,
+      "url": "https://journals.plos.org/globalpublichealth/article/file?id=10.1371/journal.pgph.0003745&type=printable",
+      "title": "PLOS Global Public Health (2024), vaccine wastage in Uganda",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": 39,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8877932",
+      "title": "Stability modelling study for mRNA vaccines in low- and middle-income settings",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": 40,
+      "url": "https://www.patheon.kr/content/dam/temp_patheon/library/resources/articles/ar-prepping-for-commercialization.pdf",
+      "title": "Patheon, prepping for commercialization: direct-to-patient clinical supply",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": 41,
+      "url": "https://www.cytivalifesciences.com/en/us/insights/guide-to-cell-therapy-logistics-risk-management",
+      "title": "Cytiva, Guide to cell therapy logistics risk management",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": 42,
+      "url": "https://wedocs.unep.org/bitstream/handle/20.500.11822/44562/4682_2023_ValTR_unep_gef_fsp_SolarChill.pdf?isAllowed=y&sequence=1",
+      "title": "UNEP GEF SolarChill terminal evaluation",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": 43,
+      "url": "https://www.unicef.org/supply/what-cold-chain",
+      "title": "UNICEF Supply Division, What is a cold chain?",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": 44,
+      "url": "https://www.envirotainer.com/our-solutions/pallets/e-tech",
+      "title": "Envirotainer, E-Tech active temperature-controlled containers",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": 45,
+      "url": "https://www.envirotainer.com/4a3da6/siteassets/documents/solutions/pallets/e-tech/envirotainer-rap-e2-container-tech-specs.pdf",
+      "title": "Envirotainer RAP e2 technical specification",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": 46,
+      "url": "https://www.envirotainer.com/about-us/about-envirotainer/press-releases/2021/envirotainer-opens-first-rap-e2-station-in-taipei",
+      "title": "Envirotainer press release, RAP e2 station in Taipei, 2021",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": 47,
+      "url": "https://www.cathaycargo.com/en-us/stories/cargo-in-action/keeping-things-cool.html",
+      "title": "Cathay Cargo, Keeping things cool: active container suppliers and hubs",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": 48,
+      "url": "https://www.cryopak.com/solutions/coldchainpackaging/pre-qualified-shippers",
+      "title": "Cryopak, pre-qualified cold chain shippers",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": 49,
+      "url": "https://www.pluss.co.in/business-areas/life-sciences-and-healthcare/celsure",
+      "title": "Pluss Celsure, PCM-based pre-qualified pharma shippers",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": 50,
+      "url": "https://d-nb.info/1280795123/34",
+      "title": "German National Library record: vaccine fridge study in Tanzania",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": 51,
+      "url": "https://www.telekom.com/en/blog/internet-of-things/760356",
+      "title": "Deutsche Telekom blog, Controlant IoT platform reach in Turkey and India",
+      "accessed": "2026-11-30"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+
+## Brazil: the parallel registry pilot
+
+### Context
+
+Brazil is the Latin American case, and its land problem is structural. The country has no single centralised land registry; instead, about 3,400 private agents, called cartorios, register and check land ownership. The old 19th-century Torrens system is not much used in practice. The result is a conveyance system that is unsafe: there is no electronic database for examining encumbrances, the registration procedure is complex, and a large part of the territory is untitled. Corruption and fraud have historically been features of the system, and the state's capacity to police the registry is limited. The case is therefore different from Rwanda's: in Brazil, the barrier to reform is not the absence of capacity but the absence of a modern administrative framework.
+
+### Deployment status
+
+The deployment is a pilot launched in 2017 by the Cartório de Registro de Imóveis, the state real estate registry office, in cooperation with the blockchain technology company Ubitquity, in the southern coastal municipalities of Pelotas and Morro Redondo in the state of Rio Grande do Sul. The purpose of the project was to introduce a parallel blockchain platform that replicates the existing legal structure of property recording and transfer, with the use of the software as a service business model to record land transactions on behalf of companies and government agencies. The pilot was designed as a "parallel" system: it preserves the existing legal structure and does not replace the statutory registry, and its first stage was to use blockchain to preserve the archive and facilitate its recovery in case of attack or loss. The registry was recommended to digitise land registers before applying blockchain, and the report on the pilot concluded that blockchain can be effectively used as a tool to improve the efficiency of existing registration systems after appropriate adjustment.
+
+### Stakeholder perspectives
+
+The stakeholder literature for Brazil is dominated by academic and judicial commentary, which is more critical than the promotional accounts in other countries. The published academic analysis observes that an institutional infrastructure is indispensable to guarantee real property rights, and that only the use of a private or hybrid blockchain, administered by the land registry and used by the current stakeholders of real estate transactions, could be considered. Lawyers have noted that Brazilian law requires that property ownership be transcribed in the property's official record at the local registry office, and that there is no legislation authorising the full tokenisation of real estate, although discussions were underway. The Central Bank's Drex initiative, a digital version of the real, includes a pilot on tokenized real estate with 13 case studies, involving Banco do Brasil, Caixa Econômica Federal, card network Elo, and a consortium of credit unions, and in December 2024 the federal council overseeing real estate brokers created a task force to study blockchain applications in real estate. The perspectives of the stakeholders are therefore prospective: the pilot is treated as a proof of concept for archival integrity, and the legal questions are deferred to the legislature.
+
+### Observed outcomes
+
+The observed outcome is a successful archival pilot that demonstrated tamper-evident storage of property data in a controlled environment. The pilot is reported as a proof of concept for the integrity of archived records, and it is not reported as a national deployment. The report treats this as an important negative result: the pilot succeeded technically but did not become the national system, because the surrounding legal and administrative framework was not reformed. This is the clearest demonstration in this report of the principle that institutional infrastructure is a precondition for blockchain land registries, not an outcome of them.
+
+### Projected benefits
+
+The projected benefits include a reduction in corruption, greater accuracy and security of registration, lower costs, and the possibility of tokenised real estate that pays for itself through transaction volumes. The report treats the last benefit as distant: it depends on legislation that does not yet exist, on the maturation of the Drex digital real, and on an integrated national land registry, none of which is in place. The observed outcome of the pilot — archival integrity — is a real benefit, and it is the only one that is fully supported by the published record.

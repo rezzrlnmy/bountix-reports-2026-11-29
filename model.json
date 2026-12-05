@@ -1,0 +1,463 @@
+{
+  "rows": [
+    {
+      "country": "MX",
+      "band": "A \u2014 early-career / support",
+      "gross": 60000,
+      "multiplier": 1.34,
+      "employer_cost_usd": 80400.0,
+      "us_baseline_usd": 86190.0,
+      "delta_usd": -5790.0,
+      "delta_pct": -6.72
+    },
+    {
+      "country": "MX",
+      "band": "B \u2014 senior / manager",
+      "gross": 100000,
+      "multiplier": 1.34,
+      "employer_cost_usd": 134000.0,
+      "us_baseline_usd": 143650.0,
+      "delta_usd": -9650.0,
+      "delta_pct": -6.72
+    },
+    {
+      "country": "MX",
+      "band": "C \u2014 lead / senior executive",
+      "gross": 150000,
+      "multiplier": 1.34,
+      "employer_cost_usd": 201000.0,
+      "us_baseline_usd": 215475.00000000003,
+      "delta_usd": -14475.0,
+      "delta_pct": -6.72
+    },
+    {
+      "country": "CO",
+      "band": "A \u2014 early-career / support",
+      "gross": 60000,
+      "multiplier": 1.39,
+      "employer_cost_usd": 83400.00000000001,
+      "us_baseline_usd": 86190.0,
+      "delta_usd": -2790.0,
+      "delta_pct": -3.24
+    },
+    {
+      "country": "CO",
+      "band": "B \u2014 senior / manager",
+      "gross": 100000,
+      "multiplier": 1.39,
+      "employer_cost_usd": 139000.0,
+      "us_baseline_usd": 143650.0,
+      "delta_usd": -4650.0,
+      "delta_pct": -3.24
+    },
+    {
+      "country": "CO",
+      "band": "C \u2014 lead / senior executive",
+      "gross": 150000,
+      "multiplier": 1.39,
+      "employer_cost_usd": 208500.00000000003,
+      "us_baseline_usd": 215475.00000000003,
+      "delta_usd": -6975.0,
+      "delta_pct": -3.24
+    },
+    {
+      "country": "EE",
+      "band": "A \u2014 early-career / support",
+      "gross": 60000,
+      "multiplier": 1.34,
+      "employer_cost_usd": 80400.0,
+      "us_baseline_usd": 86190.0,
+      "delta_usd": -5790.0,
+      "delta_pct": -6.72
+    },
+    {
+      "country": "EE",
+      "band": "B \u2014 senior / manager",
+      "gross": 100000,
+      "multiplier": 1.34,
+      "employer_cost_usd": 134000.0,
+      "us_baseline_usd": 143650.0,
+      "delta_usd": -9650.0,
+      "delta_pct": -6.72
+    },
+    {
+      "country": "EE",
+      "band": "C \u2014 lead / senior executive",
+      "gross": 150000,
+      "multiplier": 1.34,
+      "employer_cost_usd": 201000.0,
+      "us_baseline_usd": 215475.00000000003,
+      "delta_usd": -14475.0,
+      "delta_pct": -6.72
+    },
+    {
+      "country": "GR",
+      "band": "A \u2014 early-career / support",
+      "gross": 60000,
+      "multiplier": 1.44,
+      "employer_cost_usd": 86400.00000000001,
+      "us_baseline_usd": 86190.0,
+      "delta_usd": 210.0,
+      "delta_pct": 0.24
+    },
+    {
+      "country": "GR",
+      "band": "B \u2014 senior / manager",
+      "gross": 100000,
+      "multiplier": 1.44,
+      "employer_cost_usd": 144000.00000000003,
+      "us_baseline_usd": 143650.0,
+      "delta_usd": 350.0,
+      "delta_pct": 0.24
+    },
+    {
+      "country": "GR",
+      "band": "C \u2014 lead / senior executive",
+      "gross": 150000,
+      "multiplier": 1.44,
+      "employer_cost_usd": 216000.00000000003,
+      "us_baseline_usd": 215475.00000000003,
+      "delta_usd": 525.0,
+      "delta_pct": 0.24
+    },
+    {
+      "country": "MT",
+      "band": "A \u2014 early-career / support",
+      "gross": 60000,
+      "multiplier": 1.49,
+      "employer_cost_usd": 89400.00000000001,
+      "us_baseline_usd": 86190.0,
+      "delta_usd": 3210.0,
+      "delta_pct": 3.72
+    },
+    {
+      "country": "MT",
+      "band": "B \u2014 senior / manager",
+      "gross": 100000,
+      "multiplier": 1.49,
+      "employer_cost_usd": 149000.00000000003,
+      "us_baseline_usd": 143650.0,
+      "delta_usd": 5350.0,
+      "delta_pct": 3.72
+    },
+    {
+      "country": "MT",
+      "band": "C \u2014 lead / senior executive",
+      "gross": 150000,
+      "multiplier": 1.49,
+      "employer_cost_usd": 223500.00000000003,
+      "us_baseline_usd": 215475.00000000003,
+      "delta_usd": 8025.0,
+      "delta_pct": 3.72
+    },
+    {
+      "country": "GE",
+      "band": "A \u2014 early-career / support",
+      "gross": 60000,
+      "multiplier": 1.34,
+      "employer_cost_usd": 80400.0,
+      "us_baseline_usd": 86190.0,
+      "delta_usd": -5790.0,
+      "delta_pct": -6.72
+    },
+    {
+      "country": "GE",
+      "band": "B \u2014 senior / manager",
+      "gross": 100000,
+      "multiplier": 1.34,
+      "employer_cost_usd": 134000.0,
+      "us_baseline_usd": 143650.0,
+      "delta_usd": -9650.0,
+      "delta_pct": -6.72
+    },
+    {
+      "country": "GE",
+      "band": "C \u2014 lead / senior executive",
+      "gross": 150000,
+      "multiplier": 1.34,
+      "employer_cost_usd": 201000.0,
+      "us_baseline_usd": 215475.00000000003,
+      "delta_usd": -14475.0,
+      "delta_pct": -6.72
+    },
+    {
+      "country": "RW",
+      "band": "A \u2014 early-career / support",
+      "gross": 60000,
+      "multiplier": 1.44,
+      "employer_cost_usd": 86400.00000000001,
+      "us_baseline_usd": 86190.0,
+      "delta_usd": 210.0,
+      "delta_pct": 0.24
+    },
+    {
+      "country": "RW",
+      "band": "B \u2014 senior / manager",
+      "gross": 100000,
+      "multiplier": 1.44,
+      "employer_cost_usd": 144000.00000000003,
+      "us_baseline_usd": 143650.0,
+      "delta_usd": 350.0,
+      "delta_pct": 0.24
+    },
+    {
+      "country": "RW",
+      "band": "C \u2014 lead / senior executive",
+      "gross": 150000,
+      "multiplier": 1.44,
+      "employer_cost_usd": 216000.00000000003,
+      "us_baseline_usd": 215475.00000000003,
+      "delta_usd": 525.0,
+      "delta_pct": 0.24
+    },
+    {
+      "country": "KE",
+      "band": "A \u2014 early-career / support",
+      "gross": 60000,
+      "multiplier": 1.44,
+      "employer_cost_usd": 86400.00000000001,
+      "us_baseline_usd": 86190.0,
+      "delta_usd": 210.0,
+      "delta_pct": 0.24
+    },
+    {
+      "country": "KE",
+      "band": "B \u2014 senior / manager",
+      "gross": 100000,
+      "multiplier": 1.44,
+      "employer_cost_usd": 144000.00000000003,
+      "us_baseline_usd": 143650.0,
+      "delta_usd": 350.0,
+      "delta_pct": 0.24
+    },
+    {
+      "country": "KE",
+      "band": "C \u2014 lead / senior executive",
+      "gross": 150000,
+      "multiplier": 1.44,
+      "employer_cost_usd": 216000.00000000003,
+      "us_baseline_usd": 215475.00000000003,
+      "delta_usd": 525.0,
+      "delta_pct": 0.24
+    },
+    {
+      "country": "SG",
+      "band": "A \u2014 early-career / support",
+      "gross": 60000,
+      "multiplier": 1.51,
+      "employer_cost_usd": 90600.0,
+      "us_baseline_usd": 86190.0,
+      "delta_usd": 4410.0,
+      "delta_pct": 5.12
+    },
+    {
+      "country": "SG",
+      "band": "B \u2014 senior / manager",
+      "gross": 100000,
+      "multiplier": 1.51,
+      "employer_cost_usd": 151000.0,
+      "us_baseline_usd": 143650.0,
+      "delta_usd": 7350.0,
+      "delta_pct": 5.12
+    },
+    {
+      "country": "SG",
+      "band": "C \u2014 lead / senior executive",
+      "gross": 150000,
+      "multiplier": 1.51,
+      "employer_cost_usd": 226500.0,
+      "us_baseline_usd": 215475.00000000003,
+      "delta_usd": 11025.0,
+      "delta_pct": 5.12
+    },
+    {
+      "country": "TW",
+      "band": "A \u2014 early-career / support",
+      "gross": 60000,
+      "multiplier": 1.52,
+      "employer_cost_usd": 91200.00000000001,
+      "us_baseline_usd": 86190.0,
+      "delta_usd": 5010.0,
+      "delta_pct": 5.81
+    },
+    {
+      "country": "TW",
+      "band": "B \u2014 senior / manager",
+      "gross": 100000,
+      "multiplier": 1.52,
+      "employer_cost_usd": 152000.00000000003,
+      "us_baseline_usd": 143650.0,
+      "delta_usd": 8350.0,
+      "delta_pct": 5.81
+    },
+    {
+      "country": "TW",
+      "band": "C \u2014 lead / senior executive",
+      "gross": 150000,
+      "multiplier": 1.52,
+      "employer_cost_usd": 228000.00000000003,
+      "us_baseline_usd": 215475.00000000003,
+      "delta_usd": 12525.0,
+      "delta_pct": 5.81
+    },
+    {
+      "country": "MY",
+      "band": "A \u2014 early-career / support",
+      "gross": 60000,
+      "multiplier": 1.42,
+      "employer_cost_usd": 85200.00000000001,
+      "us_baseline_usd": 86190.0,
+      "delta_usd": -990.0,
+      "delta_pct": -1.15
+    },
+    {
+      "country": "MY",
+      "band": "B \u2014 senior / manager",
+      "gross": 100000,
+      "multiplier": 1.42,
+      "employer_cost_usd": 142000.00000000003,
+      "us_baseline_usd": 143650.0,
+      "delta_usd": -1650.0,
+      "delta_pct": -1.15
+    },
+    {
+      "country": "MY",
+      "band": "C \u2014 lead / senior executive",
+      "gross": 150000,
+      "multiplier": 1.42,
+      "employer_cost_usd": 213000.00000000003,
+      "us_baseline_usd": 215475.00000000003,
+      "delta_usd": -2475.0,
+      "delta_pct": -1.15
+    },
+    {
+      "country": "TH",
+      "band": "A \u2014 early-career / support",
+      "gross": 60000,
+      "multiplier": 1.44,
+      "employer_cost_usd": 86400.00000000001,
+      "us_baseline_usd": 86190.0,
+      "delta_usd": 210.0,
+      "delta_pct": 0.24
+    },
+    {
+      "country": "TH",
+      "band": "B \u2014 senior / manager",
+      "gross": 100000,
+      "multiplier": 1.44,
+      "employer_cost_usd": 144000.00000000003,
+      "us_baseline_usd": 143650.0,
+      "delta_usd": 350.0,
+      "delta_pct": 0.24
+    },
+    {
+      "country": "TH",
+      "band": "C \u2014 lead / senior executive",
+      "gross": 150000,
+      "multiplier": 1.44,
+      "employer_cost_usd": 216000.00000000003,
+      "us_baseline_usd": 215475.00000000003,
+      "delta_usd": 525.0,
+      "delta_pct": 0.24
+    },
+    {
+      "country": "LK",
+      "band": "A \u2014 early-career / support",
+      "gross": 60000,
+      "multiplier": 1.44,
+      "employer_cost_usd": 86400.00000000001,
+      "us_baseline_usd": 86190.0,
+      "delta_usd": 210.0,
+      "delta_pct": 0.24
+    },
+    {
+      "country": "LK",
+      "band": "B \u2014 senior / manager",
+      "gross": 100000,
+      "multiplier": 1.44,
+      "employer_cost_usd": 144000.00000000003,
+      "us_baseline_usd": 143650.0,
+      "delta_usd": 350.0,
+      "delta_pct": 0.24
+    },
+    {
+      "country": "LK",
+      "band": "C \u2014 lead / senior executive",
+      "gross": 150000,
+      "multiplier": 1.44,
+      "employer_cost_usd": 216000.00000000003,
+      "us_baseline_usd": 215475.00000000003,
+      "delta_usd": 525.0,
+      "delta_pct": 0.24
+    },
+    {
+      "country": "AE",
+      "band": "A \u2014 early-career / support",
+      "gross": 60000,
+      "multiplier": 1.14,
+      "employer_cost_usd": 68400.00000000001,
+      "us_baseline_usd": 86190.0,
+      "delta_usd": -17790.0,
+      "delta_pct": -20.64
+    },
+    {
+      "country": "AE",
+      "band": "B \u2014 senior / manager",
+      "gross": 100000,
+      "multiplier": 1.14,
+      "employer_cost_usd": 114000.00000000001,
+      "us_baseline_usd": 143650.0,
+      "delta_usd": -29650.0,
+      "delta_pct": -20.64
+    },
+    {
+      "country": "AE",
+      "band": "C \u2014 lead / senior executive",
+      "gross": 150000,
+      "multiplier": 1.14,
+      "employer_cost_usd": 171000.00000000003,
+      "us_baseline_usd": 215475.00000000003,
+      "delta_usd": -44475.0,
+      "delta_pct": -20.64
+    },
+    {
+      "country": "SA",
+      "band": "A \u2014 early-career / support",
+      "gross": 60000,
+      "multiplier": 1.14,
+      "employer_cost_usd": 68400.00000000001,
+      "us_baseline_usd": 86190.0,
+      "delta_usd": -17790.0,
+      "delta_pct": -20.64
+    },
+    {
+      "country": "SA",
+      "band": "B \u2014 senior / manager",
+      "gross": 100000,
+      "multiplier": 1.14,
+      "employer_cost_usd": 114000.00000000001,
+      "us_baseline_usd": 143650.0,
+      "delta_usd": -29650.0,
+      "delta_pct": -20.64
+    },
+    {
+      "country": "SA",
+      "band": "C \u2014 lead / senior executive",
+      "gross": 150000,
+      "multiplier": 1.14,
+      "employer_cost_usd": 171000.00000000003,
+      "us_baseline_usd": 215475.00000000003,
+      "delta_usd": -44475.0,
+      "delta_pct": -20.64
+    }
+  ],
+  "US_mult": 1.4365,
+  "formula": "cost = gross x (1 + ite + ss + b + r)",
+  "inputs": {
+    "it": "effective rate (in-country)",
+    "ss": "employer SS (EST)",
+    "b": "benefits load 9% (EST)",
+    "r": "contingency 5% (EST)"
+  },
+  "rates_source": "ESTILATED; details in report section 6"
+}

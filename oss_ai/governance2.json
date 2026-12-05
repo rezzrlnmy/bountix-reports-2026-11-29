@@ -1,0 +1,146 @@
+{
+ "torvalds/linux": {
+  "repo": "torvalds/linux",
+  "path": "none",
+  "hits": 0,
+  "snippet": "no explicit AI/LLM/generated-code language"
+ },
+ "rust-lang/rust": {
+  "repo": "rust-lang/rust",
+  "path": "CONTRIBUTING.md",
+  "hits": 10,
+  "snippet": "about the different bots in the Rust ecosystem, the Rust development tools, bootstrapping, the compiler architecture, source code representation, and more. ## LLM policy We have a policy for how LLMs are allowed to be used in contributions to `rust-lang/rust`. You can read it [on Forge][LLM policy]. For suggestions about how to use LLMs *well*, and how to review LLM-created PRs"
+ },
+ "python/cpython": {
+  "repo": "python/cpython",
+  "path": "none",
+  "hits": 0,
+  "snippet": "no explicit AI/LLM/generated-code language"
+ },
+ "microsoft/vscode": {
+  "repo": "microsoft/vscode",
+  "path": "none",
+  "hits": 0,
+  "snippet": "no explicit AI/LLM/generated-code language"
+ },
+ "golang/go": {
+  "repo": "golang/go",
+  "path": "none",
+  "hits": 0,
+  "snippet": "no explicit AI/LLM/generated-code language"
+ },
+ "django/django": {
+  "repo": "django/django",
+  "path": "none",
+  "hits": 0,
+  "snippet": "no explicit AI/LLM/generated-code language"
+ },
+ "facebook/react": {
+  "repo": "facebook/react",
+  "path": "none",
+  "hits": 0,
+  "snippet": "no explicit AI/LLM/generated-code language"
+ },
+ "pytorch/pytorch": {
+  "repo": "pytorch/pytorch",
+  "path": "CONTRIBUTING.md",
+  "hits": 21,
+  "snippet": "ping-pytorch) - [Tips and Debugging](#tips-and-debugging) - [Nightly Checkout & Pull](#nightly-checkout--pull) - [Codebase structure](#codebase-structure) - [AI-Assisted Development](#ai-assisted-development) - [Spin](#spin) - [Building](#building) - [Linting](#linting) - [default lint](#default-lint) - [Testing](#testing) - [Regenerating](#regenerating) - [Unit testing](#unit-"
+ },
+ "kubernetes/kubernetes": {
+  "repo": "kubernetes/kubernetes",
+  "path": "none",
+  "hits": 0,
+  "snippet": "no explicit AI/LLM/generated-code language"
+ },
+ "ansible/ansible": {
+  "repo": "ansible/ansible",
+  "path": "none",
+  "hits": 0,
+  "snippet": "no explicit AI/LLM/generated-code language"
+ },
+ "julia-lang/julia": {
+  "repo": "julia-lang/julia",
+  "path": "none",
+  "hits": 0,
+  "snippet": "no explicit AI/LLM/generated-code language"
+ },
+ "axios/axios": {
+  "repo": "axios/axios",
+  "path": "CONTRIBUTING.md",
+  "hits": 1,
+  "snippet": "AGENTS.md](AGENTS.md#before-opening-or-updating-a-pull-request) and the [PR template](.github/PULL_REQUEST_TEMPLATE.md). These requirements apply to human and AI contributors. Every PR must add or update `PRE_RELEASE_CHANGELOG.md`, including documentation-only and test-only changes, except for the narrow [automated release-preparation exception](AGENTS.md#pre-release-notes). Us"
+ },
+ "expressjs/express": {
+  "repo": "expressjs/express",
+  "path": "none",
+  "hits": 0,
+  "snippet": "no explicit AI/LLM/generated-code language"
+ },
+ "hashicorp/terraform": {
+  "repo": "hashicorp/terraform",
+  "path": ".github/CONTRIBUTING.md",
+  "hits": 18,
+  "snippet": "rvices](#acceptance-tests-testing-interactions-with-external-services) - [Generated Code](#generated-code) - [External Dependencies](#external-dependencies) - [AI Usage](#ai-usage) <!-- /MarkdownTOC --> ## Introduction One of the great things about publicly available source code is that you can dive into the project and help _build the thing_ you believe is missing. It's a wond"
+ },
+ "numpy/numpy": {
+  "repo": "numpy/numpy",
+  "path": "none",
+  "hits": 0,
+  "snippet": "no explicit AI/LLM/generated-code language"
+ },
+ "tensorflow/tensorflow": {
+  "repo": "tensorflow/tensorflow",
+  "path": "none",
+  "hits": 0,
+  "snippet": "no explicit AI/LLM/generated-code language"
+ },
+ "sveltejs/svelte": {
+  "repo": "sveltejs/svelte",
+  "path": "none",
+  "hits": 0,
+  "snippet": "no explicit AI/LLM/generated-code language"
+ },
+ "vuejs/core": {
+  "repo": "vuejs/core",
+  "path": "none",
+  "hits": 0,
+  "snippet": "no explicit AI/LLM/generated-code language"
+ },
+ "nuxt/nuxt": {
+  "repo": "nuxt/nuxt",
+  "path": "CONTRIBUTING.md",
+  "hits": 6,
+  "snippet": "at the cheapest layer that covers your change. The [Tests section of ARCHITECTURE.md](./ARCHITECTURE.md#tests) explains the layers and the fixture matrix. ## AI-Assisted Contributions We welcome the thoughtful use of AI tools when contributing to Nuxt, but ask all contributors to follow [two core principles](https://roe.dev/blog/using-ai-in-open-source): 1. **Never let an LLM s"
+ },
+ "pallets/flask": {
+  "repo": "pallets/flask",
+  "path": "none",
+  "hits": 0,
+  "snippet": "no explicit AI/LLM/generated-code language"
+ },
+ "remix-run/react-router": {
+  "repo": "remix-run/react-router",
+  "path": "none",
+  "hits": 0,
+  "snippet": "no explicit AI/LLM/generated-code language"
+ },
+ "solidjs/solid": {
+  "repo": "solidjs/solid",
+  "path": "none",
+  "hits": 0,
+  "snippet": "no explicit AI/LLM/generated-code language"
+ },
+ "yarnpkg/yarn": {
+  "repo": "yarnpkg/yarn",
+  "path": "none",
+  "hits": 0,
+  "snippet": "no explicit AI/LLM/generated-code language"
+ },
+ "directus/directus": {
+  "repo": "directus/directus",
+  "path": "none",
+  "hits": 0,
+  "snippet": "no explicit AI/LLM/generated-code language"
+ }
+}

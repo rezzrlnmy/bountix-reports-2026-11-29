@@ -1,0 +1,45 @@
+#R 1. Aeon Co., Ltd. (2025). Sustainability data, FY2024. Tokyo: Aeon Co., Ltd. https://www.aeon.info/wp-content/uploads/en/ir/AEON_sustainability_data_en.pdf
+#R 2. Aldi UK and Ocado Retail (2025). The Refill Coalition: final report and trial findings. As reported by Circular Online.
+#R 3. Australian Government Department of Agriculture, Water and the Environment (2017). National Food Waste Strategy. Canberra: DAWE.
+#R 4. Bradley, B. and Corsini, L. (2023). A literature review and analytical framework of the sustainability of reusable packaging. Sustainable Production and Consumption, 37.
+#R 5. Carrefour (2025). 2024 Sustainability Statement. Paris: Carrefour.
+#R 6. Ellen MacArthur Foundation (2013). Towards the Circular Economy, Vol. 1. Cowes: EMF.
+#R 7. Ellen MacArthur Foundation (2017). The New Plastics Economy: Rethinking the future of plastics. Cowes: EMF.
+#R 8. Environmental Protection Agency (2024). WARM model and food recovery guidance. Washington, DC: EPA.
+#R 9. FAO (2011). Global food losses and food waste. Rome: FAO.
+#R 10. FAO (2013). Food wastage footprint: Impacts on natural resources. Rome: FAO.
+#R 11. FAO (2019). The State of Food and Agriculture 2019: Moving on from the "food loss and waste" silence. Rome: FAO.
+#R 12. GS1 Japan (2023). Dynamic pricing implemented using GS1 DataMatrix: first pilot test of 2D at POS in Japan. GS1 Japan Handbook 2023-2024.
+#R 13. Gustavsson, J., Cederberg, C., Sonesson, U., van Otterdijk, R. and Meybeck, A. (2011). Global food losses and food waste. Rome: FAO.
+#R 14. Introducing reusable food packaging: Customer preferences and design implications for successful market entry (2023). Business Strategy and the Environment. https://doi.org/10.1002/bse.3820
+#R 15. IPCC (2022). Climate Change 2022: Mitigation of Climate Change, Chapter 7. Cambridge: Cambridge University Press.
+#R 16. Japan Ministry of the Environment (2024). Food loss and waste, FY2023. Tokyo: MOE.
+#R 17. Japan (2019). Act No. 19 of 2019 on the Promotion of Food Loss and Waste Reduction. Tokyo: Government of Japan.
+#R 18. J Sainsbury's (2026). Annual report 2025/26. Sainsbury's Supermarkets Ltd.
+#R 19. Kroger Co. (2025). 2024 ESG Report. Cincinnati: Kroger Co.
+#R 20. Kroger Co. (2024). 2023 ESG Report. Cincinnati: Kroger Co.
+#R 21. Lidl GB (2024). Beyond the basket: FY2023/24 sustainability report. Lidl GB.
+#R 22. Loi n° 2016-138 du 10 février 2016 relative à la lutte contre le gaspillage alimentaire. Legifrance.
+#R 23. OECD (2023). Stocktaking of food loss and waste policies. Paris: OECD Publishing.
+#R 24. Quested, T. E., Cassar, H., Murphy, C., Easteal, S., Holm, A., Fieling, L., Young, C. and Nunn, E. (2013). Food waste within the UK: household consumption and the waste hierarchy. Banbury: WRAP.
+#R 25. Sanders, R. E. (2024). Dynamic pricing and organic waste bans: A study of grocery retailers' incentives to reduce food waste. Marketing Science, 43(2), 289-316. https://doi.org/10.1287/mksc.2020.0214
+#R 26. Tesco PLC (2024). Tesco food waste report, January 2024. London: Tesco PLC.
+#R 27. Tesco PLC (2025). Annual report 2024/25. London: Tesco PLC.
+#R 28. Tesco PLC (2026). Tesco sustainability report 2026. London: Tesco PLC.
+#R 29. Too Good To Go (2024). Annual report 2023. Copenhagen: Too Good To Go.
+#R 30. Too Good To Go (2025). 2024 impact report. Copenhagen: Too Good To Go.
+#R 31. UNEP (2021). Food Waste Index Report 2021. Nairobi: UNEP.
+#R 32. UNEP (2024). Food Waste Index Report 2024. Nairobi: UNEP.
+#R 33. United States Department of Agriculture (2024). 2030 Champions: Milestones toward food loss and waste reduction. Washington, DC: USDA.
+#R 34. United States Environmental Protection Agency (2024). Food recovery hierarchy. Washington, DC: EPA.
+#R 35. Upcycled Food Association (2024). Upcycled food definition and certification. Arlington, VA: UFA.
+#R 36. Wal-Mart Stores, Inc. (2026). FY2026 ESG Report: Waste and circularity. Bentonville: Walmart.
+#R 37. Woolworths Group (2024). 2024 sustainability report. Sydney: Woolworths Group.
+#R 38. Woolworths Group (2025). 2025 sustainability report. Sydney: Woolworths Group.
+#R 39. Woolworths Group (2026). FY2025/26 impact report. Sydney: Woolworths Group.
+#R 40. WRAP (2011). Food waste in the UK supply chain. Banbury: WRAP and Defra.
+#R 41. WRAP (2024a). Household Food Management Survey 2024. Banbury: WRAP.
+#R 42. WRAP (2024b). Recycling Tracker 2024. Banbury: WRAP.
+#R 43. WRAP and Zero Carbon Cumbria (2024). Household Food Management Survey 2024 (report PDF). Banbury: WRAP.
+#R 44. World Resources Institute (2013). Reducing Food Loss and Waste: Establishing a Diagnostic and Goal-Setting Framework. Washington, DC: WRI.
+#R 45. Ahold Delhaize (2026). 2025 Annual Report. Zaandam: Ahold Delhaize.

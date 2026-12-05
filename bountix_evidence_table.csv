@@ -1,0 +1,40 @@
+metric,value,unit,scope,source,year,evidence_type,notes
+Global organic farmland,96.4,million hectares,World,FiBL and IFOAM International,2025,Official statistic,World of Organic Agriculture 2025
+Global organic food market,186.1,billion USD,World,FiBL and IFOAM International,2025,Market estimate,Includes retail and processed food
+US organic food market,95,billion USD,United States,USDA ERS,2025,Market estimate,Official ERS series
+US organic milk,16.8,percent premium,United States,USDA ERS,2025,Observed price premium,Organic vs conventional milk
+UK organic food market,4.0,billion USD,United Kingdom,Soil Association Certification,2025,Market estimate,26th UK Organic Market Report
+UK organic land,0.7,percent of UK agricultural land,United Kingdom,Soil Association Certification,2025,Official statistic,Organic share of farmland
+Australian organic food market,2.4,billion USD,Australia,Australian Organic Limited,2026,Market estimate,Australian Organic Market Report 2026
+Japanese organic packaged food,9.5,percent of packaged food,Japan,Agriculture and Agri-Food Canada,2024,Market estimate,Organic packaged food trends in Japan
+Organic chicken premium,4.31,GBP per unit (71%),United Kingdom,"Ribeiro, Gschwandtner and Revoredo-Giha",2026,Joint stated and revealed,Scanner and discrete choice data
+Animal welfare premium (UK chicken),1.36,GBP per unit (22%),United Kingdom,"Ribeiro, Gschwandtner and Revoredo-Giha",2026,Joint stated and revealed,Sub-attribute of organic
+Environmental friendliness premium (UK chicken),0.77,GBP per unit (12%),United Kingdom,"Ribeiro, Gschwandtner and Revoredo-Giha",2026,Joint stated and revealed,Lower-salience sub-attribute
+Organic chicken breast premium,0.98,EUR per 400 g (24.62%),Germany,"Sonntag, Lemken, Spiller and Schulze",2023,Stated choice,Discrete choice experiment
+Outdoor-access animal welfare premium,1.26,EUR per 400 g (31.66%),Germany,"Sonntag, Lemken, Spiller and Schulze",2023,Stated choice,Framing-sensitive
+Organic coffee premium,1.20,USD,United States,Li and Lin,2023,Stated choice,Coffee labels; 2020 survey
+Fairtrade coffee premium,0.75,USD,United States,Li and Lin,2023,Stated choice,Coffee labels
+Carbon Trust coffee premium,0.73,USD,United States,Li and Lin,2023,Stated choice,Coffee labels
+Climate-friendly carrots positive WTP,64,percent,"Denmark, Lithuania, Spain",Erekalo et al.,2025,Stated experiment,Randomised survey experiment
+Climate-friendly beef positive WTP,62.5,percent,"Denmark, Lithuania, Spain",Erekalo et al.,2025,Stated experiment,Randomised survey experiment
+Above 10% premium willingness,about 10,percent,"Denmark, Lithuania, Spain",Erekalo et al.,2025,Stated experiment,Only a minority accepted a >10% premium
+Regenerative WTP mode,5,percent,United States,ASU Swette Center,2025,Stated survey,Most common response
+Regenerative WTP above 10%,about 25,percent,United States,ASU Swette Center,2025,Stated survey,About one in four respondents
+Values-based shoppers knowing regenerative,68,percent,United States,Regenified,2024,Commissioned survey,Only 37% understood it
+Values-based shoppers: certification extremely important,72,percent,United States,Regenified,2024,Commissioned survey,
+Values-based shoppers willing to pay more,56,percent,United States,Regenified,2024,Commissioned survey,
+Emerging regenerative market: WTP,89,percent,United States,Regenified,2024,Commissioned survey,"Selected segment, not representative"
+More likely to buy with >1 third-party seal,56.35,percent,United States,ASU Swette Center,2025,Stated survey,Multiple-seal heuristic
+Trust in government to certify Arctic origin,48.5,percent,Canada,Nøstvold et al.,2023,Stated trust,"1,602 respondents"
+Trust in Inuit-owned organisations,30.1,percent,Canada,Nøstvold et al.,2023,Stated trust,Latent class segments
+Trust in Arctic regional organisations,27.5,percent,Canada,Nøstvold et al.,2023,Stated trust,
+Trust in international independent organisations,24.5,percent,Canada,Nøstvold et al.,2023,Stated trust,
+USDA as responsible certifying entity,80,percent,United States,Gorton et al.,2025,Stated trust,Only about 10% named a third party
+Certified foods better quality (Belgium),44,percent,Belgium,"Rejman, Kaczorowska, Halicka and Prandota",2023,Stated perception,701 adults; non-probability
+Certified foods better quality (Poland),33,percent,Poland,"Rejman, Kaczorowska, Halicka and Prandota",2023,Stated perception,
+Biodynamic agriculture: positive segment,71,percent,"UK, Australia, Singapore, Germany","Jaeger, Harker and Ares",2023,Stated survey,"1,237 respondents"
+Biodynamic agriculture: neutral segment,20,percent,"UK, Australia, Singapore, Germany","Jaeger, Harker and Ares",2023,Stated survey,
+Biodynamic agriculture: negative segment,9,percent,"UK, Australia, Singapore, Germany","Jaeger, Harker and Ares",2023,Stated survey,
+Unsure what regenerative means,more than 40,percent,United States,OTA and Euromonitor International,2025,Stated survey,National panel
+Found regenerative claim important,about 25,percent,United States,OTA and Euromonitor International,2025,Stated survey,
+Willing to pay more for regenerative label,about 10,percent,United States,OTA and Euromonitor International,2025,Stated survey,

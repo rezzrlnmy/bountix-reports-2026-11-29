@@ -1,0 +1,139 @@
+# Executive summary
+
+Independent fashion retailers selling across borders face a narrower set of fulfilment choices than the market vocabulary suggests, but the choices are consequential. This report examines five models - self-fulfilment, third-party logistics (3PL), drop-shipping or direct-from-factory supply, hybrid multi-node arrangements, and fulfilment delivered through a marketplace - and assesses how mid-tier independent brands select among them in at least six countries on three continents. The evidence base is a desk review of named public sources: company filings, customs and tax guidance, academic studies, industry statistics and trade reporting.
+
+The central finding is that model choice is less a question of cost minimisation than of aligning control, speed and returns risk with a brand's positioning. Self-fulfilment offers the greatest control over presentation, data and customer experience but concentrates fixed cost and working capital in the retailer and scales poorly beyond regional volumes. 3PL converts fixed cost into variable cost and is the default for brands needing continental reach without owning buildings. Drop-shipping minimises inventory risk but lengthens lead times, weakens control over quality and presentation, and makes returns hard to reverse economically. Hybrid arrangements often dominate mid-tier portfolios because they keep control over high-value or fast-moving items while outsourcing the rest. Marketplace fulfilment offers the fastest route to scale but transfers control of data, pricing presentation and returns policy to the platform.
+
+Cost structures differ less in headline unit cost than in the timing and reversibility of cost. Cross-border adds freight and brokerage, duty and VAT, and compliance administration. The EU removed the duty exemption for consignments up to EUR 150 from 1 July 2026 with a temporary EUR 3 per-item charge and plans to extend the Import One-Stop Shop beyond that threshold from 1 July 2028. The US suspended de minimis treatment for all countries on 29 August 2025 and repeals Section 321 for commercial shipments from 1 July 2027. Australia has taxed low-value imports at its A$1,000 threshold since 2018. These changes favour inventory positioned nearer the market and therefore 3PL, hybrid and marketplace models that hold local stock.
+
+Returns are the second decisive factor. ICSC reports 22 per cent of US apparel bought online returned against 6.2 per cent in-store; Coresight Research estimated 24.4 per cent for US online apparel orders in the twelve months to March 2023, and NRF and Appriss Retail report 17.6 per cent of online retail merchandise returned in 2023. Return cost includes collection, transport, inspection, grading, restocking or disposal, and the working capital tied up in slow returns. A model cheaper at the outbound stage can be more expensive once returns are priced properly.
+
+Brand control is the third axis. It covers inventory visibility, service recovery, packaging, pricing presentation, returns policy, data ownership and the ability to act on a quality or safety issue. Marketplace fulfilment scores well on speed and scalability but poorly on control; self-fulfilment scores highest on control but worst on scalability; hybrid allows control where it is commercially decisive and outsourcing elsewhere.
+
+The report's comparative matrix assesses the five models descriptively on cost, speed, control, scalability, complexity, returns and fit for an independent retailer. The recommendation is to model total cost of ownership including returns, treat regulatory thresholds as dynamic inputs, segment the catalogue between local stock for best sellers and direct or drop-ship supply for the long tail, contract for returns SLAs and data access, and measure what the platform does not report.
+
+# 1. Introduction
+
+## 1.1 Background
+
+Independent fashion retailers - brands and small chains without the scale of Inditex, H&M or Zara's parent company - increasingly sell to customers outside their home market. The motive is straightforward: a larger addressable market can absorb fixed costs in marketing, product development and digital infrastructure that a domestic-only business cannot cover. The constraint is operational. Cross-border selling introduces distances, customs borders, multiple tax regimes, different delivery densities and, above all, different return patterns. A model that is efficient in Manchester may be inefficient in Tokyo, and the difference is not merely distance.
+
+The literature on retail logistics has long treated fulfilment as an operational concern. More recent work treats it as a strategic one, because the choice of who holds stock, who processes the order and who speaks to the customer determines what the brand can promise and what it can control. Yurt, Sorkun and Hsuan (2023) show that customers evaluate logistics service elements in clusters and that the interdependencies among those elements affect whether outsourcing creates value or erodes it. That insight matters for independent retailers, who rarely have the scale to standardise every element of the service.
+
+The independent fashion segment is particularly exposed. Such brands typically operate thin gross margins, high SKU counts, seasonal peaks and volatile demand. They cannot amortise a large automation programme across enough orders. They also lack the bargaining power of large marketplaces to negotiate favourable rates, and often lack the finance to hold inventory in several countries simultaneously. Yet they are the segment most likely to experiment with models, because their scale disadvantage frees them from some of the inertia that protects large incumbents.
+
+## 1.2 Research questions
+
+The report addresses four questions. First, which fulfilment models do independent fashion retailers use when selling internationally, and how can those models be defined and distinguished? Second, what performance outcomes - cost, speed, returns, control and scalability - are associated with each model? Third, how do cost structures, delivery-time trade-offs, return-handling complexity and brand-control implications differ across models? Fourth, which regulatory and customs factors influence model selection, and what does the evidence imply for decision-making?
+
+The brief also requires evidence from at least six countries across three continents. This report covers the United Kingdom, Germany, the Netherlands, Spain, the United States, China and Japan. That set spans Europe, North America and Asia and includes at least one example of a large domestic platform, a European marketplace network, a Japanese one-stop service provider and a Chinese direct-from-factory model.
+
+## 1.3 Scope and definitions
+
+The report defines cross-border fulfilment as the movement of physical goods from a location outside the consumer's country to the consumer, together with the storage, processing, delivery and returns activities that surround that movement. It focuses on business-to-consumer sales, because that is where independent fashion retailers compete. Business-to-business and marketplace seller-to-seller flows are outside scope except where they illuminate a model.
+
+Five categories are used. Self-fulfilment means the retailer owns or controls the stock and processes orders from its own facility, whether a single warehouse, a dark store or a shared unit. Third-party logistics means an external provider owns or operates the facility and processes the order, typically under contract. Drop-shipping or direct-from-factory supply means the retailer does not hold inventory at all; the supplier or manufacturer ships directly to the consumer. Hybrid means a combination, whether multiple nodes, multiple carriers or a split between owned and outsourced flows. Fulfilment by marketplace means the platform itself provides storage, picking, packing, delivery and sometimes returns, with the retailer listing stock on the platform or granting the platform access to inventory.
+
+These categories are ideal types. Real operations mix them, and the analysis therefore treats them as positions on a continuum of control and outsourcing rather than as mutually exclusive boxes. Section 3.6 discusses boundary cases.
+
+## 1.4 Method
+
+This is a desk-research report. The method has four steps. First, define the model categories and the evaluation criteria before reviewing evidence, so that the matrix is not reverse-engineered from preferred examples. Second, gather named public sources: company filings and corporate disclosures, customs and tax authority guidance, official statistics, peer-reviewed studies, established industry reports and reputable trade press. Third, extract figures with their dates and units, and distinguish primary data from secondary reporting. Fourth, apply a transparent descriptive assessment across a consistent set of criteria and test whether the conclusions hold under alternative priorities.
+
+The review is purposive rather than exhaustive. Sources were selected for relevance to independent fashion retailers and for the availability of verifiable figures. The report does not survey retailers directly, so it cannot report how a typical independent brand behaves; it reports what named companies, regulators and studies show. That distinction matters and is revisited in the limitations section.
+
+The matrix in Section 10 uses seven dimensions - cost, speed, control, scalability, complexity, returns handling and fit for an independent - assessed descriptively against explicit criteria. Each model is assessed on the same dimensions, and the assessment is accompanied by the evidence on which it rests. Where a quantitative measure is available, such as a return rate, a cost change or a coverage figure, it is reported with its source and its denominator.
+
+All estimates are labelled as estimates. Figures taken from a source are attributed inline and in the source column of the relevant table or figure. Where sources conflict, the report states both and explains the methodological reason for the difference rather than choosing silently.
+
+# 2. Market context
+
+## 2.1 A growing, price-sensitive market
+
+The fashion industry entered 2025 with a sluggish outlook. McKinsey and Company and The Business of Fashion (2024) expected revenue growth to stabilise in the low single digits, with consumers more price-sensitive after inflation and with continued trade re-routing. The same report noted that non-luxury brands were expected to drive the increase in economic profit in 2024 for the first time since 2010, a sign that value, not exclusivity, was the competitive axis. For independent retailers, that combination - modest growth, price sensitivity and a premium for perceived value - makes fulfilment a differentiator rather than a back-office function.
+
+Digital does not automatically expand the market. The OECD (2024) found that the online share of total spending rose from 10.3 per cent in 2019 to 14.9 per cent at the pandemic peak, but that online shares had largely converged back toward pre-pandemic trends, with the difference from trend only about 0.6 percentage points on average across the 47 countries examined. The lesson is that e-commerce is now a baseline channel rather than a surge. Independent retailers that treat it as a temporary channel will under-invest in the operational capabilities that make it durable.
+
+## 2.2 Why independents behave differently
+
+Three structural features distinguish independent retailers from large groups. First, asset ownership: many independents prefer variable cost to fixed cost, because uncertainty about volume makes a warehouse a liability. Second, scope: they often carry a broad range of small brands or own-label lines, which increases SKU count and the administrative burden of inventory accuracy. Third, dependence on a small number of platforms: many rely on one or two marketplaces for a disproportionate share of orders, which creates negotiating leverage problems and data dependency.
+
+These features push toward models that can flex. They also push toward partnerships with specialists, because a small retailer cannot build the technology and labour base of a large logistics provider. The result is a market in which 3PL, marketplace and hybrid arrangements are common, and self-fulfilment is often a regional or phase-specific choice.
+
+## 2.3 The cost of getting it wrong
+
+Poor cross-border fulfilment shows up in four places. Deliveries arrive late or incomplete, which damages review scores and repeat purchase. Returns are mishandled, which converts a recoverable sale into a loss. Compliance errors create fines or delays, particularly where valuation, classification or VAT registration is wrong. And brand presentation suffers when packaging, inserts and language are inconsistent across markets.
+
+The last point is underrated. Fashion is a visual and tactile product; the unboxing experience is part of the product. A model that produces a plain parcel from one country and an elaborately packaged parcel from another may confuse customers who encounter the same brand in multiple markets. Control over presentation therefore has a commercial value that does not appear in a per-order freight rate.
+
+## 2.4 Cross-border as a network problem
+
+Cross-border fulfilment is best understood as a network problem: where should stock sit, in what quantities, and which node should serve which customer? The answers depend on demand density, lead time tolerance, duty and tax treatment, returns infrastructure and the cost of holding inventory in multiple locations. A single-node strategy is simple but exposes the brand to long lead times and high freight. A multi-node strategy improves speed and resilience but raises working capital and coordination costs.
+
+This network framing explains why the same brand may use different models in different countries. A brand might hold stock in a European 3PL for western Europe, use a Japanese one-stop provider for Japan, and drop-ship long-tail items directly from a Chinese factory. That is a hybrid arrangement at the portfolio level, and it is more common than the market's tendency to describe brands by a single "fulfilment model".
+
+# 3. Fulfilment models for independent fashion retailers
+
+## 3.1 Self-fulfilment
+
+Self-fulfilment means the retailer owns or controls the inventory and processes the order from a facility it controls. The facility may be a dedicated warehouse, a shared industrial unit, a dark store or a corner of an existing premises. The retailer may use contractors for individual tasks while retaining ownership of the process.
+
+The defining feature is control. The retailer decides packaging, inserts, greeting cards, language versions and the sequence in which items are combined. It owns the customer data generated by the order. It can amend a policy without renegotiating a contract. These advantages matter for brands whose proposition depends on presentation or on a distinctive customer relationship.
+
+The cost structure is the opposite. Self-fulfilment carries fixed costs: rent, utilities, labour, technology, insurance and capital in stock. Those costs are incurred whether or not orders arrive. At low volume, the cost per order is high; at high volume, it can fall below outsourced rates. The break-even depends on order density, labour productivity and the local cost of space. For an independent retailer with seasonal and uncertain volume, the fixed-cost exposure is the main risk.
+
+Self-fulfilment also concentrates returns. If the retailer handles returns in the same building, it controls the grading and restocking process but bears the labour and space. If it uses a carrier's drop-off point, it saves space but loses control over condition and timing. The model therefore requires a returns policy that matches the operational reality, not an aspirational one.
+
+Evidence on self-fulfilment at scale is limited because large operators rarely disclose unit economics. The clearest public evidence comes from retailers that deliberately keep inventory close to demand. Inditex, for example, runs a highly centralised distribution model with dedicated hubs in Spain and uses air transport for time-sensitive flows (Investigaciones Geográficas, 2014). That is not self-fulfilment in the small-retailer sense, but it illustrates the underlying logic: control over stock and flow supports speed and responsiveness, at the cost of capital and operational complexity.
+
+## 3.2 Third-party logistics
+
+A 3PL provider owns or operates facilities and processes orders for one or more clients under contract. In fashion, 3PL arrangements typically cover storage, inbound receiving, pick-and-pack, packing, outbound transport, returns processing and sometimes value-added services such as labelling, repackaging and kitting. The provider may operate the building, lease it, or act as an asset manager for a landlord-owned site.
+
+The economic logic is variable cost. The retailer pays for space, labour and services as used, which converts fixed cost into a cost that scales with volume. That is attractive for brands with uncertain demand, multiple markets or rapid growth, because the 3PL can spread fixed costs across clients and absorb peak volumes that a small retailer could not staff.
+
+Control is reduced in specific, predictable ways. Packaging and inserts are usually standardised by the provider or limited to what the provider can accommodate. Customer communication is often the carrier's or the platform's, although the brand can supply templates. Inventory visibility depends on the quality of the integration; poor integration creates the illusion of control. Returns policy may be constrained by the provider's contract, especially where the provider also controls the returns warehouse.
+
+3PL performance varies widely. A provider with a well-integrated technology stack and a fashion-specialist returns operation will outperform a generalist parcel handler. The Yurt, Sorkun and Hsuan (2023) study is relevant here: it finds that customers group service elements into clusters, and that outsourcing highly interdependent clusters can increase interaction costs and erode the benefits of outsourcing. For a fashion brand, the interdependent clusters are likely to be delivery speed, return convenience and tracking accuracy; outsourcing them without managing the interfaces can produce a network that is fast on paper and disappointing in practice.
+
+The ASOS and GXO relationship illustrates the scale and commitment of a 3PL partnership. ASOS extended its warehouse and transportation agreement with GXO to 2034, covering the automated Barnsley fulfilment hub and more than 16 million customers served annually (Retail Gazette, 2026). The relationship began in 2013. For an independent retailer, the same logic applies at a smaller scale: a long-term agreement can secure capacity and investment, but it also reduces flexibility if the brand's channel mix changes.
+
+## 3.3 Drop-shipping and direct-from-factory supply
+
+Drop-shipping means the retailer does not hold inventory. When an order is placed, the retailer sends the order to a supplier, manufacturer or intermediary, which ships directly to the consumer. Direct-from-factory supply is a more extreme form in which the manufacturer, often in a low-cost production cluster, fulfils the order. The retailer may handle customer service and marketing while the supplier handles picking, packing and delivery.
+
+The model minimises inventory risk and capital requirement. There is no warehouse lease, little stock holding and no need to forecast in the conventional sense. For a brand testing new markets, new categories or new designs, this is valuable: the cost of an error is the cost of the order, not the cost of unsold stock.
+
+The costs appear elsewhere. Lead times are longer because goods travel from the production location to the consumer, sometimes with a consolidation or customs step in between. Quality control is weaker because the retailer does not see the goods before they ship. Packaging is often the supplier's standard, which may conflict with brand standards. Returns are the weakest point: the retailer must arrange collection, often at its own cost, and the supplier may refuse to accept returns or charge restocking fees.
+
+Drop-shipping also creates a structural tension with fashion's seasonality. A product that sells well may be replenished on a supplier lead time measured in weeks, while a product that does not sell cannot be returned easily. The model rewards suppliers with responsive, small-batch production. Shein's large-scale automated test-and-reorder model is the extreme case: demand signals are converted into small production batches, and winners are replenished quickly (Fashion United, 2026). That model is not directly replicable by an independent brand, but it illustrates the operational requirements that make drop-shipping viable - short replenishment loops, transparent demand data and a supplier network that can scale up and down.
+
+For independents, drop-shipping is most credible in three situations: long-tail catalogues where holding stock is uneconomic; test launches where the brand is uncertain about demand; and markets where local inventory is unavailable and the brand is willing to trade speed for reach. It is least credible for fit-sensitive apparel sold on return, because the combination of long lead times and high return rates consumes the margin that the low inventory cost was supposed to protect.
+
+## 3.4 Hybrid arrangements
+
+Hybrid arrangements combine two or more approaches. Common forms include: stock in a regional 3PL for best sellers, with drop-ship or direct supply for the long tail; stock in the home market and in one foreign market, with the remainder shipped; self-fulfilment for premium or limited lines and 3PL for volume lines; and marketplace fulfilment for the platform channel plus a direct-to-consumer operation for the brand's own store.
+
+The logic is segmentation. Best sellers are predictable enough to justify local stock and fast delivery. Long-tail items have low velocity and high variety, so holding them is wasteful. Premium lines may justify control over presentation even at lower volume. A hybrid architecture lets the brand match the model to the item rather than to the whole catalogue.
+
+Hybrid also appears at the network level. A brand might use a European 3PL for western Europe and a Japanese one-stop provider for Japan, because local service and tax requirements differ. transcosmos offers a one-stop service covering receipt, picking, packing, shipping, support, customs paperwork and returns across 46 countries and 169 regions, letting clients operate independently or use its channels (transcosmos, n.d.). That is hybrid at service level: the client keeps ownership and brand control while the provider manages cross-border execution.
+
+The advantage of hybrid is resilience. If one node is disrupted, another can serve part of the demand. The disadvantage is complexity: multiple integrations, multiple contracts, multiple returns paths and more inventory positions to reconcile. For a small team, that administrative load can exceed the savings. Hybrid is therefore most appropriate when the brand has the operational maturity to manage the interfaces, or when a provider offers a single control plane across nodes.
+
+## 3.5 Fulfilment by marketplace
+
+Fulfilment by marketplace means the platform provides the logistics: storage, picking, packing, delivery and sometimes returns. Amazon's Fulfillment by Amazon (FBA) is the best-known example; Zalando's ZEOS is a B2B network that extends similar capabilities to brands selling on and off the Zalando platform; and a marketplace may also handle returns through a designated address or drop-off point.
+
+The model offers speed and scale without capital. The provider owns the network and the customer relationship, and the brand gains access to local delivery density and Prime-like or platform-guaranteed service levels. For an independent brand entering a new market, that can be the difference between a parcel arriving in five days and one arriving in twenty.
+
+The cost is control. The platform typically owns the customer data, controls the presentation of the product page and may influence pricing through its own rules. Returns policy is often set or constrained by the platform. Packaging is standardised. The brand may lose direct access to customer contact details, which limits email marketing and service recovery. The 20-F filed by Farfetch in 2021 describes a marketplace model that aggregates supply from many sources while relying on third-party warehousing, carriers and transportation providers, and notes dependence on those providers (Farfetch Holdings, 2021). That is a structural description of the marketplace fulfilment model: the brand gets reach and efficiency, but it inherits dependency.
+
+ZEOS illustrates the newer generation of marketplace-adjacent fulfilment. Zalando's B2B unit operates 14 fulfilment centres, about 29 return centres and three inbound distribution centres, and reports reaching 90 per cent of EU customers in less than 16 hours of driving time (WWD, 2026). Marks & Spencer extended the partnership across 22 continental European markets, reporting delivery cost reductions of up to 58 per cent and return processing falling from up to 35 days to eight days (WWD, 2026). The trade-off is explicit: M&S's entire continental European online business now depends on ZEOS for fulfilment.
+
+## 3.6 Boundary cases and hybrid design
+
+Several real arrangements do not fit the five categories cleanly. A brand may use a 3PL that also acts as a marketplace integrator. A marketplace may allow the brand to use its own carrier for some orders. A drop-ship supplier may hold regional stock and therefore behave like a 3PL for that SKU. The categories are analytical tools, not legal or contractual boxes.
+
+Two design choices matter more than the label. The first is where inventory sits relative to the customer. The second is who controls the returns loop. A brand can outsource picking while keeping returns, or outsource delivery while keeping returns. Those choices affect cost, control and customer experience differently, and they should be specified in contracts rather than assumed.
+
+A practical test is to map the order-to-delivery and returns journey and identify where the brand loses visibility. If it cannot see stock, explain a delay or recover a returned item quickly, the model is too outsourced for that category; if it cannot handle volume or compliance, it is too self-directed. The hybrid that works allocates each activity to the party with the comparative advantage while retaining the interfaces that determine the customer experience.

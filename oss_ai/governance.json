@@ -1,0 +1,98 @@
+[
+ {
+  "repo": "torvalds/linux",
+  "path": "none",
+  "hits": 0,
+  "snippet": "no AI/LLM/generated-code language"
+ },
+ {
+  "repo": "rust-lang/rust",
+  "path": "CONTRIBUTING.md",
+  "hits": 10,
+  "snippet": "different bots in the Rust ecosystem, the Rust development tools, bootstrapping, the compiler architecture, source code representation, and more. ## LLM policy We have a policy for how LLMs are allowed to be used in contributions to `rust-lang/rust`. You can read it [on Forge][LLM policy]. For suggestions about how to use LLMs *well*, and how to review LLM-created PRs, see [the dev-guide][llm-guidance]. [LLM policy]:"
+ },
+ {
+  "repo": "python/cpython",
+  "path": "none",
+  "hits": 0,
+  "snippet": "no AI/LLM/generated-code language"
+ },
+ {
+  "repo": "microsoft/vscode",
+  "path": "none",
+  "hits": 0,
+  "snippet": "no AI/LLM/generated-code language"
+ },
+ {
+  "repo": "golang/go",
+  "path": "none",
+  "hits": 0,
+  "snippet": "no AI/LLM/generated-code language"
+ },
+ {
+  "repo": "django/django",
+  "path": "none",
+  "hits": 0,
+  "snippet": "no AI/LLM/generated-code language"
+ },
+ {
+  "repo": "facebook/react",
+  "path": "none",
+  "hits": 0,
+  "snippet": "no AI/LLM/generated-code language"
+ },
+ {
+  "repo": "pytorch/pytorch",
+  "path": "CONTRIBUTING.md",
+  "hits": 21,
+  "snippet": "ch) - [Tips and Debugging](#tips-and-debugging) - [Nightly Checkout & Pull](#nightly-checkout--pull) - [Codebase structure](#codebase-structure) - [AI-Assisted Development](#ai-assisted-development) - [Spin](#spin) - [Building](#building) - [Linting](#linting) - [default lint](#default-lint) - [Testing](#testing) - [Regenerating](#regenerating) - [Unit testing](#unit-testing) - [Python Unit Testing](#python-unit-test"
+ },
+ {
+  "repo": "kubernetes/kubernetes",
+  "path": "none",
+  "hits": 0,
+  "snippet": "no AI/LLM/generated-code language"
+ },
+ {
+  "repo": "ansible/ansible",
+  "path": "none",
+  "hits": 0,
+  "snippet": "no AI/LLM/generated-code language"
+ },
+ {
+  "repo": "julia-lang/julia",
+  "path": "none",
+  "hits": 0,
+  "snippet": "no AI/LLM/generated-code language"
+ },
+ {
+  "repo": "axios/axios",
+  "path": "CONTRIBUTING.md",
+  "hits": 1,
+  "snippet": "](AGENTS.md#before-opening-or-updating-a-pull-request) and the [PR template](.github/PULL_REQUEST_TEMPLATE.md). These requirements apply to human and AI contributors. Every PR must add or update `PRE_RELEASE_CHANGELOG.md`, including documentation-only and test-only changes, except for the narrow [automated release-preparation exception](AGENTS.md#pre-release-notes). Use the Maintenance section for test-only changes, "
+ },
+ {
+  "repo": "expressjs/express",
+  "path": "none",
+  "hits": 0,
+  "snippet": "no AI/LLM/generated-code language"
+ },
+ {
+  "repo": "hashicorp/terraform",
+  "path": ".github/CONTRIBUTING.md",
+  "hits": 18,
+  "snippet": "cceptance-tests-testing-interactions-with-external-services) - [Generated Code](#generated-code) - [External Dependencies](#external-dependencies) - [AI Usage](#ai-usage) <!-- /MarkdownTOC --> ## Introduction One of the great things about publicly available source code is that you can dive into the project and help _build the thing_ you believe is missing. It's a wonderful and generous instinct. However, Terraform is"
+ },
+ {
+  "repo": "numpy/numpy",
+  "path": "none",
+  "hits": 0,
+  "snippet": "no AI/LLM/generated-code language"
+ },
+ {
+  "repo": "tensorflow/tensorflow",
+  "path": "none",
+  "hits": 0,
+  "snippet": "no AI/LLM/generated-code language"
+ }
+]

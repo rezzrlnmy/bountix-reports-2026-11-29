@@ -1,0 +1,18 @@
+# Research report on open-source large-language-model licensing models and enterprise adoption thresholds in knowledge-intensive industries
+
+**Prepared for:** Bountix order cmx591eie02nukc2p5bq8xfty
+**Bounty:** cmx590pzc02nekc2p8bdhvkjx
+**Date:** 4 December 2026
+**Scope:** North America, Europe and Oceania, with global relevance where the evidence requires it
+
+## Executive summary
+
+Open-source large language models are no longer a free experimentation layer for a narrow set of technology companies. They are a procurement category, a sovereignty argument and a liability question in their own right. The evidence gathered for this report points to a market in which the licence attached to a model now matters less as a statement about freedom and more as a contract that allocates three things enterprises cannot easily delegate: the right to modify and redistribute, the conditions under which the model may be used, and the party that absorbs the consequences of what the model produces.
+
+Three findings frame the analysis. First, the vocabulary of "open source" has outrun the legal reality. The Open Source Initiative's Open Source AI Definition requires access to the preferred form of modification, including data information, training code and parameters, and it treats a model as open only when those elements are genuinely available (Open Source Initiative). The Stanford AI Index 2026 shows why that distinction is not academic: 81 of 102 notable models released in 2025 came without their corresponding training code, and only four released code as open source (Stanford HAI, "Research and Development"). A weights-only release can be commercially flexible and still fail the definition of open source AI.
+
+Second, commercial terms, not permission to use the weights, determine usability. Llama 3 permits modification and redistribution but requires a separate licence above 700 million monthly active users and bars using outputs to improve other models (Meta Platforms). Gemma permits commercial use but requires flow-down, a notice file, modification notices, prohibited-use compliance and reserves remote restriction (Google). NVIDIA's Open Model Agreement is royalty-free and gate-free, while its Community Model License requires AI Enterprise for production in many configurations (NVIDIA).
+
+Third, governance and operating capability, not price, constrain adoption. McKinsey's 2025 survey found 88 per cent using AI in at least one function but only about one-third scaling it; the 2026 edition reports 44 per cent at enterprise scale, up from 38 per cent. IBM found nearly 74 per cent with only moderate or limited AI risk-governance coverage. Futurum's work, as summarised in industry reporting, found open weights in production at 42 per cent of 200 enterprises, up from 31 per cent, while only 14 per cent of 511 described open weights as core to strategy (McKinsey & Company; IBM; Express Computer). Production presence and strategic centrality are different things.
+
+This report does not recommend a single licence. The evidence supports a conditional framework: permissive licences suit teams that need portability and minimum contractual friction; community licences suit organisations that can accept use policies and may approach a commercial threshold; use-based licences suit organisations that can control deployment and can absorb downstream compliance; and non-production or restricted licences suit research and testing only. Section 6 converts those categories into adoption thresholds that link licence features to the risk tolerances of law, finance, healthcare administration and engineering. Where the record is thin, the report says so and labels the proposition as an estimate rather than a finding.

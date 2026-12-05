@@ -1,0 +1,25 @@
+# REPORT PART 2 — Design Principles, Ecosystem Mapping (North America, Oceania, Asia, Europe)
+
+## 3. Design Principles for Stackable Credential Systems
+
+The literature converges on a consistent set of design principles. The European Training Foundation's (2023) guide organises them into: quality assurance, transparency, relevance, valid assessment, learning pathways, recognition, portability, learner-centredness, authenticity, and information and guidance. The EU Council Recommendation (2022) operationalises the same principles through quality, transparency, and recognition, with a strong emphasis on quality assurance meeting learners' needs, and on credential standard elements that make credentials measurable, comparable, and understandable.
+
+Three principles recur across every system studied.
+
+**Learner-centredness and portability.** Micro-credentials are designed to be owned by the learner, shared, and portable — issued in machine-readable, tamper-evident formats (e.g., the European Learning Model, OpenBadges, W3C Verifiable Credentials) so that credentials travel across institutions and labour-market systems without losing provenance. Portability is a precondition for stackability: a learner must be able to take a credential earned in one system and have it count in another.
+
+**Relevance through employer involvement.** The most consistently reported success factor is active employer participation in co-design, advisory boards, and skills anticipation. OECD (2023) reports that employer engagement takes the form of advisory boards, co-design processes, or regular consultations, and that it "helps fill immediate skills gaps, improve employability, and support lifelong learning." In Singapore, the SkillsFuture architecture frames sector-specific microcredentials as tools for mid-career upskilling, mapped to national Skills Frameworks specifying the job roles and competencies required for each occupation. In Australia, national framework requirements mandate that listed micro-credentials include information on industry involvement — co-branding, endorsement, or development by an industry provider (Australian Government, 2021).
+
+**Quality assurance and transparency.** Quality assurance is understood as fit-for-purpose: internal and external assurance that is clearly documented and accessible, meeting the needs of learners and stakeholders (ETF, 2023). Transparency refers to the disclosure of critical information — learning outcomes, volume of learning, assessment type, industry or credit recognition — so that learners, employers, and other institutions can compare and understand credentials (OECD, 2023). Without transparency and assurance, "stackable" is an empty promise: learners cannot know whether a stack will lead anywhere, and employers cannot know whether a credential means what it claims.
+
+National frameworks institutionalise these principles. The EU, Australian, and British Columbian frameworks each require minimum information disclosure and consistent standards. New Zealand's Micro-credential Approval and Accreditation Rules require formal approval and explicitly integrate microcredentials into the national qualifications framework (OECD, 2022). Ireland's MicroCreds initiative operates under a 30-ECTS cap with stacking designed through ECTS accumulation. The common assumption: the value of microcredentials depends less on the credential's format than on the institutional and regulatory architecture surrounding it.
+
+### 3.1 Regional architecture of design
+
+The design architectures differ in important ways, which matters for comparability and portability.
+
+- **Regulated, credit-accumulative models** (EU, Ireland, New Zealand, Spain): credentials are tied to national qualification frameworks with credit accumulation (ECTS), formal approval rules, and sector qualification frameworks. Stackability is built into the credit system, but recognition rules take time to harmonise across borders.
+- **Marketplace and framework models** (Australia, Singapore, British Columbia): a national framework or marketplace provides structure, transparency, and consistency, while leaving much of the design to providers. Australia's MicroCred Seeker lists micro-credentials with required information on industry involvement and stackability, enabling comparison across providers (Australian Government, 2021). Singapore's SkillsFuture model uses sector Skills Frameworks to align content to occupational needs, and adds industry validation tracks where Skills Development Partners curate and recognise credentials.
+- **Provider-led and platform-led models** (United States, Canada, India): institutions and platforms design and issue credentials, often with employer partners, and national frameworks provide guardrails rather than detailed prescriptions.
+
+The consequences are significant. Regulated models produce greater comparability and portability but are slower to adapt. Provider-led models are faster and more innovative but produce fragmentation — the "uncoordinated growth" the OECD warns risks confusing learners and employers (OECD, 2023). 

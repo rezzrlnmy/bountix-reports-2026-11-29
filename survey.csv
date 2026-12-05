@@ -1,0 +1,401 @@
+respondent_id,wave_year,age_band,sex,region,residence_country,programme_key,monthly_income_usd,weekly_hours,years_remote,income_floor_met,family_make_move,dependents,tax_residency_change,employer_cost_delta_usd,salary_band,primary_driver,satisfaction_1_10,outcome_status,visa_type_used,parent_company_country,liquid_savings_usd,cost_index
+SR-0001,2023,60+,Woman,Africa,RW,RW,2100.0,32.7,5.5,True,False,0,False,100.0,B,Cost / insurance,6.5,Stay,E-visa (digital),CA,17700.0,0.021
+SR-0002,2024,40-49,Woman,Middle East/Oceania,AE,AE,2700.0,51.5,1.5,False,False,0,False,-100.0,B,Quality of life,8.8,Moved to another country,Residence visa,NL,611400.0,0.027
+SR-0003,2024,30-39,Man,Africa,KE,KE,2800.0,19.4,3.5,False,False,0,False,-900.0,B,Quality of life,6.7,Stay,E-visa (digital),CH,9200.0,0.028
+SR-0004,2025,20-29,Man,Americas,CO,CO,2800.0,50.8,4.4,True,False,0,False,-500.0,B,Cost / insurance,7.6,Moved to another country,Work pass,US,8300.0,0.028
+SR-0005,2025,30-39,Woman,Europe,GE,GE,700.0,33.8,0.8,False,False,0,False,100.0,B,Tax transparency,7.6,Stay,Residence visa,US,6000.0,0.007
+SR-0006,2025,40-49,Woman,Europe,EE,EE,4700.0,35.9,2.7,True,False,0,False,-600.0,B,Cost / insurance,8.2,Stay,Residence visa,SG,49400.0,0.047
+SR-0007,2023,50-59,Man,Africa,RW,RW,3900.0,32.8,2.0,True,True,3,False,-300.0,B,Tax transparency,6.1,Moved to another country,Visa-free stay,AU,7200.0,0.039
+SR-0008,2024,20-29,Man,Africa,KE,KE,4300.0,33.9,1.7,True,False,0,False,-100.0,B,Cost / insurance,6.9,Exited the programme,Residence visa,CH,16000.0,0.043
+SR-0009,2025,40-49,Woman,Asia-Pacific,SG,SG,21000.0,37.0,2.5,False,False,0,False,-5200.0,B,Family,7.6,Stay,Work pass,CA,633800.0,0.21
+SR-0010,2025,60+,Man,Europe,GR,GR,2400.0,27.6,5.4,False,False,0,False,-600.0,B,Quality of life,7.3,Moved to another country,Work pass,CH,112700.0,0.024
+SR-0011,2025,40-49,Man,Africa,RW,RW,3400.0,36.0,5.4,True,True,4,True,-600.0,B,Cost / insurance,7.1,Stay,Work pass,CA,15900.0,0.034
+SR-0012,2023,20-29,Man,Middle East/Oceania,SA,SA,2600.0,46.8,1.1,False,False,0,False,0.0,B,Income floor,7.9,Moved to another country,Work pass,SG,150700.0,0.026
+SR-0013,2024,30-39,Woman,Americas,MX,MX,5700.0,36.8,4.1,True,True,1,False,-1000.0,B,Quality of life,7.7,Moved to another country,Visa-free stay,GB,45000.0,0.057
+SR-0014,2024,30-39,Man,Middle East/Oceania,AE,AE,3000.0,37.2,5.1,False,False,0,False,-300.0,B,Income floor,7.6,Stay,Work pass,JP,464700.0,0.03
+SR-0015,2023,60+,Woman,Europe,GR,GR,3000.0,28.5,5.3,False,False,0,False,-800.0,B,Tax transparency,8.0,Moved to another country,Work pass,NL,204500.0,0.03
+SR-0016,2024,40-49,Woman,Europe,GE,GE,500.0,52.6,5.3,False,False,0,False,100.0,B,Family,6.5,Exited the programme,Traffic permit,US,6000.0,0.005
+SR-0017,2023,40-49,Woman,Asia-Pacific,SG,SG,33300.0,34.7,1.1,True,False,0,False,-13300.0,B,Tax transparency,5.5,Stay,Visa-free stay,US,618100.0,0.333
+SR-0018,2025,60+,Man,Europe,EE,EE,3200.0,9.3,3.2,False,False,0,True,-300.0,B,Cost / insurance,7.4,Stay,Traffic permit,FR,43400.0,0.032
+SR-0019,2023,30-39,Man,Europe,MT,MT,6300.0,46.8,1.8,True,False,0,False,-500.0,B,Quality of life,8.9,Stay,Residence visa,US,58000.0,0.063
+SR-0020,2024,50-59,Man,Africa,KE,KE,4700.0,22.9,0.4,True,False,0,False,-900.0,B,Tax transparency,6.8,Stay,Residence visa,DE,7200.0,0.047
+SR-0021,2025,20-29,Man,Middle East/Oceania,AE,AE,2400.0,47.4,5.0,False,False,0,False,-900.0,B,Quality of life,6.0,Stay,E-visa (digital),CA,681200.0,0.024
+SR-0022,2025,30-39,Woman,Europe,MT,MT,7300.0,47.5,1.6,True,False,0,False,-2900.0,B,Income floor,6.3,Stay,Visa-free stay,NL,63600.0,0.073
+SR-0023,2024,50-59,Man,Asia-Pacific,MY,MY,4200.0,25.5,1.9,True,False,0,False,600.0,B,Income floor,6.5,Stay,Work pass,JP,30000.0,0.042
+SR-0024,2025,40-49,Man,Americas,CO,CO,1300.0,39.6,0.8,False,False,0,False,-100.0,B,Family,7.2,Stay,Work pass,US,8600.0,0.013
+SR-0025,2025,40-49,Man,Asia-Pacific,SG,SG,21000.0,27.4,3.1,False,False,0,False,-1800.0,B,Income floor,6.2,Stay,Visa-free stay,CA,860700.0,0.21
+SR-0026,2024,40-49,Woman,Europe,GR,GR,2400.0,25.6,2.0,False,True,1,True,-400.0,B,Income floor,5.5,Stay,Visa-free stay,GB,78000.0,0.024
+SR-0027,2025,50-59,Woman,Asia-Pacific,MY,MY,3200.0,44.2,0.6,True,False,0,True,-1000.0,B,Income floor,7.9,Stay,Visa-free stay,SG,30000.0,0.032
+SR-0028,2025,30-39,Woman,Asia-Pacific,TW,TW,1600.0,27.6,1.8,False,False,0,False,-300.0,B,Tax transparency,7.4,Stay,Work pass,US,68800.0,0.016
+SR-0029,2024,20-29,Woman,Africa,KE,KE,5600.0,34.9,1.8,True,False,0,False,-900.0,B,Tax transparency,6.2,Exited the programme,Traffic permit,NL,11100.0,0.056
+SR-0030,2024,30-39,Woman,Europe,GE,GE,800.0,29.0,1.1,True,False,0,False,-100.0,B,Tax transparency,7.3,Exited the programme,Visa-free stay,CA,8600.0,0.008
+SR-0031,2023,30-39,Man,Asia-Pacific,MY,MY,4000.0,26.5,3.5,True,False,0,False,-400.0,B,Tax transparency,8.0,Moved to another country,Residence visa,CA,30000.0,0.04
+SR-0032,2024,60+,Woman,Africa,KE,KE,3100.0,24.9,3.4,False,False,0,False,-600.0,B,Family,7.4,Exited the programme,Residence visa,DE,12900.0,0.031
+SR-0033,2024,30-39,Man,Africa,RW,RW,2400.0,24.8,1.7,True,True,0,False,-600.0,B,Visa process / length,5.8,Exited the programme,Residence visa,GB,12900.0,0.024
+SR-0034,2024,20-29,Woman,Americas,CO,CO,1700.0,28.9,1.9,True,True,3,False,-100.0,B,Cost / insurance,5.6,Stay,E-visa (digital),GB,14000.0,0.017
+SR-0035,2025,30-39,Man,Asia-Pacific,TH,TH,13600.0,43.6,3.9,False,False,0,False,-1000.0,B,Quality of life,5.8,Exited the programme,Residence visa,AU,527300.0,0.136
+SR-0036,2023,30-39,Man,Americas,MX,MX,5600.0,38.9,2.8,True,False,0,False,-800.0,B,Income floor,7.7,Stay,Work pass,US,66100.0,0.056
+SR-0037,2023,60+,Woman,Asia-Pacific,TH,TH,18700.0,47.2,2.8,True,False,0,True,600.0,B,Cost / insurance,7.3,Stay,Residence visa,AU,300000.0,0.187
+SR-0038,2025,40-49,Man,Africa,RW,RW,3000.0,29.3,5.4,True,False,0,False,-100.0,B,Quality of life,7.9,Exited the programme,Traffic permit,NL,7200.0,0.03
+SR-0039,2025,30-39,Woman,Middle East/Oceania,AE,AE,2400.0,25.2,0.4,False,False,0,False,200.0,B,Cost / insurance,6.8,Moved to another country,Traffic permit,US,574800.0,0.024
+SR-0040,2023,40-49,Man,Americas,CO,CO,1100.0,33.3,2.4,False,True,3,False,-200.0,B,Income floor,7.8,Stay,Work pass,GB,7200.0,0.011
+SR-0041,2025,30-39,Man,Africa,KE,KE,4300.0,31.4,4.0,True,False,0,True,-600.0,B,Income floor,8.9,Stay,Visa-free stay,CA,14900.0,0.043
+SR-0042,2024,30-39,Man,Europe,EE,EE,3200.0,43.0,5.5,False,True,2,False,-800.0,B,Visa process / length,6.5,Stay,Visa-free stay,CA,21000.0,0.032
+SR-0043,2024,40-49,Man,Europe,MT,MT,5700.0,28.0,0.6,False,True,3,False,-700.0,B,Income floor,7.8,Stay,Residence visa,AU,56200.0,0.057
+SR-0044,2025,40-49,Woman,Africa,RW,RW,2400.0,22.9,4.5,True,False,0,False,-600.0,B,Quality of life,7.4,Exited the programme,Traffic permit,CH,7200.0,0.024
+SR-0045,2024,40-49,Woman,Americas,CO,CO,1100.0,27.4,2.8,False,False,0,False,-0.0,B,Housing affordability,5.9,Moved to another country,Visa-free stay,GB,15100.0,0.011
+SR-0046,2025,30-39,Man,Middle East/Oceania,SA,SA,1900.0,49.4,3.1,False,False,0,False,100.0,B,Quality of life,5.6,Stay,Visa-free stay,FR,161700.0,0.019
+SR-0047,2024,30-39,Woman,Europe,EE,EE,4900.0,31.8,2.3,True,False,0,False,-200.0,B,Income floor,5.1,Stay,E-visa (digital),GB,26300.0,0.049
+SR-0048,2024,30-39,Man,Africa,RW,RW,1400.0,36.0,3.4,False,False,0,False,-100.0,B,Visa process / length,7.5,Moved to another country,E-visa (digital),AU,7200.0,0.014
+SR-0049,2024,30-39,Man,Americas,MX,MX,3700.0,45.4,2.0,False,False,0,False,-1400.0,B,Cost / insurance,6.1,Stay,E-visa (digital),FR,47500.0,0.037
+SR-0050,2025,50-59,Woman,Middle East/Oceania,AE,AE,2400.0,30.2,4.2,False,False,0,False,-300.0,B,Income floor,7.0,Stay,Residence visa,GB,708800.0,0.024
+SR-0051,2023,50-59,Man,Africa,KE,KE,3400.0,40.6,4.1,False,False,0,False,-1500.0,B,Visa process / length,6.5,Moved to another country,Work pass,GB,8600.0,0.034
+SR-0052,2025,40-49,Woman,Asia-Pacific,MY,MY,2100.0,37.9,2.8,False,False,0,False,-100.0,B,Visa process / length,7.8,Stay,Residence visa,CA,34500.0,0.021
+SR-0053,2024,40-49,Woman,Africa,KE,KE,4100.0,42.2,1.6,True,False,0,False,-1100.0,B,Family,5.0,Stay,Residence visa,AU,11900.0,0.041
+SR-0054,2024,30-39,Woman,Europe,EE,EE,5000.0,25.5,2.2,True,False,0,False,-1800.0,B,Income floor,7.0,Stay,Residence visa,AU,42900.0,0.05
+SR-0055,2024,30-39,Woman,Asia-Pacific,LK,LK,2200.0,13.7,1.3,True,False,0,False,-0.0,B,Income floor,7.1,Stay,Residence visa,NL,14400.0,0.022
+SR-0056,2025,50-59,Man,Africa,KE,KE,3500.0,39.3,4.5,False,False,0,True,-900.0,B,Income floor,7.3,Stay,Visa-free stay,FR,13200.0,0.035
+SR-0057,2025,20-29,Man,Africa,RW,RW,2500.0,45.6,1.3,True,False,0,False,-500.0,B,Cost / insurance,7.2,Stay,Residence visa,GB,14300.0,0.025
+SR-0058,2023,50-59,Man,Asia-Pacific,LK,LK,1400.0,38.4,0.9,False,False,0,False,-200.0,B,Quality of life,7.2,Stay,Work pass,DE,34000.0,0.014
+SR-0059,2025,20-29,Man,Africa,KE,KE,3000.0,39.3,3.7,False,True,3,False,-400.0,B,Income floor,7.8,Stay,E-visa (digital),JP,18700.0,0.03
+SR-0060,2024,50-59,Man,Asia-Pacific,LK,LK,2200.0,49.7,2.9,True,True,4,False,-500.0,B,Family,9.2,Stay,Traffic permit,CA,15000.0,0.022
+SR-0061,2024,50-59,Man,Africa,KE,KE,3900.0,42.7,1.0,False,False,0,False,100.0,B,Visa process / length,7.9,Moved to another country,Visa-free stay,NL,14600.0,0.039
+SR-0062,2023,40-49,Man,Europe,GE,GE,500.0,29.9,2.7,False,False,0,False,-0.0,B,Tax transparency,6.4,Moved to another country,Residence visa,CA,6000.0,0.005
+SR-0063,2024,30-39,Woman,Europe,EE,EE,4700.0,49.3,2.4,True,False,0,True,-1500.0,B,Income floor,8.9,Exited the programme,Residence visa,DE,45100.0,0.047
+SR-0064,2023,50-59,Man,Europe,EE,EE,6000.0,22.3,2.6,True,True,2,True,-500.0,B,Income floor,9.5,Stay,Traffic permit,CA,21300.0,0.06
+SR-0065,2025,40-49,Man,Asia-Pacific,TH,TH,26600.0,39.2,2.3,True,False,0,False,400.0,B,Quality of life,7.9,Stay,Work pass,SG,642500.0,0.266
+SR-0066,2023,50-59,Woman,Americas,MX,MX,3200.0,38.9,5.4,False,True,4,False,500.0,B,Cost / insurance,7.7,Moved to another country,Work pass,DE,126200.0,0.032
+SR-0067,2024,50-59,Man,Europe,MT,MT,4100.0,44.2,1.6,False,True,4,False,-600.0,B,Housing affordability,8.4,Moved to another country,Visa-free stay,GB,38000.0,0.041
+SR-0068,2023,30-39,Man,Africa,RW,RW,2700.0,32.8,0.5,True,False,0,True,-1000.0,B,Cost / insurance,6.6,Stay,Residence visa,CA,11400.0,0.027
+SR-0069,2025,40-49,Woman,Middle East/Oceania,SA,SA,1900.0,55.6,1.2,False,True,2,False,-100.0,B,Cost / insurance,5.4,Stay,Residence visa,GB,106600.0,0.019
+SR-0070,2023,40-49,Woman,Americas,MX,MX,4700.0,26.7,3.3,True,False,0,False,200.0,B,Income floor,6.5,Moved to another country,Traffic permit,DE,79000.0,0.047
+SR-0071,2024,50-59,Woman,Europe,EE,EE,5500.0,33.4,4.0,True,False,0,True,-800.0,B,Cost / insurance,6.7,Exited the programme,Residence visa,FR,64700.0,0.055
+SR-0072,2025,20-29,Man,Europe,EE,EE,3200.0,44.3,1.2,False,True,3,False,-900.0,B,Income floor,7.6,Stay,Residence visa,DE,54100.0,0.032
+SR-0073,2024,40-49,Woman,Europe,EE,EE,4900.0,30.2,4.7,True,False,0,False,200.0,B,Housing affordability,7.3,Moved to another country,Residence visa,AU,27700.0,0.049
+SR-0074,2025,40-49,Woman,Asia-Pacific,TH,TH,9800.0,32.4,2.2,False,True,1,False,-1500.0,B,Quality of life,7.8,Stay,Work pass,US,834000.0,0.098
+SR-0075,2025,30-39,Woman,Asia-Pacific,TH,TH,9800.0,42.4,4.5,False,True,2,False,-2500.0,B,Income floor,7.7,Moved to another country,Residence visa,US,529000.0,0.098
+SR-0076,2023,60+,Man,Middle East/Oceania,AE,AE,4400.0,33.7,1.6,True,False,0,False,100.0,B,Income floor,7.1,Stay,Work pass,DE,360000.0,0.044
+SR-0077,2024,60+,Non-binary / other,Asia-Pacific,TH,TH,18100.0,28.4,0.6,True,False,0,False,-2400.0,B,Housing affordability,7.4,Moved to another country,Work pass,SG,954700.0,0.181
+SR-0078,2025,20-29,Man,Asia-Pacific,SG,SG,41800.0,33.6,5.0,True,False,0,False,-5300.0,B,Family,6.3,Stay,Work pass,GB,711100.0,0.418
+SR-0079,2024,40-49,Man,Europe,MT,MT,7700.0,36.2,3.7,True,False,0,False,-300.0,B,Income floor,7.4,Moved to another country,Visa-free stay,CH,30300.0,0.077
+SR-0080,2024,30-39,Woman,Africa,RW,RW,1400.0,26.3,1.9,False,True,2,False,-200.0,B,Income floor,7.0,Moved to another country,E-visa (digital),AU,17800.0,0.014
+SR-0081,2023,50-59,Man,Africa,RW,RW,1400.0,32.0,3.5,False,False,0,False,-100.0,B,Cost / insurance,5.4,Stay,Residence visa,CH,18800.0,0.014
+SR-0082,2024,40-49,Woman,Asia-Pacific,TH,TH,15900.0,28.5,4.8,True,True,2,False,1000.0,B,Cost / insurance,6.3,Moved to another country,Residence visa,SG,393400.0,0.159
+SR-0083,2025,40-49,Woman,Africa,KE,KE,5200.0,43.6,0.9,True,False,0,True,-400.0,B,Cost / insurance,6.8,Stay,Residence visa,NL,7800.0,0.052
+SR-0084,2024,20-29,Man,Africa,KE,KE,4000.0,14.7,4.1,True,False,0,False,-800.0,B,Housing affordability,6.3,Moved to another country,Residence visa,AU,15200.0,0.04
+SR-0085,2024,20-29,Man,Middle East/Oceania,AE,AE,2800.0,44.2,1.0,False,True,4,False,-900.0,B,Quality of life,7.0,Moved to another country,E-visa (digital),JP,624800.0,0.028
+SR-0086,2024,30-39,Man,Europe,EE,EE,5400.0,20.9,1.4,True,False,0,False,400.0,B,Quality of life,6.9,Stay,Residence visa,AU,35600.0,0.054
+SR-0087,2025,30-39,Woman,Europe,GR,GR,2400.0,32.2,2.8,False,True,1,False,-100.0,B,Cost / insurance,6.5,Exited the programme,Visa-free stay,CA,109900.0,0.024
+SR-0088,2024,50-59,Man,Middle East/Oceania,AE,AE,2500.0,31.5,2.4,False,True,0,False,-300.0,B,Cost / insurance,7.5,Moved to another country,Residence visa,CA,548700.0,0.025
+SR-0089,2024,40-49,Woman,Europe,GE,GE,600.0,21.2,1.1,False,False,0,False,-100.0,B,Income floor,6.8,Moved to another country,Visa-free stay,CH,13900.0,0.006
+SR-0090,2024,20-29,Woman,Middle East/Oceania,AE,AE,2400.0,50.4,2.1,False,False,0,False,-100.0,B,Tax transparency,7.8,Moved to another country,Visa-free stay,US,391200.0,0.024
+SR-0091,2025,30-39,Woman,Asia-Pacific,SG,SG,21000.0,29.0,3.2,False,False,0,False,-5600.0,B,Visa process / length,7.9,Stay,Traffic permit,CA,1075600.0,0.21
+SR-0092,2023,30-39,Man,Europe,GR,GR,3200.0,34.0,3.9,False,True,2,False,-500.0,B,Income floor,7.5,Stay,Visa-free stay,CA,109000.0,0.032
+SR-0093,2023,40-49,Man,Europe,MT,MT,6100.0,41.4,4.0,True,False,0,False,500.0,B,Income floor,7.5,Exited the programme,Work pass,US,33100.0,0.061
+SR-0094,2024,50-59,Man,Africa,RW,RW,3100.0,18.8,0.9,True,False,0,False,-300.0,B,Cost / insurance,5.4,Stay,Work pass,DE,11900.0,0.031
+SR-0095,2023,30-39,Man,Europe,GR,GR,2400.0,41.5,1.2,False,True,1,False,-200.0,B,Income floor,7.3,Stay,E-visa (digital),US,152900.0,0.024
+SR-0096,2025,40-49,Man,Africa,KE,KE,3900.0,39.7,0.9,False,False,0,False,-300.0,B,Family,8.6,Moved to another country,Residence visa,NL,11900.0,0.039
+SR-0097,2024,60+,Man,Africa,RW,RW,1400.0,39.4,0.9,False,False,0,False,-200.0,B,Income floor,6.5,Exited the programme,Work pass,SG,9000.0,0.014
+SR-0098,2025,50-59,Woman,Africa,RW,RW,1900.0,28.1,3.4,False,False,0,False,-300.0,B,Quality of life,7.3,Stay,E-visa (digital),FR,14800.0,0.019
+SR-0099,2025,30-39,Man,Asia-Pacific,TW,TW,2000.0,35.6,4.5,True,True,3,False,-400.0,B,Income floor,5.7,Stay,Visa-free stay,GB,36000.0,0.02
+SR-0100,2024,50-59,Man,Asia-Pacific,LK,LK,1400.0,47.8,1.6,False,False,0,False,-200.0,B,Income floor,7.8,Stay,Traffic permit,FR,27700.0,0.014
+SR-0101,2024,30-39,Woman,Europe,EE,EE,4900.0,38.3,4.2,True,False,0,False,-1100.0,B,Income floor,7.9,Stay,Work pass,NL,67100.0,0.049
+SR-0102,2024,60+,Woman,Africa,KE,KE,3900.0,32.9,5.3,False,False,0,False,-1300.0,B,Income floor,4.9,Stay,Residence visa,JP,22000.0,0.039
+SR-0103,2025,30-39,Woman,Africa,KE,KE,6800.0,31.9,2.4,True,False,0,False,-100.0,B,Income floor,8.0,Stay,Residence visa,GB,8300.0,0.068
+SR-0104,2023,20-29,Woman,Europe,GR,GR,4600.0,44.3,2.2,True,False,0,False,-1600.0,B,Quality of life,7.6,Stay,Work pass,US,115400.0,0.046
+SR-0105,2023,40-49,Man,Americas,MX,MX,4500.0,32.0,0.8,True,False,0,False,-2400.0,B,Tax transparency,7.9,Stay,Visa-free stay,CA,76600.0,0.045
+SR-0106,2024,40-49,Man,Europe,GR,GR,6100.0,44.2,5.1,True,False,0,False,-700.0,B,Housing affordability,7.8,Stay,Residence visa,US,78900.0,0.061
+SR-0107,2024,40-49,Man,Americas,MX,MX,3200.0,30.6,3.9,False,False,0,True,500.0,B,Income floor,7.8,Stay,Traffic permit,CH,48300.0,0.032
+SR-0108,2023,40-49,Woman,Middle East/Oceania,SA,SA,3100.0,39.3,4.4,True,False,0,False,-400.0,B,Visa process / length,8.2,Stay,Visa-free stay,CA,72000.0,0.031
+SR-0109,2025,40-49,Man,Africa,KE,KE,6200.0,36.8,1.3,True,False,0,False,600.0,B,Cost / insurance,7.3,Exited the programme,Residence visa,DE,7200.0,0.062
+SR-0110,2023,60+,Man,Americas,CO,CO,1400.0,55.0,3.9,False,False,0,False,100.0,B,Quality of life,9.3,Moved to another country,Work pass,CA,11500.0,0.014
+SR-0111,2025,30-39,Man,Americas,CO,CO,1600.0,34.5,1.1,True,False,0,False,-300.0,B,Income floor,5.7,Stay,Residence visa,US,18400.0,0.016
+SR-0112,2023,40-49,Man,Europe,GE,GE,900.0,33.3,5.4,True,False,0,False,-200.0,B,Quality of life,7.3,Moved to another country,Residence visa,FR,6600.0,0.009
+SR-0113,2023,30-39,Man,Americas,CO,CO,2700.0,36.4,2.6,True,False,0,False,-500.0,B,Tax transparency,6.7,Stay,Residence visa,NL,9700.0,0.027
+SR-0114,2025,50-59,Man,Africa,KE,KE,3300.0,29.0,3.4,False,False,0,False,200.0,B,Housing affordability,5.4,Moved to another country,Visa-free stay,NL,7200.0,0.033
+SR-0115,2024,30-39,Woman,Americas,MX,MX,3200.0,29.5,4.5,False,False,0,False,-300.0,B,Family,7.5,Exited the programme,Residence visa,CH,68500.0,0.032
+SR-0116,2023,30-39,Woman,Americas,CO,CO,1100.0,34.4,4.4,False,False,0,False,100.0,B,Cost / insurance,6.7,Stay,Visa-free stay,DE,23800.0,0.011
+SR-0117,2024,40-49,Man,Europe,GE,GE,900.0,37.7,3.6,True,False,0,False,-200.0,B,Visa process / length,6.2,Stay,Residence visa,DE,6000.0,0.009
+SR-0118,2025,50-59,Man,Asia-Pacific,MY,MY,2800.0,32.6,5.2,False,False,0,False,-600.0,B,Tax transparency,7.2,Moved to another country,Work pass,FR,45300.0,0.028
+SR-0119,2024,30-39,Man,Asia-Pacific,TH,TH,11400.0,38.4,3.4,False,False,0,False,-3500.0,B,Quality of life,6.6,Stay,E-visa (digital),US,309200.0,0.114
+SR-0120,2024,30-39,Man,Africa,RW,RW,1400.0,45.1,3.7,False,False,0,False,-100.0,B,Income floor,6.5,Stay,Residence visa,CH,12600.0,0.014
+SR-0121,2023,30-39,Woman,Asia-Pacific,SG,SG,29300.0,32.2,4.9,False,False,0,True,-6200.0,B,Income floor,5.6,Moved to another country,Work pass,JP,754000.0,0.293
+SR-0122,2024,30-39,Woman,Europe,GR,GR,2400.0,30.8,4.5,False,False,0,True,-500.0,B,Quality of life,7.2,Moved to another country,Traffic permit,DE,96200.0,0.024
+SR-0123,2025,40-49,Man,Africa,RW,RW,2400.0,24.1,4.1,True,False,0,True,-500.0,B,Visa process / length,7.0,Exited the programme,Residence visa,US,9700.0,0.024
+SR-0124,2024,30-39,Woman,Africa,KE,KE,2800.0,36.9,1.8,False,False,0,False,-500.0,B,Income floor,7.5,Moved to another country,Visa-free stay,CA,14600.0,0.028
+SR-0125,2023,50-59,Woman,Europe,MT,MT,10300.0,30.6,1.2,True,False,0,False,0.0,B,Family,7.3,Moved to another country,Residence visa,GB,41100.0,0.103
+SR-0126,2025,20-29,Man,Asia-Pacific,TW,TW,1500.0,39.2,4.7,False,False,0,False,-600.0,B,Quality of life,5.1,Moved to another country,Residence visa,FR,36000.0,0.015
+SR-0127,2024,60+,Man,Europe,MT,MT,4100.0,42.0,5.4,False,False,0,False,-700.0,B,Income floor,7.1,Moved to another country,Residence visa,DE,61000.0,0.041
+SR-0128,2023,30-39,Man,Asia-Pacific,SG,SG,39800.0,29.2,2.0,True,False,0,True,-16200.0,B,Family,8.1,Exited the programme,Residence visa,FR,1099000.0,0.398
+SR-0129,2025,40-49,Man,Europe,GE,GE,500.0,54.0,4.0,False,True,4,False,-0.0,B,Income floor,5.5,Stay,Visa-free stay,CH,16600.0,0.005
+SR-0130,2024,30-39,Woman,Asia-Pacific,TW,TW,1500.0,19.9,4.8,False,False,0,False,-500.0,B,Income floor,7.0,Stay,Residence visa,US,36000.0,0.015
+SR-0131,2025,50-59,Woman,Asia-Pacific,SG,SG,32200.0,47.3,3.2,True,False,0,False,-1800.0,B,Income floor,9.0,Exited the programme,Work pass,AU,360000.0,0.322
+SR-0132,2024,30-39,Man,Europe,GR,GR,4400.0,23.7,4.1,True,False,0,False,-1700.0,B,Family,7.5,Stay,Work pass,JP,78000.0,0.044
+SR-0133,2024,30-39,Man,Africa,KE,KE,2800.0,42.7,2.2,False,False,0,False,-200.0,B,Income floor,5.5,Stay,Residence visa,US,7200.0,0.028
+SR-0134,2025,40-49,Woman,Europe,GR,GR,4900.0,31.1,2.5,True,False,0,False,-900.0,B,Family,8.7,Stay,Work pass,US,185200.0,0.049
+SR-0135,2024,40-49,Man,Europe,MT,MT,6900.0,28.3,3.9,True,True,2,False,-1600.0,B,Visa process / length,7.9,Moved to another country,Traffic permit,CA,46500.0,0.069
+SR-0136,2025,60+,Man,Americas,CO,CO,1100.0,33.4,1.8,False,True,0,False,-300.0,B,Income floor,7.2,Moved to another country,Work pass,GB,21500.0,0.011
+SR-0137,2024,30-39,Man,Americas,MX,MX,9500.0,34.5,5.1,True,False,0,False,2000.0,B,Income floor,7.9,Stay,Residence visa,SG,63900.0,0.095
+SR-0138,2025,60+,Woman,Europe,GE,GE,600.0,46.7,1.5,False,False,0,False,-100.0,B,Income floor,6.1,Moved to another country,Work pass,CH,6000.0,0.006
+SR-0139,2025,20-29,Man,Asia-Pacific,SG,SG,21000.0,16.9,4.8,False,False,0,False,-300.0,B,Quality of life,9.8,Moved to another country,Work pass,US,695000.0,0.21
+SR-0140,2023,50-59,Man,Americas,MX,MX,3200.0,45.1,3.4,False,False,0,True,-500.0,B,Housing affordability,6.8,Moved to another country,Residence visa,CA,105400.0,0.032
+SR-0141,2023,40-49,Man,Asia-Pacific,MY,MY,2300.0,34.8,3.4,False,True,2,False,-600.0,B,Quality of life,7.5,Moved to another country,Work pass,SG,47400.0,0.023
+SR-0142,2025,30-39,Man,Europe,GE,GE,1200.0,21.3,5.1,True,True,3,False,-100.0,B,Tax transparency,7.1,Exited the programme,Visa-free stay,JP,13900.0,0.012
+SR-0143,2025,40-49,Man,Europe,EE,EE,3200.0,42.1,3.6,False,False,0,False,-400.0,B,Income floor,7.0,Stay,Visa-free stay,FR,46400.0,0.032
+SR-0144,2024,50-59,Man,Africa,KE,KE,2800.0,40.9,3.2,False,False,0,False,-0.0,B,Income floor,7.4,Stay,Residence visa,NL,7400.0,0.028
+SR-0145,2024,60+,Woman,Americas,MX,MX,11500.0,34.1,1.7,True,False,0,False,-3500.0,B,Housing affordability,7.3,Stay,Residence visa,DE,45000.0,0.115
+SR-0146,2024,20-29,Man,Asia-Pacific,TW,TW,2100.0,45.3,5.2,True,True,2,True,-300.0,B,Tax transparency,5.9,Exited the programme,E-visa (digital),CH,73100.0,0.021
+SR-0147,2024,20-29,Woman,Asia-Pacific,SG,SG,27600.0,26.7,0.6,False,False,0,False,1600.0,B,Housing affordability,6.8,Stay,Residence visa,CH,767100.0,0.276
+SR-0148,2025,40-49,Man,Americas,MX,MX,6500.0,27.4,4.3,True,False,0,False,-100.0,B,Income floor,6.6,Stay,Residence visa,JP,94100.0,0.065
+SR-0149,2025,30-39,Woman,Europe,MT,MT,4100.0,42.8,5.1,False,True,4,False,400.0,B,Income floor,6.7,Stay,E-visa (digital),GB,30000.0,0.041
+SR-0150,2024,30-39,Woman,Americas,MX,MX,6800.0,35.5,4.7,True,False,0,False,700.0,B,Tax transparency,6.8,Moved to another country,Residence visa,DE,45000.0,0.068
+SR-0151,2024,60+,Man,Africa,RW,RW,2000.0,30.7,2.6,True,False,0,False,0.0,B,Quality of life,7.0,Stay,Work pass,GB,7700.0,0.02
+SR-0152,2025,50-59,Woman,Europe,GE,GE,500.0,40.0,4.7,False,False,0,False,-0.0,B,Tax transparency,5.1,Moved to another country,Visa-free stay,FR,9900.0,0.005
+SR-0153,2023,40-49,Woman,Asia-Pacific,TH,TH,24800.0,24.9,0.6,True,False,0,False,700.0,B,Housing affordability,6.7,Moved to another country,Traffic permit,CH,300000.0,0.248
+SR-0154,2024,40-49,Man,Asia-Pacific,SG,SG,39600.0,28.8,5.3,True,False,0,False,-6200.0,B,Income floor,7.4,Moved to another country,Work pass,NL,720500.0,0.396
+SR-0155,2023,50-59,Woman,Americas,MX,MX,3200.0,27.7,4.1,False,False,0,False,-1000.0,B,Quality of life,6.6,Stay,Residence visa,DE,105400.0,0.032
+SR-0156,2023,30-39,Woman,Americas,CO,CO,1100.0,18.9,4.5,False,True,1,False,-200.0,B,Tax transparency,9.3,Stay,Visa-free stay,US,13000.0,0.011
+SR-0157,2024,40-49,Woman,Middle East/Oceania,SA,SA,1900.0,23.4,2.1,False,False,0,False,-1000.0,B,Housing affordability,5.6,Moved to another country,Work pass,FR,172700.0,0.019
+SR-0158,2025,40-49,Woman,Americas,MX,MX,5800.0,37.8,3.5,True,False,0,False,900.0,B,Family,6.0,Stay,Work pass,SG,62700.0,0.058
+SR-0159,2025,60+,Woman,Africa,KE,KE,4500.0,44.0,3.2,True,False,0,False,-0.0,B,Tax transparency,5.4,Moved to another country,Work pass,CA,8700.0,0.045
+SR-0160,2024,30-39,Man,Asia-Pacific,TW,TW,1200.0,25.8,1.6,False,False,0,False,-100.0,B,Family,7.2,Moved to another country,E-visa (digital),JP,79800.0,0.012
+SR-0161,2025,20-29,Man,Asia-Pacific,LK,LK,2700.0,33.7,3.1,True,False,0,False,-400.0,B,Tax transparency,7.7,Stay,Work pass,CA,21400.0,0.027
+SR-0162,2025,50-59,Woman,Americas,MX,MX,6400.0,34.3,4.1,True,False,0,False,-2300.0,B,Family,7.0,Stay,E-visa (digital),US,47100.0,0.064
+SR-0163,2024,40-49,Man,Asia-Pacific,MY,MY,5400.0,43.1,2.5,True,False,0,False,200.0,B,Family,7.8,Moved to another country,Residence visa,CA,58600.0,0.054
+SR-0164,2025,30-39,Woman,Africa,KE,KE,5000.0,35.0,3.3,True,False,0,False,-400.0,B,Income floor,6.2,Exited the programme,Visa-free stay,CH,15500.0,0.05
+SR-0165,2024,50-59,Woman,Africa,KE,KE,7500.0,21.6,5.1,True,True,1,False,-900.0,B,Visa process / length,7.4,Moved to another country,Residence visa,SG,7900.0,0.075
+SR-0166,2023,50-59,Man,Africa,KE,KE,3500.0,36.4,5.2,False,False,0,False,-1000.0,B,Visa process / length,8.2,Moved to another country,Residence visa,SG,7200.0,0.035
+SR-0167,2024,40-49,Woman,Asia-Pacific,MY,MY,2100.0,29.1,2.4,False,False,0,True,400.0,B,Tax transparency,7.6,Moved to another country,Residence visa,SG,61300.0,0.021
+SR-0168,2024,20-29,Woman,Europe,GR,GR,2400.0,34.2,4.9,False,False,0,False,-200.0,B,Visa process / length,8.9,Stay,Visa-free stay,US,101600.0,0.024
+SR-0169,2025,30-39,Man,Europe,EE,EE,3200.0,33.2,4.0,False,True,4,False,-400.0,B,Quality of life,6.7,Stay,Residence visa,CA,36500.0,0.032
+SR-0170,2024,20-29,Woman,Americas,CO,CO,2700.0,37.4,2.7,True,False,0,False,-400.0,B,Cost / insurance,8.4,Stay,Residence visa,CA,11600.0,0.027
+SR-0171,2025,50-59,Woman,Americas,MX,MX,4600.0,26.2,5.4,True,False,0,False,-600.0,B,Quality of life,7.1,Stay,Residence visa,AU,86200.0,0.046
+SR-0172,2023,30-39,Woman,Africa,KE,KE,2800.0,47.7,3.8,False,False,0,False,-600.0,B,Quality of life,8.8,Exited the programme,Residence visa,FR,9100.0,0.028
+SR-0173,2024,30-39,Woman,Middle East/Oceania,AE,AE,2700.0,31.6,1.2,False,False,0,False,-500.0,B,Family,7.2,Moved to another country,Visa-free stay,US,497200.0,0.027
+SR-0174,2025,40-49,Man,Middle East/Oceania,AE,AE,3100.0,40.0,2.0,False,False,0,True,-300.0,B,Cost / insurance,9.2,Stay,Residence visa,NL,569200.0,0.031
+SR-0175,2025,40-49,Woman,Asia-Pacific,LK,LK,1500.0,45.5,3.8,False,False,0,False,-500.0,B,Income floor,8.0,Moved to another country,Work pass,NL,21100.0,0.015
+SR-0176,2025,40-49,Man,Europe,MT,MT,4100.0,40.4,4.5,False,False,0,False,-200.0,B,Quality of life,8.4,Stay,Residence visa,FR,30000.0,0.041
+SR-0177,2025,30-39,Woman,Americas,CO,CO,1400.0,22.7,2.7,False,False,0,False,100.0,B,Quality of life,8.1,Moved to another country,Work pass,FR,9000.0,0.014
+SR-0178,2024,40-49,Woman,Europe,EE,EE,3200.0,18.5,1.1,False,False,0,False,-100.0,B,Cost / insurance,7.0,Stay,Work pass,AU,36400.0,0.032
+SR-0179,2025,30-39,Man,Europe,GR,GR,3600.0,29.1,2.1,True,False,0,False,-400.0,B,Quality of life,10,Moved to another country,Visa-free stay,DE,214100.0,0.036
+SR-0180,2024,30-39,Non-binary / other,Americas,CO,CO,1700.0,25.6,1.5,True,False,0,False,-300.0,B,Quality of life,5.9,Stay,Visa-free stay,AU,7200.0,0.017
+SR-0181,2024,40-49,Man,Europe,EE,EE,6500.0,35.2,3.5,True,False,0,False,-2000.0,B,Family,6.3,Stay,Work pass,SG,33700.0,0.065
+SR-0182,2024,30-39,Man,Asia-Pacific,SG,SG,22800.0,21.0,3.4,False,False,0,False,-700.0,B,Family,6.8,Stay,Traffic permit,US,1181400.0,0.228
+SR-0183,2025,40-49,Man,Americas,MX,MX,3200.0,33.8,5.1,False,True,1,False,-900.0,B,Income floor,7.6,Exited the programme,E-visa (digital),DE,134600.0,0.032
+SR-0184,2024,40-49,Woman,Americas,MX,MX,4600.0,27.4,4.4,True,False,0,True,0.0,B,Tax transparency,7.5,Exited the programme,Visa-free stay,CA,131100.0,0.046
+SR-0185,2025,50-59,Man,Asia-Pacific,MY,MY,3300.0,25.4,0.8,True,False,0,False,0.0,B,Quality of life,5.4,Moved to another country,Work pass,CA,45400.0,0.033
+SR-0186,2024,40-49,Woman,Africa,RW,RW,3600.0,48.8,1.8,True,False,0,False,200.0,B,Family,4.5,Stay,Visa-free stay,SG,13700.0,0.036
+SR-0187,2023,60+,Man,Africa,RW,RW,2500.0,44.5,1.5,True,False,0,False,-500.0,B,Family,6.1,Stay,Residence visa,GB,13200.0,0.025
+SR-0188,2024,30-39,Woman,Middle East/Oceania,AE,AE,4400.0,28.0,4.0,True,False,0,False,-1100.0,B,Quality of life,6.9,Stay,Work pass,US,887200.0,0.044
+SR-0189,2024,40-49,Woman,Americas,MX,MX,5900.0,43.2,4.7,True,True,1,False,-300.0,B,Quality of life,7.5,Moved to another country,Residence visa,NL,116300.0,0.059
+SR-0190,2024,20-29,Woman,Europe,EE,EE,4900.0,44.2,5.0,True,True,1,False,-900.0,B,Cost / insurance,8.2,Stay,Visa-free stay,US,21000.0,0.049
+SR-0191,2023,40-49,Man,Africa,RW,RW,3100.0,27.7,3.5,True,False,0,False,-600.0,B,Visa process / length,6.7,Moved to another country,Residence visa,JP,7200.0,0.031
+SR-0192,2024,50-59,Man,Middle East/Oceania,AE,AE,3700.0,23.2,4.9,True,False,0,False,-0.0,B,Family,7.4,Stay,Visa-free stay,US,360000.0,0.037
+SR-0193,2024,20-29,Woman,Europe,GE,GE,700.0,32.7,5.4,False,True,3,False,-100.0,B,Cost / insurance,8.4,Moved to another country,Visa-free stay,AU,12500.0,0.007
+SR-0194,2024,30-39,Woman,Americas,MX,MX,4200.0,33.2,3.4,False,False,0,False,-700.0,B,Visa process / length,8.4,Moved to another country,Residence visa,CH,77700.0,0.042
+SR-0195,2025,40-49,Woman,Asia-Pacific,SG,SG,44300.0,35.3,4.5,True,True,4,False,-18500.0,B,Family,8.3,Moved to another country,E-visa (digital),CA,577100.0,0.443
+SR-0196,2024,30-39,Man,Asia-Pacific,MY,MY,2100.0,55.0,0.7,False,False,0,False,-0.0,B,Quality of life,7.8,Stay,Residence visa,AU,104500.0,0.021
+SR-0197,2025,40-49,Woman,Americas,CO,CO,1400.0,22.2,3.4,False,False,0,False,-200.0,B,Income floor,8.1,Stay,Residence visa,JP,7200.0,0.014
+SR-0198,2024,30-39,Man,Europe,MT,MT,4700.0,29.4,2.8,False,False,0,False,-600.0,B,Income floor,6.0,Exited the programme,Residence visa,CA,41700.0,0.047
+SR-0199,2025,40-49,Man,Europe,GR,GR,5200.0,22.1,4.9,True,False,0,False,-1200.0,B,Family,7.8,Moved to another country,Residence visa,CA,99300.0,0.052
+SR-0200,2025,30-39,Woman,Americas,MX,MX,6100.0,33.0,4.8,True,True,3,False,-800.0,B,Quality of life,7.1,Exited the programme,Visa-free stay,DE,97400.0,0.061
+SR-0201,2024,40-49,Man,Americas,MX,MX,5100.0,15.4,0.6,True,False,0,False,-1100.0,B,Quality of life,7.3,Stay,Traffic permit,AU,116400.0,0.051
+SR-0202,2025,50-59,Man,Americas,MX,MX,9000.0,54.5,1.7,True,True,3,False,-1200.0,B,Housing affordability,7.2,Moved to another country,Visa-free stay,GB,45000.0,0.09
+SR-0203,2025,50-59,Woman,Asia-Pacific,SG,SG,21000.0,37.8,4.2,False,False,0,False,-1100.0,B,Quality of life,7.5,Stay,Work pass,CA,621800.0,0.21
+SR-0204,2024,40-49,Woman,Europe,EE,EE,3200.0,34.5,3.8,False,False,0,False,-300.0,B,Housing affordability,8.0,Exited the programme,Work pass,GB,46800.0,0.032
+SR-0205,2024,60+,Woman,Asia-Pacific,TH,TH,26200.0,30.0,4.8,True,False,0,False,-1400.0,B,Housing affordability,8.5,Stay,Residence visa,US,352800.0,0.262
+SR-0206,2023,60+,Man,Americas,MX,MX,4200.0,45.5,2.2,False,False,0,False,-1000.0,B,Family,6.9,Stay,Residence visa,NL,107800.0,0.042
+SR-0207,2023,30-39,Woman,Europe,EE,EE,3200.0,28.7,2.9,False,False,0,False,400.0,B,Income floor,8.4,Stay,Visa-free stay,US,38200.0,0.032
+SR-0208,2024,40-49,Woman,Americas,MX,MX,3200.0,38.0,2.2,False,False,0,False,-200.0,B,Family,8.4,Moved to another country,Work pass,US,149500.0,0.032
+SR-0209,2025,30-39,Woman,Africa,KE,KE,4600.0,26.7,0.9,True,False,0,True,-600.0,B,Cost / insurance,7.4,Exited the programme,Visa-free stay,GB,7200.0,0.046
+SR-0210,2023,30-39,Woman,Asia-Pacific,TW,TW,1700.0,21.1,5.0,True,False,0,True,-500.0,B,Family,7.1,Stay,Traffic permit,CA,36000.0,0.017
+SR-0211,2023,20-29,Woman,Americas,MX,MX,4600.0,27.3,0.5,True,True,1,False,-100.0,B,Family,7.1,Stay,Residence visa,CA,45000.0,0.046
+SR-0212,2023,30-39,Woman,Europe,GR,GR,2400.0,25.0,5.2,False,False,0,False,-400.0,B,Cost / insurance,8.6,Stay,Residence visa,GB,82800.0,0.024
+SR-0213,2024,30-39,Man,Americas,CO,CO,2900.0,28.6,5.5,True,False,0,False,-300.0,B,Cost / insurance,7.4,Stay,Work pass,NL,9500.0,0.029
+SR-0214,2025,30-39,Woman,Asia-Pacific,TH,TH,14700.0,26.0,2.1,True,True,2,False,1700.0,B,Housing affordability,9.2,Stay,Visa-free stay,DE,300000.0,0.147
+SR-0215,2025,60+,Man,Americas,CO,CO,1100.0,38.4,0.8,False,False,0,True,-200.0,B,Tax transparency,8.3,Stay,Work pass,CA,7200.0,0.011
+SR-0216,2025,30-39,Man,Asia-Pacific,TW,TW,1200.0,15.4,1.4,False,False,0,False,100.0,B,Income floor,8.2,Moved to another country,Work pass,GB,128000.0,0.012
+SR-0217,2024,20-29,Woman,Americas,MX,MX,7400.0,46.6,5.5,True,False,0,True,-1100.0,B,Family,5.3,Moved to another country,Residence visa,JP,97100.0,0.074
+SR-0218,2023,50-59,Woman,Middle East/Oceania,SA,SA,4600.0,30.3,1.1,True,False,0,False,-1200.0,B,Quality of life,6.9,Moved to another country,Visa-free stay,AU,151400.0,0.046
+SR-0219,2024,50-59,Man,Asia-Pacific,TH,TH,23200.0,38.4,4.3,True,False,0,False,-2400.0,B,Income floor,6.6,Stay,Work pass,US,632500.0,0.232
+SR-0220,2024,50-59,Man,Europe,GR,GR,5200.0,34.6,1.0,True,False,0,False,-2500.0,B,Family,8.0,Stay,Traffic permit,AU,78000.0,0.052
+SR-0221,2025,30-39,Woman,Europe,GE,GE,1100.0,18.4,4.5,True,True,2,False,100.0,B,Tax transparency,6.7,Moved to another country,Visa-free stay,CH,12000.0,0.011
+SR-0222,2023,30-39,Woman,Africa,RW,RW,1700.0,32.2,1.6,False,False,0,False,-100.0,B,Cost / insurance,6.1,Stay,Visa-free stay,NL,11900.0,0.017
+SR-0223,2024,40-49,Man,Europe,EE,EE,5500.0,30.8,1.7,True,False,0,False,-700.0,B,Quality of life,6.4,Stay,Residence visa,FR,21400.0,0.055
+SR-0224,2025,20-29,Woman,Europe,GE,GE,500.0,30.9,0.9,False,False,0,False,-100.0,B,Tax transparency,5.6,Stay,Residence visa,CA,11100.0,0.005
+SR-0225,2024,40-49,Man,Europe,GR,GR,4500.0,32.3,0.9,True,True,4,False,-1300.0,B,Quality of life,8.5,Moved to another country,Work pass,SG,175000.0,0.045
+SR-0226,2024,60+,Man,Americas,CO,CO,2600.0,45.5,0.7,True,False,0,False,-200.0,B,Tax transparency,7.5,Stay,Visa-free stay,AU,7200.0,0.026
+SR-0227,2024,20-29,Woman,Middle East/Oceania,AE,AE,4800.0,47.7,5.0,True,True,0,True,-200.0,B,Income floor,6.3,Stay,Residence visa,NL,586100.0,0.048
+SR-0228,2023,40-49,Woman,Americas,MX,MX,4100.0,42.6,1.6,False,True,1,False,-100.0,B,Income floor,6.8,Stay,Visa-free stay,US,131800.0,0.041
+SR-0229,2024,30-39,Woman,Africa,RW,RW,2600.0,49.6,1.0,True,False,0,False,-100.0,B,Cost / insurance,6.8,Stay,Work pass,DE,20200.0,0.026
+SR-0230,2024,50-59,Man,Americas,MX,MX,3700.0,41.5,0.8,False,False,0,False,-400.0,B,Quality of life,8.2,Exited the programme,Work pass,SG,100300.0,0.037
+SR-0231,2024,20-29,Man,Asia-Pacific,MY,MY,5800.0,27.0,4.8,True,False,0,False,-1300.0,B,Income floor,8.2,Stay,Work pass,CA,47100.0,0.058
+SR-0232,2024,40-49,Man,Europe,GR,GR,2800.0,41.6,5.1,False,False,0,True,-1100.0,B,Quality of life,7.6,Stay,Work pass,DE,90300.0,0.028
+SR-0233,2023,40-49,Woman,Americas,MX,MX,3600.0,30.8,2.3,False,True,1,False,-400.0,B,Income floor,5.3,Exited the programme,Visa-free stay,GB,71100.0,0.036
+SR-0234,2024,30-39,Man,Americas,MX,MX,4100.0,52.8,2.4,False,False,0,False,-800.0,B,Cost / insurance,6.0,Exited the programme,Work pass,GB,45000.0,0.041
+SR-0235,2024,40-49,Woman,Europe,GE,GE,800.0,48.2,3.1,True,False,0,False,-100.0,B,Visa process / length,7.7,Moved to another country,Work pass,US,6000.0,0.008
+SR-0236,2024,50-59,Woman,Americas,MX,MX,3200.0,33.0,0.5,False,False,0,False,300.0,B,Income floor,7.9,Exited the programme,Visa-free stay,AU,45000.0,0.032
+SR-0237,2024,40-49,Man,Middle East/Oceania,AE,AE,2800.0,36.7,0.9,False,False,0,False,-1200.0,B,Cost / insurance,8.3,Stay,Residence visa,GB,833800.0,0.028
+SR-0238,2024,40-49,Woman,Asia-Pacific,LK,LK,3200.0,22.0,4.2,True,True,2,False,-700.0,B,Tax transparency,8.1,Moved to another country,Work pass,JP,14400.0,0.032
+SR-0239,2023,60+,Woman,Americas,MX,MX,3200.0,22.8,1.2,False,True,4,True,-600.0,B,Income floor,6.4,Stay,Work pass,US,61600.0,0.032
+SR-0240,2025,30-39,Man,Europe,MT,MT,4100.0,13.5,4.8,False,True,4,False,300.0,B,Quality of life,8.4,Moved to another country,Visa-free stay,CA,30000.0,0.041
+SR-0241,2024,50-59,Man,Europe,GR,GR,2400.0,47.7,4.3,False,False,0,False,-600.0,B,Income floor,6.3,Stay,Traffic permit,CA,141400.0,0.024
+SR-0242,2024,40-49,Man,Europe,GE,GE,500.0,32.2,2.5,False,False,0,False,-0.0,B,Quality of life,8.6,Stay,Traffic permit,SG,11300.0,0.005
+SR-0243,2025,30-39,Woman,Middle East/Oceania,SA,SA,1900.0,44.1,4.8,False,False,0,False,-0.0,B,Quality of life,6.4,Stay,Residence visa,AU,121100.0,0.019
+SR-0244,2024,40-49,Woman,Europe,EE,EE,4000.0,23.3,4.9,False,False,0,False,100.0,B,Family,8.0,Stay,Residence visa,DE,57900.0,0.04
+SR-0245,2025,30-39,Woman,Asia-Pacific,TW,TW,1400.0,33.9,5.2,False,False,0,False,-100.0,B,Income floor,7.7,Moved to another country,Residence visa,US,81600.0,0.014
+SR-0246,2023,60+,Man,Americas,MX,MX,4200.0,36.5,3.3,False,False,0,False,-300.0,B,Housing affordability,6.5,Stay,Visa-free stay,GB,54500.0,0.042
+SR-0247,2024,40-49,Man,Europe,GR,GR,6900.0,41.2,5.1,True,True,2,False,-2400.0,B,Cost / insurance,8.6,Stay,Residence visa,DE,165800.0,0.069
+SR-0248,2024,40-49,Man,Americas,MX,MX,3500.0,35.2,2.8,False,False,0,False,-1000.0,B,Tax transparency,7.3,Stay,Traffic permit,CA,66600.0,0.035
+SR-0249,2024,40-49,Woman,Europe,GR,GR,5600.0,35.6,3.4,True,False,0,False,-1000.0,B,Quality of life,7.4,Moved to another country,Work pass,GB,120500.0,0.056
+SR-0250,2025,40-49,Man,Europe,MT,MT,4100.0,29.1,2.7,False,False,0,False,-300.0,B,Quality of life,7.9,Stay,Visa-free stay,CA,61300.0,0.041
+SR-0251,2024,30-39,Man,Asia-Pacific,TH,TH,27800.0,47.7,0.4,True,True,4,True,-8900.0,B,Family,6.6,Exited the programme,Visa-free stay,US,300000.0,0.278
+SR-0252,2024,30-39,Man,Africa,KE,KE,2800.0,22.0,1.1,False,False,0,False,100.0,B,Quality of life,7.5,Moved to another country,Residence visa,DE,11900.0,0.028
+SR-0253,2024,50-59,Man,Europe,GR,GR,2400.0,27.1,4.9,False,False,0,True,-400.0,B,Quality of life,6.7,Stay,Residence visa,SG,147800.0,0.024
+SR-0254,2024,30-39,Woman,Asia-Pacific,MY,MY,4000.0,24.9,4.6,True,False,0,False,300.0,B,Cost / insurance,6.9,Stay,Traffic permit,DE,117500.0,0.04
+SR-0255,2024,50-59,Woman,Europe,MT,MT,12100.0,37.4,4.3,True,False,0,False,-100.0,B,Quality of life,8.5,Moved to another country,Residence visa,AU,72400.0,0.121
+SR-0256,2023,50-59,Man,Africa,RW,RW,2600.0,13.4,1.4,True,False,0,False,-300.0,B,Quality of life,6.2,Stay,Visa-free stay,GB,16100.0,0.026
+SR-0257,2025,30-39,Man,Europe,EE,EE,5300.0,31.7,3.2,True,False,0,False,-900.0,B,Cost / insurance,5.6,Exited the programme,Residence visa,JP,23100.0,0.053
+SR-0258,2024,30-39,Man,Middle East/Oceania,SA,SA,2700.0,47.3,3.4,True,False,0,True,-200.0,B,Quality of life,8.1,Stay,Residence visa,US,101900.0,0.027
+SR-0259,2023,30-39,Man,Americas,MX,MX,3300.0,51.9,3.7,False,False,0,True,-900.0,B,Quality of life,7.0,Stay,E-visa (digital),GB,54800.0,0.033
+SR-0260,2025,30-39,Man,Americas,CO,CO,1400.0,47.6,3.7,False,True,2,False,-200.0,B,Family,5.8,Moved to another country,Work pass,FR,21200.0,0.014
+SR-0261,2024,30-39,Man,Africa,RW,RW,1900.0,29.6,3.6,False,False,0,False,100.0,B,Family,7.0,Stay,Residence visa,FR,7200.0,0.019
+SR-0262,2025,60+,Man,Americas,CO,CO,1200.0,37.9,2.1,False,True,3,False,-100.0,B,Tax transparency,8.3,Moved to another country,Residence visa,GB,7200.0,0.012
+SR-0263,2025,60+,Woman,Europe,GE,GE,900.0,28.5,4.0,True,False,0,False,-100.0,B,Family,6.2,Moved to another country,Traffic permit,JP,9900.0,0.009
+SR-0264,2023,50-59,Man,Americas,MX,MX,5000.0,31.0,4.1,True,False,0,False,-300.0,B,Quality of life,6.8,Exited the programme,Visa-free stay,CH,65700.0,0.05
+SR-0265,2024,40-49,Man,Asia-Pacific,LK,LK,1400.0,30.4,3.3,False,False,0,False,-300.0,B,Cost / insurance,6.9,Stay,Visa-free stay,DE,43000.0,0.014
+SR-0266,2025,60+,Man,Asia-Pacific,LK,LK,4100.0,35.0,4.9,True,True,4,False,-300.0,B,Cost / insurance,7.3,Stay,Visa-free stay,AU,24700.0,0.041
+SR-0267,2024,40-49,Man,Africa,RW,RW,2900.0,42.6,3.3,True,False,0,False,-200.0,B,Housing affordability,5.7,Exited the programme,E-visa (digital),CH,7200.0,0.029
+SR-0268,2025,40-49,Non-binary / other,Europe,GR,GR,2400.0,27.7,4.1,False,False,0,True,-300.0,B,Visa process / length,7.3,Stay,Residence visa,SG,78000.0,0.024
+SR-0269,2024,50-59,Woman,Africa,KE,KE,3300.0,42.9,4.0,False,False,0,False,-500.0,B,Income floor,6.6,Moved to another country,Visa-free stay,US,12500.0,0.033
+SR-0270,2025,20-29,Man,Americas,MX,MX,5500.0,43.2,4.3,True,False,0,False,600.0,B,Cost / insurance,6.9,Stay,E-visa (digital),GB,77200.0,0.055
+SR-0271,2023,20-29,Woman,Asia-Pacific,TW,TW,1700.0,57.6,2.8,True,False,0,False,-100.0,B,Income floor,7.9,Stay,Work pass,US,65600.0,0.017
+SR-0272,2025,40-49,Woman,Middle East/Oceania,AE,AE,2600.0,24.1,2.0,False,False,0,False,-100.0,B,Tax transparency,6.5,Stay,Residence visa,FR,360000.0,0.026
+SR-0273,2024,50-59,Man,Europe,GR,GR,2400.0,28.0,3.5,False,True,4,True,-700.0,B,Cost / insurance,7.9,Stay,Visa-free stay,US,102100.0,0.024
+SR-0274,2024,30-39,Man,Europe,EE,EE,6700.0,33.1,2.8,True,False,0,False,-0.0,B,Cost / insurance,6.7,Exited the programme,Residence visa,AU,26200.0,0.067
+SR-0275,2025,40-49,Man,Africa,RW,RW,1400.0,40.2,2.0,False,False,0,False,-100.0,B,Quality of life,8.6,Stay,E-visa (digital),GB,22300.0,0.014
+SR-0276,2025,50-59,Man,Europe,GR,GR,2400.0,14.8,4.4,False,True,4,False,-100.0,B,Income floor,6.3,Stay,Traffic permit,JP,125000.0,0.024
+SR-0277,2025,40-49,Woman,Middle East/Oceania,AE,AE,5900.0,44.7,2.9,True,False,0,True,-700.0,B,Quality of life,5.6,Stay,Traffic permit,CH,658600.0,0.059
+SR-0278,2024,40-49,Woman,Asia-Pacific,TH,TH,9800.0,16.1,1.0,False,False,0,False,-1300.0,B,Family,7.0,Moved to another country,Residence visa,FR,302100.0,0.098
+SR-0279,2024,30-39,Man,Europe,GE,GE,500.0,20.0,4.7,False,False,0,False,-100.0,B,Tax transparency,6.3,Moved to another country,Residence visa,US,6000.0,0.005
+SR-0280,2025,40-49,Woman,Middle East/Oceania,AE,AE,2400.0,42.9,4.9,False,False,0,False,200.0,B,Income floor,7.2,Stay,E-visa (digital),US,360000.0,0.024
+SR-0281,2024,40-49,Man,Asia-Pacific,MY,MY,3400.0,43.8,5.4,True,False,0,False,-1300.0,B,Tax transparency,7.1,Moved to another country,Traffic permit,DE,37500.0,0.034
+SR-0282,2025,40-49,Woman,Asia-Pacific,MY,MY,3400.0,35.4,3.3,True,False,0,True,300.0,B,Quality of life,6.1,Stay,Visa-free stay,GB,100800.0,0.034
+SR-0283,2023,40-49,Man,Americas,MX,MX,6500.0,34.2,2.9,True,False,0,False,-1000.0,B,Tax transparency,7.3,Moved to another country,Visa-free stay,DE,58700.0,0.065
+SR-0284,2024,60+,Man,Europe,MT,MT,4100.0,24.1,4.3,False,True,0,False,100.0,B,Tax transparency,7.4,Stay,Visa-free stay,FR,62600.0,0.041
+SR-0285,2024,30-39,Woman,Europe,EE,EE,3200.0,38.7,2.2,False,False,0,False,-1100.0,B,Visa process / length,9.7,Exited the programme,Traffic permit,NL,21000.0,0.032
+SR-0286,2025,30-39,Woman,Americas,MX,MX,3200.0,32.5,5.5,False,False,0,True,-500.0,B,Family,8.4,Exited the programme,Visa-free stay,CH,133100.0,0.032
+SR-0287,2025,20-29,Man,Asia-Pacific,MY,MY,4200.0,35.1,3.1,True,False,0,False,200.0,B,Tax transparency,5.7,Exited the programme,Work pass,GB,30000.0,0.042
+SR-0288,2024,50-59,Man,Asia-Pacific,MY,MY,2100.0,28.5,2.7,False,True,0,True,-100.0,B,Income floor,7.6,Stay,Traffic permit,SG,40000.0,0.021
+SR-0289,2025,20-29,Woman,Americas,MX,MX,4900.0,18.3,2.7,True,True,0,False,-500.0,B,Quality of life,7.5,Exited the programme,Work pass,NL,45000.0,0.049
+SR-0290,2025,40-49,Man,Asia-Pacific,SG,SG,42800.0,36.9,0.8,True,False,0,False,-4800.0,B,Income floor,7.7,Stay,Visa-free stay,CA,510400.0,0.428
+SR-0291,2025,40-49,Woman,Americas,CO,CO,1100.0,45.0,4.1,False,False,0,False,-100.0,B,Cost / insurance,7.0,Stay,Work pass,CH,22700.0,0.011
+SR-0292,2025,60+,Man,Asia-Pacific,TW,TW,2500.0,42.8,0.5,True,True,4,True,0.0,B,Income floor,7.0,Stay,Work pass,SG,57800.0,0.025
+SR-0293,2024,20-29,Woman,Americas,CO,CO,1600.0,39.1,2.6,True,False,0,False,-500.0,B,Cost / insurance,8.4,Moved to another country,Residence visa,JP,25100.0,0.016
+SR-0294,2024,50-59,Non-binary / other,Europe,MT,MT,4100.0,38.0,4.2,False,True,0,False,200.0,B,Cost / insurance,7.8,Exited the programme,Visa-free stay,CH,30000.0,0.041
+SR-0295,2024,40-49,Man,Americas,MX,MX,3200.0,26.5,4.8,False,False,0,False,-300.0,B,Visa process / length,8.3,Stay,Residence visa,GB,94600.0,0.032
+SR-0296,2025,20-29,Man,Europe,MT,MT,7000.0,42.3,1.3,True,False,0,False,-1400.0,B,Family,6.4,Stay,Residence visa,SG,84200.0,0.07
+SR-0297,2024,30-39,Man,Europe,EE,EE,3200.0,16.6,2.9,False,False,0,False,-600.0,B,Cost / insurance,7.8,Exited the programme,Residence visa,GB,21000.0,0.032
+SR-0298,2025,30-39,Man,Asia-Pacific,TW,TW,1200.0,40.5,3.3,False,False,0,True,-100.0,B,Cost / insurance,7.4,Stay,Residence visa,CA,42800.0,0.012
+SR-0299,2023,50-59,Woman,Africa,RW,RW,1400.0,48.8,3.9,False,False,0,True,100.0,B,Income floor,5.9,Moved to another country,Work pass,FR,11800.0,0.014
+SR-0300,2025,20-29,Man,Europe,EE,EE,3700.0,32.6,2.9,False,True,4,False,-200.0,B,Income floor,7.9,Exited the programme,Residence visa,SG,29100.0,0.037
+SR-0301,2025,30-39,Man,Europe,MT,MT,5700.0,34.4,3.3,False,False,0,False,-700.0,B,Family,7.7,Stay,E-visa (digital),CH,30000.0,0.057
+SR-0302,2024,40-49,Woman,Europe,MT,MT,9700.0,29.1,2.0,True,False,0,False,-2300.0,B,Cost / insurance,6.5,Stay,Residence visa,US,65500.0,0.097
+SR-0303,2024,40-49,Woman,Middle East/Oceania,AE,AE,4200.0,39.4,4.0,True,False,0,False,-0.0,B,Cost / insurance,7.9,Stay,E-visa (digital),CA,467400.0,0.042
+SR-0304,2025,50-59,Woman,Asia-Pacific,TW,TW,2500.0,39.8,0.7,True,False,0,True,-200.0,B,Family,6.3,Stay,Visa-free stay,CA,36000.0,0.025
+SR-0305,2024,20-29,Man,Middle East/Oceania,AE,AE,2400.0,25.9,1.5,False,False,0,False,-500.0,B,Housing affordability,7.7,Stay,Work pass,SG,360000.0,0.024
+SR-0306,2024,30-39,Man,Europe,EE,EE,3200.0,23.5,3.2,False,False,0,False,300.0,B,Family,7.2,Stay,Residence visa,GB,38300.0,0.032
+SR-0307,2024,30-39,Man,Middle East/Oceania,AE,AE,2400.0,32.0,3.3,False,False,0,False,500.0,B,Quality of life,7.5,Moved to another country,Residence visa,CA,360000.0,0.024
+SR-0308,2024,30-39,Woman,Asia-Pacific,TW,TW,2400.0,31.4,1.3,True,True,0,False,-400.0,B,Cost / insurance,8.2,Stay,Traffic permit,FR,47200.0,0.024
+SR-0309,2025,40-49,Man,Europe,GE,GE,500.0,38.1,2.5,False,False,0,True,-0.0,B,Tax transparency,5.9,Stay,Visa-free stay,CA,11000.0,0.005
+SR-0310,2025,60+,Man,Americas,CO,CO,2600.0,37.7,1.6,True,True,0,False,-400.0,B,Family,8.2,Moved to another country,Visa-free stay,JP,10900.0,0.026
+SR-0311,2025,30-39,Woman,Europe,GE,GE,800.0,39.0,0.5,True,False,0,True,-100.0,B,Family,7.7,Stay,Work pass,US,10900.0,0.008
+SR-0312,2025,30-39,Man,Americas,MX,MX,8600.0,38.4,4.9,True,True,3,False,-1600.0,B,Income floor,5.9,Stay,Work pass,US,66600.0,0.086
+SR-0313,2023,40-49,Man,Africa,RW,RW,1400.0,34.9,1.1,False,False,0,False,-200.0,B,Housing affordability,7.6,Stay,Traffic permit,GB,9700.0,0.014
+SR-0314,2024,20-29,Man,Asia-Pacific,MY,MY,2400.0,37.4,4.5,False,False,0,False,0.0,B,Housing affordability,6.9,Stay,E-visa (digital),AU,30000.0,0.024
+SR-0315,2025,30-39,Woman,Africa,RW,RW,2800.0,44.9,4.8,True,True,2,False,-700.0,B,Quality of life,7.3,Moved to another country,Residence visa,JP,7200.0,0.028
+SR-0316,2025,20-29,Man,Asia-Pacific,MY,MY,2100.0,33.8,2.6,False,False,0,False,-300.0,B,Quality of life,8.6,Moved to another country,Residence visa,GB,35300.0,0.021
+SR-0317,2024,30-39,Woman,Africa,RW,RW,2500.0,41.6,0.4,True,False,0,False,-700.0,B,Housing affordability,8.1,Moved to another country,Residence visa,AU,7200.0,0.025
+SR-0318,2025,40-49,Woman,Asia-Pacific,TW,TW,3700.0,28.2,5.4,True,False,0,True,-1100.0,B,Cost / insurance,7.0,Stay,Work pass,US,70100.0,0.037
+SR-0319,2023,30-39,Man,Africa,RW,RW,2600.0,33.4,3.7,True,False,0,False,-0.0,B,Family,7.2,Moved to another country,Work pass,DE,7200.0,0.026
+SR-0320,2025,30-39,Woman,Asia-Pacific,TH,TH,9800.0,51.1,1.9,False,False,0,False,-1800.0,B,Income floor,7.0,Moved to another country,Traffic permit,SG,389600.0,0.098
+SR-0321,2024,40-49,Man,Americas,CO,CO,1900.0,39.3,5.0,True,True,4,False,-300.0,B,Family,7.8,Moved to another country,Traffic permit,SG,16800.0,0.019
+SR-0322,2023,30-39,Man,Americas,MX,MX,4400.0,38.6,5.5,False,True,1,False,800.0,B,Visa process / length,8.4,Stay,Visa-free stay,DE,114200.0,0.044
+SR-0323,2024,20-29,Man,Asia-Pacific,LK,LK,1500.0,26.8,1.4,False,False,0,False,-300.0,B,Income floor,6.7,Stay,Residence visa,JP,15400.0,0.015
+SR-0324,2023,30-39,Woman,Europe,GE,GE,1200.0,23.4,3.7,True,False,0,False,-200.0,B,Cost / insurance,6.6,Stay,Traffic permit,CA,6000.0,0.012
+SR-0325,2024,20-29,Woman,Africa,RW,RW,2000.0,15.1,2.5,True,False,0,False,-300.0,B,Cost / insurance,7.3,Stay,Visa-free stay,CA,10500.0,0.02
+SR-0326,2024,40-49,Woman,Asia-Pacific,SG,SG,28800.0,42.8,1.3,False,False,0,False,-2600.0,B,Quality of life,5.9,Exited the programme,Work pass,CA,1344500.0,0.288
+SR-0327,2024,40-49,Man,Europe,GE,GE,800.0,40.9,3.1,True,True,0,False,-200.0,B,Cost / insurance,9.5,Stay,Visa-free stay,CA,15500.0,0.008
+SR-0328,2024,50-59,Woman,Asia-Pacific,TW,TW,4000.0,34.2,4.0,True,False,0,False,100.0,B,Cost / insurance,6.5,Stay,Visa-free stay,AU,70300.0,0.04
+SR-0329,2024,50-59,Woman,Asia-Pacific,LK,LK,2200.0,30.6,3.1,True,True,3,False,-1200.0,B,Income floor,6.5,Moved to another country,Work pass,AU,38300.0,0.022
+SR-0330,2024,30-39,Woman,Africa,KE,KE,3700.0,14.9,4.8,False,True,0,False,-200.0,B,Income floor,7.8,Stay,Visa-free stay,US,17600.0,0.037
+SR-0331,2024,30-39,Woman,Africa,KE,KE,5800.0,37.9,4.8,True,False,0,False,-400.0,B,Visa process / length,7.4,Stay,Residence visa,DE,8200.0,0.058
+SR-0332,2025,30-39,Man,Asia-Pacific,SG,SG,25400.0,45.1,1.5,False,False,0,False,-8100.0,B,Income floor,9.0,Exited the programme,Residence visa,CA,360000.0,0.254
+SR-0333,2025,50-59,Woman,Europe,GE,GE,800.0,36.2,2.4,True,False,0,False,-200.0,B,Quality of life,7.8,Stay,Work pass,DE,11700.0,0.008
+SR-0334,2024,60+,Woman,Americas,CO,CO,1600.0,22.7,5.0,True,True,4,False,-0.0,B,Visa process / length,9.2,Stay,Residence visa,US,8800.0,0.016
+SR-0335,2025,20-29,Woman,Asia-Pacific,LK,LK,2100.0,21.7,2.3,True,False,0,False,-400.0,B,Family,9.0,Stay,Residence visa,NL,36100.0,0.021
+SR-0336,2024,60+,Man,Europe,EE,EE,4800.0,46.4,5.0,True,False,0,False,300.0,B,Visa process / length,6.3,Moved to another country,Residence visa,JP,39100.0,0.048
+SR-0337,2024,20-29,Man,Asia-Pacific,TH,TH,11700.0,36.2,2.0,False,False,0,True,-1200.0,B,Income floor,7.1,Stay,Work pass,JP,300000.0,0.117
+SR-0338,2024,20-29,Man,Americas,CO,CO,2100.0,32.3,4.2,True,True,2,False,-800.0,B,Income floor,7.7,Moved to another country,Visa-free stay,US,7200.0,0.021
+SR-0339,2025,20-29,Woman,Europe,MT,MT,9500.0,44.8,3.1,True,True,1,False,-1700.0,B,Income floor,7.3,Exited the programme,Work pass,GB,40700.0,0.095
+SR-0340,2024,30-39,Woman,Europe,EE,EE,4400.0,46.9,3.3,False,False,0,False,-400.0,B,Visa process / length,7.7,Stay,Residence visa,DE,35100.0,0.044
+SR-0341,2024,30-39,Man,Europe,GE,GE,800.0,30.1,2.5,True,False,0,False,-300.0,B,Quality of life,6.9,Stay,Traffic permit,US,8200.0,0.008
+SR-0342,2025,50-59,Woman,Europe,EE,EE,6700.0,28.7,4.3,True,False,0,False,-300.0,B,Family,7.8,Stay,E-visa (digital),CH,41500.0,0.067
+SR-0343,2025,50-59,Man,Middle East/Oceania,AE,AE,3700.0,39.2,4.2,True,False,0,False,400.0,B,Quality of life,7.0,Stay,E-visa (digital),SG,858600.0,0.037
+SR-0344,2023,50-59,Woman,Europe,MT,MT,4800.0,17.1,0.6,False,True,2,True,-200.0,B,Income floor,7.2,Stay,Work pass,CA,61200.0,0.048
+SR-0345,2025,30-39,Man,Asia-Pacific,TW,TW,3000.0,28.3,1.0,True,False,0,False,-600.0,B,Income floor,5.6,Stay,Work pass,CA,47000.0,0.03
+SR-0346,2023,20-29,Man,Middle East/Oceania,AE,AE,2400.0,20.5,5.3,False,False,0,False,-500.0,B,Housing affordability,8.2,Stay,Traffic permit,SG,841800.0,0.024
+SR-0347,2024,50-59,Man,Americas,CO,CO,1900.0,28.2,1.0,True,False,0,False,-400.0,B,Quality of life,5.7,Moved to another country,Visa-free stay,US,18200.0,0.019
+SR-0348,2025,50-59,Woman,Americas,MX,MX,3200.0,17.3,1.8,False,False,0,False,-900.0,B,Tax transparency,7.5,Exited the programme,Residence visa,JP,45000.0,0.032
+SR-0349,2024,30-39,Woman,Americas,MX,MX,4700.0,23.1,1.3,True,False,0,False,-200.0,B,Housing affordability,8.2,Stay,Visa-free stay,AU,83000.0,0.047
+SR-0350,2025,20-29,Woman,Asia-Pacific,TH,TH,11800.0,16.8,1.7,False,False,0,False,900.0,B,Visa process / length,7.9,Stay,Residence visa,CA,530400.0,0.118
+SR-0351,2024,30-39,Woman,Europe,GR,GR,3700.0,49.9,4.9,True,True,3,False,-800.0,B,Housing affordability,8.0,Exited the programme,Work pass,SG,78000.0,0.037
+SR-0352,2024,20-29,Non-binary / other,Europe,GE,GE,700.0,24.2,4.6,False,False,0,False,-100.0,B,Housing affordability,8.1,Stay,Visa-free stay,JP,6000.0,0.007
+SR-0353,2025,20-29,Man,Asia-Pacific,LK,LK,2000.0,21.7,2.6,True,False,0,False,-200.0,B,Income floor,7.9,Stay,Residence visa,JP,33600.0,0.02
+SR-0354,2024,50-59,Man,Asia-Pacific,TW,TW,2900.0,47.1,2.8,True,False,0,False,0.0,B,Cost / insurance,6.4,Moved to another country,Visa-free stay,FR,36000.0,0.029
+SR-0355,2024,30-39,Man,Americas,CO,CO,1800.0,39.3,1.5,True,False,0,False,-300.0,B,Quality of life,8.6,Stay,Visa-free stay,US,13100.0,0.018
+SR-0356,2024,20-29,Woman,Africa,KE,KE,3800.0,47.3,5.3,False,False,0,False,-700.0,B,Housing affordability,8.0,Stay,Work pass,AU,7300.0,0.038
+SR-0357,2024,40-49,Woman,Europe,GE,GE,600.0,44.1,0.8,False,False,0,False,-100.0,B,Income floor,5.7,Moved to another country,Residence visa,AU,7600.0,0.006
+SR-0358,2024,30-39,Woman,Americas,CO,CO,1100.0,54.5,5.0,False,False,0,False,-400.0,B,Income floor,6.7,Moved to another country,Work pass,DE,16800.0,0.011
+SR-0359,2024,40-49,Man,Americas,MX,MX,3500.0,31.5,3.2,False,False,0,False,-200.0,B,Quality of life,7.7,Stay,Work pass,FR,136500.0,0.035
+SR-0360,2025,50-59,Man,Asia-Pacific,MY,MY,4000.0,48.7,3.7,True,False,0,False,-400.0,B,Cost / insurance,9.6,Moved to another country,Visa-free stay,CH,40600.0,0.04
+SR-0361,2024,50-59,Man,Americas,CO,CO,1200.0,26.4,2.1,False,True,3,False,-300.0,B,Income floor,7.3,Stay,E-visa (digital),NL,12800.0,0.012
+SR-0362,2025,20-29,Woman,Asia-Pacific,TH,TH,21500.0,53.1,4.3,True,False,0,False,600.0,B,Visa process / length,7.5,Moved to another country,Traffic permit,NL,601600.0,0.215
+SR-0363,2024,50-59,Man,Africa,KE,KE,3000.0,44.2,5.4,False,False,0,False,-700.0,B,Housing affordability,6.2,Stay,Visa-free stay,CA,14300.0,0.03
+SR-0364,2023,50-59,Man,Europe,MT,MT,7600.0,26.9,5.1,True,False,0,False,-2400.0,B,Visa process / length,6.2,Moved to another country,Residence visa,SG,53800.0,0.076
+SR-0365,2024,30-39,Man,Asia-Pacific,MY,MY,2100.0,30.2,1.0,False,False,0,False,-1000.0,B,Cost / insurance,5.2,Moved to another country,Visa-free stay,US,43300.0,0.021
+SR-0366,2024,30-39,Woman,Africa,RW,RW,2000.0,31.9,1.2,True,False,0,False,100.0,B,Income floor,7.4,Stay,E-visa (digital),US,7200.0,0.02
+SR-0367,2025,30-39,Man,Africa,RW,RW,2900.0,32.2,4.9,True,True,3,False,200.0,B,Cost / insurance,7.3,Exited the programme,Work pass,FR,18600.0,0.029
+SR-0368,2023,20-29,Woman,Middle East/Oceania,AE,AE,5600.0,31.4,2.9,True,True,1,False,-700.0,B,Income floor,7.5,Stay,E-visa (digital),GB,550100.0,0.056
+SR-0369,2024,20-29,Man,Americas,CO,CO,1100.0,38.5,4.5,False,False,0,False,-200.0,B,Income floor,5.6,Moved to another country,Visa-free stay,GB,7800.0,0.011
+SR-0370,2024,30-39,Woman,Asia-Pacific,LK,LK,2400.0,32.8,0.8,True,False,0,False,-1100.0,B,Cost / insurance,7.4,Moved to another country,Visa-free stay,CA,22900.0,0.024
+SR-0371,2024,40-49,Man,Americas,CO,CO,1600.0,47.8,0.7,True,False,0,False,-300.0,B,Tax transparency,7.0,Moved to another country,Traffic permit,JP,7200.0,0.016
+SR-0372,2023,40-49,Man,Asia-Pacific,SG,SG,60700.0,23.9,4.0,True,False,0,False,-4400.0,B,Family,6.7,Moved to another country,Work pass,GB,767400.0,0.607
+SR-0373,2024,40-49,Man,Africa,KE,KE,4400.0,26.1,2.5,True,False,0,False,-100.0,B,Income floor,8.8,Exited the programme,Residence visa,GB,9100.0,0.044
+SR-0374,2025,50-59,Woman,Europe,GE,GE,1000.0,44.1,4.6,True,True,3,False,0.0,B,Cost / insurance,5.2,Stay,Residence visa,CH,10200.0,0.01
+SR-0375,2025,30-39,Man,Middle East/Oceania,SA,SA,3800.0,38.5,4.5,True,True,0,False,-0.0,B,Quality of life,8.3,Exited the programme,Work pass,US,94300.0,0.038
+SR-0376,2024,60+,Man,Asia-Pacific,SG,SG,26100.0,27.1,5.3,False,True,1,False,-2300.0,B,Income floor,8.0,Stay,Traffic permit,US,696000.0,0.261
+SR-0377,2025,40-49,Woman,Europe,MT,MT,6300.0,37.6,2.5,True,True,1,False,-1100.0,B,Quality of life,7.9,Stay,Work pass,DE,36200.0,0.063
+SR-0378,2023,30-39,Woman,Americas,CO,CO,1100.0,20.3,3.9,False,False,0,True,-100.0,B,Visa process / length,6.2,Moved to another country,Residence visa,FR,7200.0,0.011
+SR-0379,2025,60+,Woman,Americas,MX,MX,3500.0,41.5,2.3,False,False,0,False,-500.0,B,Income floor,6.8,Stay,Work pass,CA,51300.0,0.035
+SR-0380,2025,30-39,Woman,Africa,RW,RW,1400.0,44.0,4.3,False,False,0,False,-400.0,B,Income floor,8.4,Exited the programme,Visa-free stay,US,9200.0,0.014
+SR-0381,2025,40-49,Man,Asia-Pacific,LK,LK,4600.0,30.5,0.9,True,True,0,False,500.0,B,Cost / insurance,5.4,Stay,Residence visa,CH,18100.0,0.046
+SR-0382,2025,40-49,Man,Americas,MX,MX,4700.0,10.4,4.7,True,False,0,False,-400.0,B,Quality of life,6.8,Moved to another country,Residence visa,JP,78800.0,0.047
+SR-0383,2024,40-49,Man,Asia-Pacific,LK,LK,2100.0,37.0,3.8,True,False,0,False,-200.0,B,Quality of life,6.4,Exited the programme,Residence visa,CA,28400.0,0.021
+SR-0384,2024,40-49,Man,Middle East/Oceania,AE,AE,4000.0,21.9,2.3,True,False,0,False,-800.0,B,Income floor,7.0,Stay,Visa-free stay,US,575000.0,0.04
+SR-0385,2024,40-49,Woman,Middle East/Oceania,SA,SA,1900.0,36.5,3.4,False,True,3,False,100.0,B,Quality of life,6.8,Stay,Work pass,SG,72000.0,0.019
+SR-0386,2024,30-39,Woman,Europe,MT,MT,6900.0,26.6,5.3,True,True,1,False,-1100.0,B,Housing affordability,6.2,Stay,E-visa (digital),NL,77000.0,0.069
+SR-0387,2024,40-49,Woman,Asia-Pacific,SG,SG,21000.0,36.5,3.5,False,False,0,False,-2100.0,B,Tax transparency,6.2,Stay,Work pass,SG,360000.0,0.21
+SR-0388,2023,30-39,Man,Americas,MX,MX,3300.0,27.2,4.7,False,True,3,False,-900.0,B,Cost / insurance,6.1,Stay,Residence visa,GB,143700.0,0.033
+SR-0389,2024,30-39,Man,Asia-Pacific,TW,TW,1200.0,16.8,0.9,False,False,0,False,-200.0,B,Income floor,6.5,Stay,Residence visa,US,53800.0,0.012
+SR-0390,2025,30-39,Man,Asia-Pacific,TH,TH,16200.0,28.1,0.8,True,False,0,False,-5000.0,B,Quality of life,7.2,Stay,Visa-free stay,SG,385200.0,0.162
+SR-0391,2023,50-59,Woman,Americas,CO,CO,3700.0,28.1,3.7,True,False,0,False,1000.0,B,Income floor,7.0,Moved to another country,Visa-free stay,US,9700.0,0.037
+SR-0392,2024,40-49,Man,Europe,MT,MT,4100.0,21.0,3.4,False,True,2,False,-600.0,B,Cost / insurance,6.9,Moved to another country,Residence visa,CA,30000.0,0.041
+SR-0393,2024,30-39,Man,Asia-Pacific,TH,TH,9800.0,31.4,3.3,False,False,0,False,-4200.0,B,Quality of life,6.4,Stay,Visa-free stay,CA,300000.0,0.098
+SR-0394,2025,40-49,Woman,Asia-Pacific,TW,TW,1200.0,31.4,4.2,False,True,0,False,-200.0,B,Housing affordability,8.0,Moved to another country,Traffic permit,US,53300.0,0.012
+SR-0395,2025,40-49,Woman,Africa,RW,RW,3800.0,27.1,4.9,True,False,0,False,-400.0,B,Income floor,6.7,Moved to another country,Visa-free stay,US,20500.0,0.038
+SR-0396,2024,20-29,Man,Europe,GR,GR,2400.0,25.6,2.0,False,False,0,False,-200.0,B,Quality of life,6.5,Stay,Work pass,SG,126100.0,0.024
+SR-0397,2024,60+,Woman,Asia-Pacific,SG,SG,41500.0,36.3,1.2,True,False,0,False,1100.0,B,Income floor,6.4,Stay,Residence visa,FR,893000.0,0.415
+SR-0398,2025,50-59,Man,Americas,CO,CO,2200.0,41.4,3.7,True,True,1,False,-300.0,B,Income floor,7.7,Stay,Visa-free stay,JP,7200.0,0.022
+SR-0399,2025,30-39,Man,Africa,KE,KE,2900.0,22.3,3.2,False,False,0,True,-100.0,B,Family,6.4,Moved to another country,Work pass,CA,17800.0,0.029
+SR-0400,2024,40-49,Man,Europe,EE,EE,4700.0,37.4,3.0,True,False,0,False,-300.0,B,Housing affordability,6.9,Stay,Work pass,US,21900.0,0.047

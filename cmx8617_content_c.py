@@ -1,0 +1,71 @@
+# -*- coding: utf-8 -*-
+"""Content blocks, part C: annex and bibliography."""
+
+ANNEX_INTRO = ("This annex lists every legal text, supervisory publication and enforcement release cited in the report. "
+               "Items 1-29 correspond to the bracketed reference numbers in the body and bibliography.")
+BIBLIO_INTRO = ("Full references for sources 1-29. All were public and named at the date of writing; where a source "
+                "publishes only a summary, that is indicated by the document type.")
+
+ANNEX_ROWS = [
+ ("1", "Directive (EU) 2014/65/EU (MiFID II)", "Directive", "15 May 2014"),
+ ("2", "Commission Delegated Regulation (EU) 2017/589 (RTS 6)", "Delegated regulation", "19 Jul 2016"),
+ ("3", "Commission Delegated Regulation (EU) 2017/584 (RTS 7)", "Delegated regulation", "14 Jul 2016"),
+ ("4", "Regulation (EU) No 600/2014 (MiFIR)", "Regulation", "25 Sep 2014"),
+ ("5", "Regulation (EU) 2024/791 (MiFIR review)", "Regulation", "28 Feb 2024"),
+ ("6", "Commission Delegated Regulation (EU) 2025/1155", "Delegated regulation", "12 Jun 2025"),
+ ("7", "Regulation (EU) 2024/1689 (AI Act)", "Regulation", "13 Jun 2024"),
+ ("8", "ESMA CP ESMA70-156-2368 (algo-trading review)", "Consultation paper", "18 Dec 2020"),
+ ("9", "ESMA final report ESMA70-156-4572", "Supervisory report", "28 Sep 2021"),
+ ("10", "ESMA Supervisory Briefing, algorithmic trading", "Supervisory briefing", "26 Feb 2026"),
+ ("11", "Japan FSA, Guidelines for Supervision of High-Speed Traders", "Supervisory guideline", "Jun 2022"),
+ ("12", "Japan FSA, Impact of Speed Competition in HFT", "Report", "25 Oct 2022"),
+ ("13", "SESC, Annual Report FY2022", "Annual report", "Jun 2023"),
+ ("14", "SESC, Quadeye Trading LLC penalty recommendation", "Enforcement release", "26 Mar 2024"),
+ ("15", "Financial Instruments and Exchange Act (Japan), 2017 amendment", "Statute", "2017"),
+ ("16", "Korea FSC, decision on overseas-based HFT firm", "Enforcement decision", "26 Jan 2023"),
+ ("17", "Seoul Administrative Court, Case 2023구합63291", "Judgment", "12 Dec 2025"),
+ ("18", "Financial Services and Capital Markets Act (Korea), Act No. 19263", "Statute", "21 Mar 2023"),
+ ("19", "SEBI Master Circular, Chapter 2 (Trading Software and Technology)", "Master circular", "30 Dec 2024"),
+ ("20", "SEBI order WTM/SM/IVD/ID2/26026/2023-24", "Adjudicatory order", "28 Apr 2023"),
+ ("21", "NSE circular NSE/SURV/45016", "Exchange circular", "14 Jul 2020"),
+ ("22", "Securities and Futures Act (Singapore), Cap 289", "Statute", "1989"),
+ ("23", "MAS, Enforcement Report 2023/2024", "Enforcement report", "2025"),
+ ("24", "FCA Final Notice 2024: Citigroup Global Markets Ltd", "Enforcement notice", "22 May 2024"),
+ ("25", "FCA Final Notice 2025: London Metal Exchange (RIE)", "Enforcement notice", "2025"),
+ ("26", "FCA Handbook, MAR 7A (algorithmic trading)", "Handbook", "1 Jan 2021"),
+ ("27", "FCA Handbook, REC 2.5 (systems and controls)", "Handbook", "31 Mar 2022"),
+ ("28", "FCA, MiFID II implementation - Policy Statement I (PS17/5)", "Policy statement", "2017"),
+ ("29", "FCA, Algorithmic Trading Compliance in Wholesale Markets", "Review", "Feb 2018"),
+]
+
+BIBLIO = [
+ "Directive (EU) 2014/65/EU of 15 May 2014 on markets in financial instruments (MiFID II), OJ L 173, 20.6.2014.",
+ "Commission Delegated Regulation (EU) 2017/589 of 19 July 2016 supplementing MiFID II as regards organisational requirements, conduct of business and procedures for algorithmic trading, OJ L 191, 28.7.2016.",
+ "Commission Delegated Regulation (EU) 2017/584 of 14 July 2016 supplementing Regulation (EU) No 600/2014 as regards trading venues, OJ L 191, 28.7.2016.",
+ "Regulation (EU) No 600/2014 of 15 July 2014 on a unified regulatory system for markets in financial instruments, OJ L 252, 25.9.2014.",
+ "Regulation (EU) 2024/791 of 28 February 2024 amending Regulation (EU) No 600/2014 as regards data transparency, consolidated tapes, trading obligations and payment for order flow, OJ L 2024/791, 8.3.2024.",
+ "Commission Delegated Regulation (EU) 2025/1155 of 12 June 2025 supplementing Regulation (EU) No 600/2014 as regards consolidated tape data and clock synchronisation.",
+ "Regulation (EU) 2024/1689 of 13 June 2024 laying down harmonised rules on artificial intelligence, OJ L 2024/1689.",
+ "European Securities and Markets Authority, CP ESMA70-156-2368, Consultation Paper on the MiFID II/MiFIR review report on algorithmic trading, 18 December 2020.",
+ "European Securities and Markets Authority, ESMA70-156-4572, Final report on the MiFID II/MiFIR review report on algorithmic trading, 28 September 2021.",
+ "European Securities and Markets Authority, Supervisory Briefing on algorithmic trading in the EU, 26 February 2026.",
+ "Japan Financial Services Agency, Guidelines for Supervision of High-Speed Traders, amended June 2022.",
+ "Japan Financial Services Agency, Impact of Speed Competition in High Frequency Trading, 25 October 2022.",
+ "Japan Securities and Exchange Surveillance Commission, Annual Report FY2022, June 2023.",
+ "Japan Securities and Exchange Surveillance Commission, Recommendation for an administrative monetary penalty payment order against Quadeye Trading LLC, 26 March 2024.",
+ "Financial Instruments and Exchange Act (Japan), as amended in 2017.",
+ "Korea Financial Services Commission, press release on market-disturbing conduct by an overseas-based high-frequency trading firm, 26 January 2023.",
+ "Seoul Administrative Court, Case 2023구합63291, judgment of 12 December 2025.",
+ "Financial Services and Capital Markets Act (Korea), Act No. 19263 of 21 March 2023.",
+ "Securities and Exchange Board of India, Master Circular for Stock Exchanges and Clearing Corporations, Chapter 2 (Trading Software and Technology), 30 December 2024.",
+ "Securities and Exchange Board of India, order in WTM/SM/IVD/ID2/26026/2023-24, 28 April 2023.",
+ "National Stock Exchange of India, circular NSE/SURV/45016, 14 July 2020.",
+ "Securities and Futures Act (Singapore), Cap 289.",
+ "Monetary Authority of Singapore, Enforcement Report 2023/2024 (1 July 2023 - 31 December 2024).",
+ "Financial Conduct Authority, Final Notice 2024: Citigroup Global Markets Limited, and Prudential Regulation Authority penalty notice, 22 May 2024.",
+ "Financial Conduct Authority, Final Notice 2025: London Metal Exchange (RIE).",
+ "Financial Conduct Authority Handbook, MAR 7A (Algorithmic trading), updated 1 January 2021.",
+ "Financial Conduct Authority Handbook, REC 2.5 (Systems and controls), updated 31 March 2022.",
+ "Financial Conduct Authority, MiFID II implementation - Policy Statement I (PS17/5), 2017.",
+ "Financial Conduct Authority, Algorithmic Trading Compliance in Wholesale Markets, February 2018.",
+]

@@ -1,0 +1,8 @@
+
+## Stakeholder map
+
+The stakeholder map for this report is drawn from published accounts and is presented in Chapter 7. The map identifies the government, the registry and the traditional authorities, the private sector, civil society, donors, and the academic community. The report shows that each stakeholder group has a different definition of success: the government wants administrative efficiency and control of the land market; the private sector wants a reduction in due diligence costs; civil society wants inclusion of the customary majority; donors want measurable poverty impact. The map is a tool for the reader, not a substitute for the country profiles, and it is designed to be used with the barriers-to-mitigation table in Chapter 7.
+
+## How to read this report
+
+The report is organised so that the country profiles can be read independently of the thematic chapters. Each profile follows the same structure: context, deployment status, stakeholder perspectives, observed outcomes, and projected benefits. The profile ends with a one-sentence summary of the dominant barrier. The thematic chapters explain why the observed outcomes diverge from the projected benefits, and the comparative chapter applies the barriers-to-mitigation table to the profiles. The reader who reads the country profiles first will obtain the facts of deployment; the reader who reads the thematic chapters first will obtain the explanations; the reader who reads the report in sequence will obtain the synthesis. All citations are numbered in brackets, and the full list of sources is in the reference section. Word counts for each chapter are provided in the report appendix.

@@ -1,0 +1,95 @@
+# References
+
+ASIC. (2024a). *Report 798: Beware the gap: Governance arrangements in the face of AI innovation*. Australian Securities and Investments Commission.
+
+ASIC. (2024b). *ASIC warns governance gap could emerge in first report on AI adoption by licensees* (Media release 24-238MR). Australian Securities and Investments Commission.
+
+Ben David, D., Resheff, Y. S., & Tron, T. (2021). Explainable AI and adoption of financial algorithmic advisors: An experimental study. In *Proceedings of the 2021 AAAI/ACM Conference on AI, Ethics, and Society* (pp. 390–400). Association for Computing Machinery. https://doi.org/10.1145/3461702.3462565
+
+Burrell, J. (2016). How the machine 'thinks': Understanding opacity in machine learning algorithms. *Big Data & Society, 3*(1). https://doi.org/10.1177/2053951715622512
+
+Cao, X. (2025). Building trust in robo-advisory: Technology, firm-specific and system trust. *Qualitative Research in Financial Markets, 18*(2), 408–.
+
+Castelo, N., Bos, M. W., & Lehmann, D. R. (2019). Task-dependent algorithm aversion. *Journal of Marketing Research, 56*(5), 809–825.
+
+Chevrier, M., Corgnet, B., Guerci, E., & Rosaz, J. (2026). *Trusting the unintelligible? Linguistic complexity and the adoption of financial advice* (SSRN Working Paper 7683186). Social Science Research Network.
+
+Consumer Reports. (2025). *Artificial intelligence in financial services survey: 2025 survey results*. Consumer Reports.
+
+Canadian Securities Administrators. (2024). *CSA Staff Notice 11-348: The use of artificial intelligence in capital markets activities*. Canadian Securities Administrators.
+
+Dietvorst, B. J., Simmons, J. P., & Massey, C. (2015). Algorithm aversion: People erroneously avoid algorithms after seeing them err. *Journal of Experimental Psychology: General, 144*(1), 114–126.
+
+Edelman. (2025a). *Edelman Trust Barometer 2025*. Edelman.
+
+Edelman. (2025b). *Edelman Trust Barometer 2025 flash poll: Five nations*. Edelman.
+
+European Commission. (2025). *Special Eurobarometer 531: Artificial intelligence and the future of work* (February 2025). European Commission.
+
+Financial Conduct Authority. (2022). *PS22/9: A new Consumer Duty* (Policy statement) and *FG22/5: Final non-handbook guidance for firms on the Consumer Duty*. Financial Conduct Authority.
+
+FINRA. (2020). *Artificial intelligence in the securities industry*. Financial Industry Regulatory Authority.
+
+FINRA Foundation. (2024). *The machines are coming (with personal finance information). Do we trust them?* FINRA Investor Education Foundation.
+
+FINRA Foundation. (2025). *Financial capability in the United States: Results from the FINRA Foundation's National Financial Capability Study* (6th ed.). FINRA Investor Education Foundation.
+
+Hari, S. (2026). *Financial literacy, trust, and receptivity to AI financial advice: Evidence from the 2024 National Financial Capability Study* (SSRN Working Paper). Social Science Research Network.
+
+Hoff, K. A., & Bashir, M. (2015). Trust in automation: Integrating empirical evidence on factors that influence trust. *Human Factors, 57*(2), 407–434.
+
+International Organization for Standardization & International Electrotechnical Commission. (2023). *ISO/IEC 42001:2023: Information technology — Artificial intelligence — Management system*. ISO.
+
+IOSCO. (2021). *Artificial intelligence and machine learning in securities*. International Organization of Securities Commissions.
+
+Lee, J. D., & See, K. A. (2004). Trust in automation: Designing for appropriate reliance. *Human Factors, 46*(1), 50–80.
+
+Lin, J. T., Bumcrot, C., Valdes, O., Mottola, G., Ganem, R., Sarver, S., Kieffer, C., McLaughlin, R., Walsh, G., & Lusardi, A. (2025). *Financial capability in the United States: Results from the FINRA Foundation's National Financial Capability Study* (6th ed.). FINRA Investor Education Foundation.
+
+Logg, J. M., Minson, J. A., & Moore, D. A. (2019). Algorithm appreciation: People prefer algorithmic to human judgment. *Organizational Behavior and Human Decision Processes, 151*, 90–103.
+
+Longoni, C., Bonezzi, A., & Morewedge, C. K. (2019). Resistance to medical artificial intelligence. *Journal of Consumer Research, 46*(4), 629–650.
+
+Monetary Authority of Singapore. (2026). *Guidelines on the use of artificial intelligence in financial services*. Monetary Authority of Singapore.
+
+Nourallah, M., Öhman, P., & Amin, M. (2023). No trust, no use: How young retail investors build initial trust in financial robo-advisors. *Journal of Financial Reporting and Accounting, 21*(1), 60–82.
+
+National Institute of Standards and Technology. (2023). *Artificial intelligence risk management framework (AI RMF 1.0)* (NIST AI 100-1). U.S. Department of Commerce. https://doi.org/10.6028/NIST.AI.100-1
+
+Pew Research Center. (2023). *Americans and artificial intelligence: Views on technology and society*. Pew Research Center.
+
+Plotkina, D., Orkut, H., & Karageyim, M. A. (2024). Give me a human! How anthropomorphism and robot gender affect trust in financial robo-advisory services. *Asia Pacific Journal of Marketing and Logistics, 36*(10), 2689–2705.
+
+PwC. (2024). *Voice of the consumer survey: Artificial intelligence and financial services*. PricewaterhouseCoopers.
+
+Reiter, M. (2026). AI-based financial advice: Who is interested? *Journal of Financial Planning, 39*(7), 54–71.
+
+Securities and Exchange Commission. (2019a). *Commission interpretation regarding standard of conduct for investment advisers* (Release No. IA-5248). U.S. Securities and Exchange Commission.
+
+Securities and Exchange Commission. (2019b). *Regulation best interest: The broker-dealer standard of conduct* (Release No. 34-86031). U.S. Securities and Exchange Commission.
+
+Securities and Exchange Commission. (2020a). *Staff statement: The use of artificial intelligence by broker-dealers and investment advisers*. U.S. Securities and Exchange Commission.
+
+Securities and Exchange Commission. (2023). *Conflicts of interest associated with the use of predictive data analytics by broker-dealers and investment advisers* (Proposing Release No. 34-97990). U.S. Securities and Exchange Commission.
+
+The Differential Effects of AI Abstention on Advice Acceptance. (2026). *arXiv preprint arXiv:2610.27258*. arXiv.
+
+Wachter, S., Mittelstadt, B., & Floridi, L. (2017). Why a right to explanation of automated decision-making does not exist in the GDPR. *International Journal of Law in the Information Technology, 33*(4), 279–303.
+
+YouGov. (2025). *Britons might use AI in financial service but not for advice*. YouGov.
+
+Which? (2025). *Consumer use and attitudes towards AI search tools*. Which?
+
+Regulation (EU) 2024/1689 of the European Parliament and of the Council of 13 June 2024 laying down harmonised rules on artificial intelligence (Artificial Intelligence Act). *Official Journal of the European Union, L 2024/1689*.
+
+IMF. (2021). *Powering the digital economy: Opportunities and risks of artificial intelligence in finance*. International Monetary Fund.
+
+McKinsey & Company. (2024). *The state of AI in early 2024: Gen AI adoption surges and starts to generate monetary benefits*. McKinsey & Company.
+
+OECD. (2019). *Recommendation of the Council on artificial intelligence* (OECD/LEGAL/0449). Organisation for Economic Co-operation and Development.
+
+UNESCO. (2021). *Recommendation on the ethics of artificial intelligence*. UNESCO.
+
+Financial Stability Board. (2017). *Artificial intelligence and machine learning in financial services*. Financial Stability Board.
+
+Financial Stability Board. (2024). *Artificial intelligence and machine learning in financial services: Market developments and financial stability implications*. Financial Stability Board.

@@ -1,0 +1,135 @@
+# 4. Cost structures
+
+## 4.1 What a landed cost contains
+
+A cross-border landed cost is longer than the sum of freight and duty. It typically includes the goods value, inbound freight and insurance, customs brokerage and clearance, duty and import VAT, domestic distribution to the fulfilment node, inbound handling, storage, pick-and-pack, outbound transport and last-mile delivery, payment and platform fees, and the cost of returns. Each component behaves differently. Goods value is largely exogenous to the fulfilment model, though it affects the duty base. Freight and duty scale with weight, value and route. Handling and pick-and-pack scale with orders and units. Storage scales with volume and dwell time. Returns scale with return rate and processing complexity.
+
+The distinction that matters for an independent retailer is between costs that scale with volume and costs that are fixed or semi-fixed. A 3PL contract usually converts much of the fixed cost into a per-order or per-cubic-metre charge, but it may retain fixed elements such as minimum monthly spend, integration fees or a dedicated-account charge. Self-fulfilment keeps the fixed costs in-house. Drop-shipping removes most fixed costs but may carry a per-order supplier fee and a less favourable unit price because the retailer loses volume purchasing.
+
+Table 1 sets out the main cost components, who typically bears them, and what varies by model. The table is descriptive; it is not a cost allocation for any specific company.
+
+[[TABLE:1]]
+
+[[FIG:fig1_cost.png|Figure 1. Illustrative total fulfilment cost bands per order for a mid-tier apparel order with a retail price of GBP 60. The bands are the author's estimate, built from published fee structures and the cost components discussed in Section 4; they are not quoted prices.|Source: Author's estimate, based on published fee schedules and the cost components discussed in Section 4. Figures are illustrative and exclude goods cost.]]
+
+## 4.2 Fixed cost, variable cost and the volume curve
+
+The economics of fulfilment are convex at low volume and closer to linear at high volume. At low volume, a self-fulfilment operation cannot absorb rent, labour and technology across enough orders, so the cost per order is high. A 3PL may charge minimum volumes that make it equally unattractive below a threshold. Drop-shipping has the lowest fixed cost but a higher per-order cost and a weaker unit price, so it can be cheaper only when the alternative is carrying unsold stock.
+
+This creates a classic volume-zone problem. A brand may be better off with 3PL at 2,000 orders per month and self-fulfilment at 20,000, or the reverse, depending on space and labour costs. The crossover is not universal. It depends on the local cost of space, the skill level required for garment handling, the value of the inventory and the cost of capital.
+
+Storage deserves separate attention because it is often the least visible cost. Inventory held for a season occupies space for months, and the cost includes the capital tied up, the insurance, the risk of obsolescence and the opportunity cost of the floor space. A model that reduces outbound cost but increases inventory holding may increase total cost. This is why returns and obsolescence belong in the same analysis as outbound freight.
+
+## 4.3 An illustrative worked example
+
+The following example is an illustration of method, not a quotation from any company. It assumes a mid-tier apparel order with a retail price of GBP 60, a goods cost of 40 per cent of retail, an inbound freight and duty load of 12 per cent of the goods cost, and an outbound and handling cost that varies by model. It assumes a 22 per cent return rate, consistent with the ICSC apparel finding (ICSC, 2024), and a net recovery of 60 per cent of the original retail price on a returned item after processing and reselling costs. VAT is treated as a pass-through for simplicity; in practice it affects cash flow and registration requirements.
+
+Under those assumptions, the gross margin before fulfilment and returns is 36 per cent of retail, or GBP 21.60. If outbound and handling cost GBP 6.00, the contribution before returns is GBP 15.60. A return rate of 22 per cent with a net recovery of 60 per cent means the expected loss on returned items is 40 per cent of retail plus the processing cost, which can consume a large share of the contribution. The arithmetic shows why return rate, not outbound rate, is often the decisive variable. The specific numbers are illustrative; the structure - margin minus outbound cost minus expected return loss - is the point.
+
+## 4.4 What the evidence shows
+
+The public evidence points in several consistent directions. First, network scale reduces delivery and handling cost per order. Marks & Spencer reported delivery cost reductions of up to 58 per cent after expanding its continental European online business onto ZEOS, alongside return processing times falling from up to 35 days to eight days (WWD, 2026). Second, asset-light models avoid warehouse capital but depend on provider reliability. Farfetch's 20-F describes a marketplace that aggregates supply from many sources while relying on third-party warehousing, carriers and transportation providers, and identifies dependence on those providers as a risk (Farfetch Holdings, 2021). Third, fulfilment expense can rise faster than revenue when a model changes. Fashion United reported that Shein's US revenue fell 14 per cent to USD 2.04 billion in the quarter, while fulfilment expenses rose 47.70 per cent year on year (Fashion United, 2026). That is a reminder that fulfilment cost is not fixed by the model label; it reflects volume, service level, returns and mix.
+
+Zalando's own description of its network provides a scale reference: after the January 2026 adjustments, the group's logistics network was to comprise 14 fulfilment centres across seven countries, following the closure of the Erfurt site and the discontinuation of three externally operated warehouses (Zalando SE, 2026a). The company framed the change as a response to demand and as part of an ecosystem strategy, with ZEOS offering partners access to the network. The strategic point is that a marketplace or platform can reshape its fulfilment footprint without the brand owning the assets, but the brand's cost and service level then depend on the platform's network decisions.
+
+## 4.5 Cost by model: a descriptive comparison
+
+Self-fulfilment has the highest fixed-cost intensity and the greatest potential for low variable cost at high density. It is most credible where the retailer already has suitable space, skilled labour and a stable order flow. Its cost advantage is largest for bulky, low-value or high-density items where handling automation matters.
+
+3PL has the most balanced cost structure for an independent: variable costs, shared fixed costs and access to specialist labour and technology. Its cost disadvantage is the provider's margin and the possibility of minimum volumes or poor integration. It is most credible when the brand needs multiple markets or seasonal peak capacity.
+
+Drop-shipping has the lowest fixed cost and the highest per-order cost in many cases. Its economic case rests on avoiding inventory and storage, which is decisive for long-tail catalogues and test launches. Its cost disadvantage is compounded by lower supplier pricing power and, often, higher return costs.
+
+Hybrid arrangements have the highest coordination cost but can achieve the best average cost by placing each item in the right node. Their cost advantage is real but fragile: it depends on data quality and on the brand's ability to reconcile multiple inventory positions.
+
+Marketplace fulfilment often has a low marginal cost because the provider absorbs fixed costs across many sellers. The brand may pay a commission and fulfilment fees that appear higher than a negotiated 3PL rate, but the comparison is not like-for-like when the platform also provides demand, payment and customer service. The relevant comparison is total contribution, not logistics cost alone.
+
+# 5. Delivery-time trade-offs
+
+## 5.1 What determines transit time
+
+Transit time is the product of distance, mode, inventory position, service level and border handling. A retailer holding stock in the consumer's country can offer one- to three-day delivery with a domestic carrier. A retailer shipping from Asia may offer seven to fifteen days on an economical parcel and three to six days on air or expedited freight. A marketplace with local stock can offer both speed and scale, but only for the SKUs it stocks.
+
+Customs adds a variable component that is not visible in the transit time of the transport leg. Clearance can take minutes in a fully digitalised flow and days when documentation is incomplete or the consignment is selected for inspection. The EU's new Customs Data Hub is intended to improve risk assessment and reduce delays, but it will not eliminate variability for non-compliant senders (European Commission, 2026c).
+
+## 5.2 Evidence on speed and cost
+
+DHL's case study of ASOS describes a blended transport model: new markets used a standard network option with transit times of around three to five days, while mature, high-volume markets used direct injection with freighted flows to the destination country (DHL eCommerce, n.d.). The example shows the central trade-off. Standard network service is cheaper because it consolidates with other shipments; direct injection is faster but more expensive because it prioritises the lane.
+
+Zalando's ZEOS network reports that it can reach 90 per cent of EU customers in less than 16 hours of driving time (WWD, 2026). That is a statement about road distance and network density, not a guarantee of door-to-door delivery time. It is nevertheless relevant to independent retailers because it shows the scale of investment required to support fast continental delivery. A brand using ZEOS or a comparable network can access that density; a brand shipping directly from Asia cannot.
+
+Inditex's logistics data provide a different reference point: European shops received goods in an average of 24 hours, while the Americas and Asia received them in 48 hours, and air transport accounted for 36 per cent of outflows, up from 20 per cent in 2010 (Investigaciones Geográficas, 2014). The case is about a vertically integrated leader with dedicated hubs, but the principle generalises: speed is purchased through inventory position, mode choice and airport access.
+
+transcosmos describes a one-stop service that includes fulfillment from receipt through shipping, plus returns and customs paperwork, across 46 countries and 169 regions (transcosmos, n.d.). The service does not publish transit-time guarantees in the material reviewed. Its relevance is that cross-border fulfilment can be packaged as an integrated service rather than a collection of freight contracts, which reduces the retailer's administrative burden even where the headline transit time is longer than a domestic option.
+
+## 5.3 The speed-cost curve
+
+Fulfilment cost per order generally falls as service level falls, because consolidation and slower modes reduce cost per parcel. The relationship is not linear: the first day of speed reduction can be cheap, while the last day can be expensive. For fashion, the relevant question is what the customer will tolerate. A dress that arrives late may be returned; a basic item that arrives in five days may be acceptable.
+
+The trade-off is also spatial. In dense markets, the cost of a fast service is low because carriers have capacity and routes. In sparse markets, the same service may be expensive or unavailable. This is why a single service-level promise across all markets is usually uneconomic. Independent retailers are better served by tiered promises: fast delivery for metro customers and best sellers, economical delivery for long-tail items and less time-sensitive categories.
+
+## 5.4 Table and figure
+
+Table 2 summarises the delivery-time trade-off by model. It is a qualitative comparison supported by the examples cited; it is not a measured service-level dataset.
+
+[[TABLE:2]]
+
+Figure 3, in Section 8, shows the compliance timeline that interacts with speed, because border handling is part of the delivery journey.
+
+# 6. Return-handling complexity
+
+## 6.1 Why fashion returns are structurally high
+
+Online apparel returns are driven by fit and expectation rather than by defect. Coresight Research found that 53 per cent of apparel decision-makers named size or fit as the top reason for online apparel returns, based on a survey of 100 decision-makers at US-based apparel brands and retailers for the twelve months to 6 March 2023 (Coresight Research, 2023). McKinsey (2021) reported that 70 per cent of returns in its apparel survey were caused by poor fit or style. ICSC (2024) found that 87 per cent of consumers who overbuy online do so with apparel to try things on at home and return what they do not want.
+
+These figures are not isolated. They reflect a structural feature of apparel: the fit of a garment cannot be fully conveyed in a two-dimensional image. Shoppers therefore buy multiple sizes or styles and return the ones that do not work. The behaviour is rational for the consumer and costly for the retailer. It is also influenced by return policy: free returns and generous windows increase conversion but increase return rates, as ICSC's finding that 82 per cent of respondents said return policies influence their purchase decision demonstrates.
+
+## 6.2 Published rates
+
+The rates vary by what is measured. Coresight estimated 24.4 per cent of US online apparel orders returned in the twelve months to March 2023 (Coresight Research, 2023). ICSC's 2024 survey found that apparel retailers had 22 per cent of products bought online returned, against 6.2 per cent for in-store purchases (ICSC, 2024). NRF and Appriss Retail reported 17.6 per cent of online retail merchandise returned in 2023, or USD 247 billion, against 10.02 per cent for pure in-store returns (NRF, 2023). The NRF and Happy Returns 2024 report estimated that 16.9 per cent of annual sales would be returned in 2024, with online return rates 21 per cent higher than overall return rates (NRF & Happy Returns, 2024).
+
+Zalando's public statement that about half of the items it ships are returned across its markets is a useful reminder that averages conceal category and customer differences. Zalando counts items, so a customer who orders two sizes and keeps one counts as a return. Coresight counts orders, and NRF counts sales value. The denominators are not interchangeable, which is why the report presents them side by side rather than averaging them (see Figure 2).
+
+## 6.3 The cost of a return
+
+Return cost is not just the price of shipping the item back. Research on B2C returns in Milan estimated an average unitary return cost of EUR 2.78, with collection density and travel speed as the main variables (Seghezzi et al., 2021). The figure is specific to the study's market and cost boundary, but it establishes the order of magnitude: a return can cost a substantial fraction of an item's price once transport, handling and recovery are included.
+
+There is also a working-capital cost. A returned item is unavailable for sale while it is in transit and in the warehouse. If it is graded, repacked or discounted, the recovery is less than the original price. If it is damaged or out of season, the recovery may be close to zero. The cost of the return is therefore the sum of transport, processing, recovery loss and the time the capital is tied up.
+
+## 6.4 Returns by model
+
+Self-fulfilment gives the retailer the most control over returns grading and restocking, but it must provide the space, labour and systems. It is most attractive for high-value items and for brands whose returns operation can be managed in-house. 3PL processing can be efficient because the provider handles volume and has grading expertise, but its process may be optimised for throughput rather than recovery value; contract terms should specify grading criteria, restock timelines, who bears transport and who is liable for loss.
+
+Drop-shipping is the weakest model for returns. The retailer must coordinate with the supplier or a local intermediary, and the supplier may refuse returns or charge restocking fees. A return address in another country is a significant disincentive and can increase abandonment at the point of sale; for fit-sensitive apparel, drop-shipping can convert a return into a lost sale. Hybrid arrangements can match the channel to the item: best sellers returned to a local 3PL or store, long-tail items to the supplier or disposed of. The complexity is operational, but the economic logic is sound.
+
+Marketplace fulfilment often includes a returns process built into the platform, which can be convenient for the consumer and efficient for the platform. The brand may have less control over grading and refund timing, and may not see the full cost until the platform statement. The platform's returns rate is also aggregated across sellers, so the brand cannot use it to diagnose its own fit or description problems.
+
+## 6.5 What the evidence implies
+
+Three implications follow. First, returns should be modelled as a cost centre with its own service level, not as a residual of outbound operations. Second, the choice of returns location is as important as the choice of outbound location. Third, brands should measure returns by SKU, size and reason, because the aggregate rate hides the categories that destroy margin. A brand with a 20 per cent overall return rate may have a 50 per cent rate on a poorly described shoe, and the fix is product information and sizing, not logistics.
+
+[[TABLE:3]]
+
+[[FIG:fig2_returns.png|Figure 2. Published return rates by channel and category in the United States. The figures use different denominators: orders, items and sales value. They are shown side by side to illustrate the gap between online and in-store returns, not to be averaged.|Source: Coresight Research (2023); ICSC (2024); NRF and Appriss Retail (2023); NRF and Happy Returns (2024).]]
+
+# 7. Brand control
+
+## 7.1 What control means
+
+Brand control covers who owns the customer relationship and data; who controls packaging and unboxing; who speaks to the customer when something goes wrong; who sets the returns policy; who controls price presentation; and who can act on a quality or safety issue. These are distinct: a brand may have control in one area and none in another.
+
+## 7.2 Data and the customer relationship
+
+The most consequential issue is data. Selling through a contracted 3PL usually gives the retailer order data, contact details and transaction history. Selling through a marketplace often means the platform owns the relationship and gives the seller limited data, which affects marketing, service recovery and the ability to build a first-party audience. Marketplace growth can therefore build a business the brand does not fully own, creating switching risk and exposure to fee, rule and visibility changes the brand cannot influence. This is a strategic risk, not an operational one.
+
+## 7.3 Presentation, pricing and marketplace rules
+
+Self-fulfilment and a brand-controlled 3PL can accommodate custom packaging, inserts and branded tape; marketplace fulfilment standardises packaging, which protects efficiency but dilutes the unboxing experience that is part of the product in fashion. Marketplaces also control price presentation, promotions and reviews, and can change fees without the brand's consent. The counter-argument is cost and consistency: custom packaging raises cost per order and can slow handling. For an independent, the practical rule is to treat marketplace channels as complementary unless the brand has accepted the platform's terms as core.
+
+## 7.4 Risk and recovery
+
+Control also determines the ability to respond. If a batch is misdescribed, the wrong size ships or a classification is wrong, the brand needs the data and authority to act. A 3PL can execute a recall or re-route only if the brand specified the process and retained the information; a marketplace may act, but on its own timeline and within its own policies. This is where Yurt, Sorkun and Hsuan (2023) is useful: outsourcing benefits depend on managing interdependencies among service elements. A brand that outsources logistics but keeps customer service may create a gap with no one owning the end-to-end experience. The fix is contract design and shared metrics, not a different model label.
+
+## 7.6 Control by model
+
+The control implications differ by model, and they are consolidated in the comparative matrix in Section 10 (Table 6). Self-fulfilment and a brand-controlled 3PL offer the most control over data, presentation and service recovery. Drop-shipping and marketplace fulfilment offer the least, because a third party controls the customer interface or the parcel. Hybrid arrangements sit in between, with control varying by item and by contract. The purpose of the distinction is to make the trade-off visible: control is not free, and models that offer high control impose operational demands on the retailer.

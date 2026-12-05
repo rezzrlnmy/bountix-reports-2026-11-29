@@ -1,0 +1,108 @@
+# 8. Regulatory and customs factors
+
+## 8.1 Why regulation shapes model choice
+
+Regulatory and customs factors determine where stock can sit, who is liable for tax, what documentation is required and what happens at the border. They do not choose a fulfilment model by themselves, but they change the relative cost of each model. A model that ships low-value parcels directly from a distant factory is more exposed to de minimis changes than one that holds stock in a regional warehouse. A model that sells through a marketplace may have the platform acting as a deemed supplier, which shifts VAT collection. A model that self-fulfils may need local registration or a local entity. The result is that compliance is not a separate workstream; it is a design input.
+
+## 8.2 The European Union
+
+The EU's VAT e-commerce reform, effective 1 July 2021, removed the VAT exemption for imports and introduced the Import One-Stop Shop (IOSS), which allows non-EU sellers to collect and remit VAT through a single registration instead of registering in every member state. The IOSS has raised more than EUR 21 billion in VAT since its introduction (European Commission, 2026a). Until now, the scheme applied only to consignments with an intrinsic value of up to EUR 150, and the same threshold governed the customs duty exemption.
+
+That changed on 1 July 2026. Council Regulation (EU) 2026/382 abolished the duty exemption for low-value consignments and introduced a temporary customs duty of EUR 3 per item on consignments with an intrinsic value of up to EUR 150, applicable to distance sales of imported goods regardless of the VAT regime used. The charge applies until 1 July 2028, after which normal customs duties apply depending on the product (European Commission, 2026b). On 9 November 2026, the Council reached a general approach to remove the EUR 150 threshold for the VAT IOSS as well, aligning VAT with the new customs framework. The new rules are expected to apply from 1 July 2028, when the EU Customs Data Hub is operational, with Member States required to transpose by 30 June 2028. The Commission will review the scheme by 1 December 2030 (European Commission, 2026a).
+
+The practical effect is a two-stage change. In the first stage, low-value parcels pay a small flat duty, which raises the cost of direct-from-factory and drop-ship flows but does not eliminate them. In the second stage, the IOSS threshold disappears, so sellers that have not registered must either register for import VAT in each member state or rely on the deemed-supplier rules. The latter favours marketplaces and large platforms, because they can administer collection at scale. For an independent retailer, the decision is whether to hold stock in the EU, register through an intermediary, or accept a marketplace's fulfilment.
+
+## 8.3 The United States
+
+The US had long allowed de minimis entry under Section 321 of the Tariff Act of 1930, which permitted duty-free importation of articles valued at USD 800 or less. The Trump Administration suspended de minimis treatment for products from the People's Republic of China and Hong Kong from May 2025, and for all countries from 29 August 2025 under Executive Order 14324. The Congressional Research Service reports that Customs and Border Protection collected more than USD 1 billion in duties on more than 246 million low-cost shipments between May and December 2025 (Congressional Research Service, 2025).
+
+The FY2025 reconciliation law, P.L. 119-21, enacted in July 2025, repealed Section 321 for all commercial shipments effective 1 July 2027. In the interim, CBP permitted a flat-duty calculation based on country-specific tariff thresholds: less than 16 per cent ad valorem, USD 80 per package; 16 to 25 per cent, USD 160; and above 25 per cent, USD 200. That option was available only until February 2026, after which ad valorem assessment became the only acceptable method (U.S. Customs and Border Protection, 2025).
+
+The effect is similar to the EU but larger in scale because the US market is high-value and high-volume for fashion. Direct parcel flows from Asia become more expensive, and the case for local inventory or a US 3PL strengthens. A marketplace may absorb some of the change through its own import and clearance operations, but a seller that ships directly should model duty, brokerage and potential delays as a recurring cost rather than a one-off.
+
+## 8.4 Australia
+
+Australia has applied goods and services tax to imported low-value goods with a customs value of A$1,000 or less since 1 July 2018. Non-resident businesses that meet the A$75,000 registration threshold must register, charge GST and lodge returns. For consignments of A$1,000 or less, the seller collects and remits GST; for consignments over A$1,000, GST, duty and clearance charges are payable by the importer at the border. Goods in a consignment of A$1,000 or less require a self-assessed clearance (Australian Taxation Office, 2024).
+
+The planning unit is the consignment, not the individual item. Multiple low-value goods shipped together are aggregated, so splitting an order into several parcels to stay below the threshold does not avoid the tax and may create clearance risk. The rule encourages a simpler flow: one consignment per order, with the seller registered and collecting GST where applicable.
+
+## 8.5 The United Kingdom
+
+The UK Global Tariff sets a third-country duty of 12 per cent on many apparel lines, with 20 per cent import VAT payable on the customs value plus duty. Preferential rates can reduce duty to zero where a trade agreement or a developing-countries scheme applies and valid proof of origin is supplied. For cotton T-shirts (commodity code 6109 10 00 10) and men's cotton denim trousers (6203 42 31 00), the UK Global Tariff rate is 12 per cent from China and other non-preferential origins, while Bangladesh, Cambodia, Pakistan, Sri Lanka, Vietnam, Turkey and EU-origin goods can qualify for 0 per cent under the relevant scheme; Indonesia faces 9.6 per cent under the standard tier, and India moved to a preferential rate from 15 July 2026 under the UK-India agreement (HM Revenue & Customs, 2026).
+
+The key point for fulfilment is that origin is a supply-chain fact, not a logistics choice. A UK 3PL cannot avoid import duty on stock imported from China, and moving stock to a UK warehouse changes timing and risk, not the duty rate. Classification matters as well: apparel is fragmented across commodity codes, and a misclassification can create duty or penalty exposure. For independent retailers sourcing from multiple countries, the practical implication is to obtain origin documentation and classification advice before scaling, and to factor duty into the landed-cost model rather than treating it as a border surprise.
+
+## 8.6 Japan and China
+
+Japan is a market where one-stop cross-border providers are well established. transcosmos offers fulfillment that includes receipt, picking, packing, shipping, customer support, customs paperwork and returns, with clients able to operate their own cross-border business, use the provider's channels, or both, across 46 countries and 169 regions (transcosmos, n.d.). AmazonGlobal provides a similar convenience function for eligible purchases made on Amazon sites outside Japan. The model suits brands that want local market access without building a Japanese operation, but the public evidence does not disclose the mix of independent fashion brands using it.
+
+China is both a sourcing base and a large cross-border market. In 2024, China's cross-border e-commerce exports reached 2.15 trillion yuan, up 16.9 per cent year on year, while total cross-border trade volume reached 2.71 trillion yuan; cross-border e-commerce imports and exports reached 2.63 trillion yuan (Xinhua, 2025). Shein's model illustrates the direct-from-factory end of the spectrum: a large-scale automated test-and-reorder process, production batches of roughly 100 to 200 units, replenishment within about five days, and shipments to around 160 markets, with central warehouses in mainland China accounting for over 90 per cent of net revenues (Fashion United, 2026). The same reporting noted that fulfilment expenses rose 47.70 per cent year on year in a quarter in which US revenue fell 14 per cent to USD 2.04 billion.
+
+## 8.7 Table 4: regulatory thresholds
+
+Table 5 compares the main thresholds and dates across the markets covered. It is a summary of the sources cited; it is not legal advice, and thresholds can change.
+
+[[TABLE:4]]
+
+[[FIG:fig3_timeline.png|Figure 3. De minimis and low-value import compliance milestones. The chart shows dates on which the rules discussed in Section 8 changed or are scheduled to change; it is not a forecast of future policy.|Source: European Commission (2026a, 2026b, 2026c); U.S. Customs and Border Protection (2025); Congressional Research Service (2025); Australian Taxation Office (2024).]]
+
+## 8.8 Implications for model selection
+
+First, regulatory thresholds should be variables in the network model, not fixed assumptions: a 2026 cost plan should model 2027 and 2028 scenarios. Second, local stock generally reduces exposure to direct-parcel duties and delays, but increases working capital and requires local compliance. Third, marketplaces can absorb compliance complexity through deemed-supplier or platform-fulfilment arrangements, but the brand should verify who is liable and what data it receives. Fourth, origin and classification belong in the sourcing process. Fifth, decisions made in 2026 will shape the cost structure for several years, particularly for US and EU direct flows.
+
+# 9. Country and retailer evidence
+
+The brief requires case studies and publicly reported examples from at least six countries across three continents. This section covers seven markets: the United Kingdom, Germany, the Netherlands, Spain, the United States, China and Japan. The examples are illustrative of models, not a representative sample of independent retailers. Where a company is large or publicly listed, its disclosures are more detailed than those of a small independent brand; the evidence therefore describes the logic of the model as well as the firm's experience.
+
+## 9.1 United Kingdom
+
+ASOS is the clearest example of a retailer that separates fulfilment models by ownership. Its business describes three options for partner brands: Partner Fulfils, in which the partner holds stock and fulfils directly; ASOS Fulfilment Services, in which ASOS holds stock and manages delivery and returns; and first-party retail, in which ASOS owns the stock. ASOS operates fulfilment centres in Barnsley in the UK and Berlin in Germany, with a smaller site in Dallas, Texas, for US customers (ASOS plc, 2025). Its relationship with GXO Logistics, which has operated the Barnsley hub since 2013, was extended to 2034 and covers more than 16 million customers served annually (Retail Gazette, 2026).
+
+boohoo illustrates the tension between domestic scale and international expansion. DHL Supply Chain was selected in 2022 to operate boohoo's first US distribution centre, a 1.1 million-square-foot facility in Elizabethtown, Pennsylvania, expected to hire about 1,000 associates in its first year; the company had served the US from the UK since 2006 (DHL Supply Chain, 2022). In the year to 28 February 2025, continuing operations reported revenue of GBP 790.3 million, an operating loss of GBP 241.4 million and distribution costs of GBP 161.7 million before exceptional items; the accounts also recorded a GBP 2.7 million stock provision for the US warehouse closure and GBP 26.9 million for UK stock clearance (Boohoo Group, 2025). In March 2025 the group began trading as Debenhams Group, using the Debenhams marketplace model as a blueprint (Boohoo, n.d.). The case shows that a 3PL can enable a market entry, but that the entry can carry integration costs and inventory risk that exceed the benefits in the short term.
+
+## 9.2 Germany
+
+Zalando is the dominant European example of a platform that owns a logistics network and opens it to partners. In January 2026 it announced that it would close its Erfurt fulfilment centre, where around 2,700 employees had worked for over a decade, and discontinue operations at three warehouses operated by external providers. After the changes, the Zalando Group network was to comprise 14 fulfilment centres across seven countries, serving more than 60 million customers across 29 markets (Zalando SE, 2026a).The company framed it as a response to demand and as part of an ecosystem strategy.
+
+ZEOS operates a network of 14 fulfilment centres, around 29 return centres and three inbound distribution centres, and reports that it can reach 90 per cent of EU customers in less than 16 hours of driving time (WWD, 2026). Marks & Spencer expanded the partnership to cover its entire online direct-to-consumer business in continental Europe across 22 markets, including France, the Netherlands, Germany and Spain; the retailer reported demand increases, conversion improvements, delivery cost reductions of up to 58 per cent, and return processing times falling from up to 35 days to eight days (WWD, 2026). The German market therefore illustrates both the scale of platform-owned logistics and the returns efficiency that can follow from a dedicated network.
+
+
+
+## 9.3 Netherlands
+
+The Netherlands appears in the evidence in two ways: as a logistics node for European networks and as a market served by marketplace fulfilment. Farfetch's 20-F describes a fulfilment solution using third-party logistics warehouses in Italy, the United Kingdom and the United States, with a new warehouse in the Netherlands planned to become operational in 2021, and states that the platform enables partners to ship to consumers in 190 countries and territories (Farfetch Holdings, 2021). That is an asset-light model in which the brand or marketplace controls the commercial relationship while third parties hold and move inventory.
+
+The Marks & Spencer-ZEOS example includes the Netherlands among its 22 markets, and reports the delivery cost and returns improvements described above. The Dutch example therefore shows a hybrid at the market level: a UK-born retailer using a German-headquartered platform's network, with local return and delivery integration, to serve a small, dense market.
+
+## 9.4 Spain
+
+Inditex provides the strongest public evidence on the economics of regional density. Its Zaragoza logistics hub, opened in 2003, can store 34 million garments, distribute 360 million garments and operate with more than 900 people at a time; it is capable of distributing 80,000 garments an hour and delivering to destinations within a maximum of 48 hours (Investigaciones Geográficas, 2014). European shops received goods in an average of 24 hours, while the Americas and Asia received them in 48 hours. Air transport accounted for 15 per cent of inflows from Asia and 36 per cent of outflows, and European shops were the destination of about 60 per cent of goods. The case is not a template for an independent retailer: it requires dedicated hubs, vertical integration and capital. It does demonstrate the principle that a regional hub can compress lead times and support frequent replenishment, and that air freight is used selectively to manage distance rather than as a default.
+
+## 9.5 United States
+
+The US evidence combines local 3PL expansion, marketplace fulfilment and the de minimis transition. ASOS uses a smaller Dallas site to serve US customers from its European network, while boohoo built a US distribution centre with DHL. Amazon's FBA programme allows sellers to store inventory in Amazon's network and have Amazon handle picking, packing, delivery and returns; Amazon states that shipping with FBA costs 70 per cent less per unit than comparable premium options offered by other major US carriers, citing its 2024 Small Business Empowerment Report (Amazon, 2024). That claim should be read in context: it compares FBA shipping with specific premium carrier options, not with every alternative, and it excludes referral fees and other Amazon charges.
+
+The regulatory change is the more consequential development. With de minimis suspended for all countries from 29 August 2025 and Section 321 repealed for commercial shipments from 1 July 2027, a US 3PL or a marketplace with local inventory becomes more attractive than direct shipping from Asia. The cost shift benefits models that hold stock closer to the customer and disadvantages models that rely on low-value direct parcels.
+
+## 9.6 China
+
+Shein is the clearest example of a direct-from-factory model at scale. Its large-scale automated test-and-reorder process uses social and search signals to generate designs, produces small batches and replenishes winners quickly; the company reports around 7,500 contract manufacturers and states that products stored in central warehouses in mainland China represented over 90 per cent of net revenues in 2025 (Fashion United, 2026). It ships to around 160 markets. The model depends on a fragmented supplier network, short replenishment loops and a central logistics hub in China.
+
+An independent brand cannot replicate Shein's scale or supplier base, but it can borrow the logic: test small batches, use real-time demand data, and replenish winners rather than forecasting a full season. The limitation is that the logic works only with suppliers capable of short lead times and with a cost structure that absorbs the risk of small batches. For a brand in Europe or the US, the same logic may be applied through a local 3PL with a local supplier, which is a hybrid rather than pure drop-shipping.
+
+China's cross-border trade data show the scale of the market: exports of 2.15 trillion yuan in 2024, up 16.9 per cent, and cross-border e-commerce imports and exports of 2.63 trillion yuan (Xinhua, 2025). That scale supports the argument that China is not only a sourcing location but a destination for independent brands using local platforms and 3PLs.
+
+## 9.7 Japan
+
+Japan is covered through the one-stop service model rather than through a single retailer case. transcosmos provides fulfillment and cross-border services across 46 countries and 169 regions, including receipt, picking, packing, shipping, customer support, customs paperwork and returns, and allows clients to choose between independent operation and use of its channels (transcosmos, n.d.). The model is relevant to independent fashion retailers because it separates the commercial relationship from the operational execution: the brand keeps its store and brand, while the provider handles the cross-border work.
+
+The public evidence on Japan is thinner than for the UK or Germany. That is a limitation of the desk review, not evidence that the model is uncommon. The report therefore treats Japan as an example of service architecture rather than as a quantified case.
+
+## 9.8 What the country evidence shows
+
+Four patterns emerge. First, local stock is the default for fast, fashion-sensitive apparel, whether held in a company hub, a 3PL facility or a marketplace network. Second, drop-shipping and direct-from-factory supply are most credible for long-tail, test or low-value items, not the core fit-sensitive range. Third, hybrids dominate at portfolio level: a 3PL in Europe, a one-stop provider in Japan and direct supply for the long tail. Fourth, returns infrastructure is a differentiator: the M&S-ZEOS result, with return processing falling from up to 35 days to eight days, shows returns are part of the model, not an afterthought.
+
+Table 5 summarises the country evidence. It is a synthesis of the examples above, not a comparative dataset.
+
+[[TABLE:4]]
+[[TABLE:5]]

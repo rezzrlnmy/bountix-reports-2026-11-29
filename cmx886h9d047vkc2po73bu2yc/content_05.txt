@@ -1,0 +1,73 @@
+#H1 9. Policy and infrastructure enablers
+
+#H2 9.1 Why policy is treated separately
+
+#P Policy and infrastructure are treated separately from corporate practice for a simple reason: they change the rules under which firms operate, and their effects are not attributable to a single retailer's decisions. A law that requires donation, a reporting obligation that improves data, a packaging standard that changes container design and a deposit scheme that creates a return incentive each alter the cost or legality of a behaviour. They can enable a corporate programme, but they can also make it redundant. A report that counted a legal mandate as corporate progress would double-count the same change.
+
+#P The evidence base for policy effects is weaker than the evidence base for corporate operations. Most policy instruments are recent, uneven in implementation and rarely evaluated with a control group. France's donation convention requirement is now a decade old, but the published evidence describes design and early compliance rather than measured reductions in national food waste. Japan's reporting law has improved data, which is a benefit, but data improvement is not the same as waste reduction. The EU regulation is future-dated, and its implementation will depend on member-state authorities and market uptake. The report therefore assesses policy by mechanism and status, not by claimed impact.
+
+#H2 9.2 France: the donation convention requirement
+
+#P France's loi n° 2016-138 of 10 February 2016, part of the Égalité et citoyenneté legislation, prohibits large retailers from destroying edible unsold food and requires supermarkets with a sales area greater than 400 square metres to sign a convention with an association, charity or public authority for food or material recovery. The law prioritises donations to people, then animal feed and composting for material not suitable for human consumption. Non-compliance carries administrative and criminal penalties. The convention model is important because it creates a durable relationship and a defined recipient, rather than relying on a retailer's discretionary choice. It also shifts some of the collection and logistics burden to a professional partner.
+
+#P The law does not require prevention. It regulates the destruction of unsold edible food and the use of a donation channel. A retailer can comply by donating more without reducing orders. The law's contribution is therefore best understood as an infrastructure and liability reform: it makes rescue the default and gives it a legal basis. The evidence of effect is limited because national food-waste statistics are not designed to isolate the law's contribution, and because French retail food volumes have changed over the same period. The law is nevertheless a strong example of how a mandate can create a market for rescue logistics, which is the harder part of the intervention.
+
+#H2 9.3 Japan: reporting and delivery-deadline reform
+
+#P Japan's Food Loss and Waste Reduction Promotion Act (Act No. 19 of 2019) entered into force in 2020. It requires businesses generating 100 tonnes or more of food loss and waste per year to report and have the data verified, establishes a national basic plan and promotes public awareness. The reporting obligation is primarily a data measure. It created a national baseline and a channel for verification, which is valuable in a country where food-waste estimates had been inconsistent. The Act does not set a hard reduction target for each business; the reduction goals are set at the national level against FY2000, with 60 per cent for business and 50 per cent for household waste by FY2030. FY2023 data showed 4.64 million tonnes, split between 2.31 million tonnes of business waste and 2.33 million tonnes of household waste.
+
+#P The more consequential supply-chain reform is the review of delivery deadlines. The Ministry of Agriculture, Forestry and Fisheries has worked with retailers and manufacturers on the so-called one-third rule, which required producers to deliver a set portion of goods three days before the delivery date, and has expanded mitigation to larger and medium-sized supermarkets through risk analysis, demand forecasting and AI pilots. These measures address the structural mismatch between ordering precision and delivery certainty. They are relevant to loop closure because over-ordering and short shelf life are upstream causes of the waste that diversion systems later manage. The evidence is policy and industry practice, not a named retailer's measured outcome, and the report does not claim a causal effect on retail tonnage.
+
+#H2 9.4 Australia: the national halving strategy
+
+#P Australia's National Food Waste Strategy, released in 2017, sets a target to halve food loss and waste by 2030 against a 2017 baseline. It covers the food supply chain and includes households, businesses and food service. The 2021 baseline was 7.6 million tonnes, or 312 kilograms per capita, and the strategy had estimated 20 billion dollars of annual economic loss. A later figure cited by Woolworths places the cost at about 36.6 billion dollars, reflecting a different year and methodology. The strategy is a target-setting and coordination instrument: it defines a goal, a baseline and a set of actions, but it does not create a reporting regime as detailed as Japan's or a donation mandate as specific as France's.
+
+#P Australia's advantage is a relatively strong baseline and a long-running policy conversation. Its disadvantage is that a national target without a mandatory reporting and assurance framework leaves progress dependent on voluntary disclosure. The Woolworths case shows both sides: a large retailer with detailed diversion data, and a residual of 12.5 per cent in its most recent report. The national strategy provides the frame; the retailer provides the operational detail. The gap between them is the data-gap issue in Section 10.
+
+#H2 9.5 The EU Packaging and Packaging Waste Regulation
+
+#P The EU's Packaging and Packaging Waste Regulation (Regulation (EU) 2025/40) entered into force on 11 February 2025 and applies from 12 August 2026. It replaces the earlier packaging and waste framework with a directly applicable regulation that sets design, reuse, recycling and labelling requirements. Key provisions include: all packaging must be recyclable by 2030, with performance grades from 2030 and stricter requirements from 2038; minimum recycled content for plastic packaging, including 30 per cent for PET beverage containers by 2030 and 35 per cent by 2040, and 35 per cent for other plastics by 2030 and 65 per cent by 2040; 70 per cent packaging recycling by 2030 and 75 per cent by 2035; a 40 per cent requirement for reusable transport packaging by 2030; a 10 per cent grouped-packaging target; and a 10 per cent final-distributor reusable or refillable target by 2030, rising to 40 per cent for beverage distributors by 2040. Deposit-return systems for single-use plastic or metal beverage containers must be in place by 2029 unless national collection rates already meet the criteria. Certain single-use formats are prohibited from 2030, including pre-packed fruit and vegetables under 1.5 kilograms.
+
+#P The regulation is significant for retail because it applies to final distributors, not only producers. That means store operations, container systems and supplier agreements are in scope. It is also significant because it shifts the burden from recycling to design. A packaging that is technically recyclable but not designed to be collected or sorted may fail the recyclability assessment. The regulation's phase-in is deliberate: recycled-content and recyclability requirements bind earlier, while reuse targets rise through the 2030s. For the case set, the most immediate effect is on packaging specifications and procurement, not on store-level reuse rates, which will not be measurable at scale before the 2030 targets.
+
+#H2 9.6 The United States and other instruments
+
+#P The United States has no comprehensive federal food-waste mandate. The USDA's 2030 Food Loss and Waste Reduction Goal aims to halve food loss and waste by 2030 against a 2010 baseline, and the EPA's WARM model and food-recovery hierarchy provide measurement and guidance. The Bill Emerson Good Samaritan Food Donation Act provides liability protection for donors, which supports the legal basis for food rescue but does not require it. State and local laws vary, and some have organic-waste bans or reporting requirements. The EU's regulation and the US's voluntary approach illustrate a broader contrast: mandates can create infrastructure, but they can also create compliance costs and uneven implementation.
+
+#H2 9.7 What the policy evidence supports
+
+#P The policy evidence supports four inferences. First, mandates can change the cost of a bad outcome. France's prohibition on destruction makes rescue the default and creates a legal basis for the convention model. Second, reporting obligations can improve data and accountability. Japan's Act created a verification channel and a national baseline. Third, standards can change design and infrastructure. The EU regulation will change packaging specifications and create a pathway for reuse, even before the targets bind. Fourth, targets alone are weak without enforcement, funding and measurement. Australia's halving target is credible as an aspiration, but its effect depends on the actions taken and the data available.
+
+#P The evidence does not support a stronger claim: that a specific law caused a specific tonnage reduction in a specific retailer. That would require a counterfactual, a consistent baseline and a long enough time series, and the case set does not provide all three. The policy analysis is therefore causal at the level of mechanism and status, not at the level of measured outcome. That is the appropriate standard for a research report that is also honest about its limits.
+
+#FIG fig5
+
+#TBL t8
+
+#PB
+
+#H1 10. Data gaps, confidence and what would change the conclusion
+
+#H2 10.1 The gaps that matter
+
+#P The most important data gap is definitional. Operators report different combinations of surplus, donation, feed, compost, energy recovery and residual waste, and they use different boundaries for stores, distribution and headquarters. A tonne of food sent to animal feed may be classified as diversion by one operator and as food loss by another. The report's coding had to make judgments, and those judgments are visible in Table 1 and Table 9. The second gap is assurance. Most operator data are self-reported and not assured to a common standard. The third is the residual. Several operators disclose a residual total but not its composition, which makes it impossible to judge how much material was inedible, contaminated or potentially recoverable.
+
+#P The fourth gap is the meal-equivalent convention. Meal counts are useful for communication and for comparing donation volumes within a company, but they are not a unit of food loss or waste. A 500-gram meal convention ignores nutritional value, weight variation and the difference between surplus and waste. The fifth gap is counterfactuals. Reports rarely state what would have happened without the programme: whether a donation displaced a purchase, whether a discount increased total sales, whether a reusable container would have been replaced anyway. Without a counterfactual, the environmental benefit is an estimate with a wide range.
+
+#P The sixth gap is cost. The case evidence rarely includes the cost per tonne rescued, per meal donated or per container reused. Cost is essential to scaling, and its absence is why the Aldi-Ocado trial's commercial limits are so important. The seventh is recipient-level data. Partner tonnage, charity outcomes and repeat use are often aggregated or withheld. The eighth is longitudinal comparison. Most series are one to three years, which is too short to distinguish a structural change from a cyclical one.
+
+#TBL t9
+
+#H2 10.2 Confidence by claim
+
+#P Confidence in the report's claims varies by type. Confidence in the global scale estimates is moderate: they are widely cited and methodologically transparent, but they are estimates. Confidence in operator-level diversion volumes is moderate to high where the operator reports a mass balance and a consistent series, and lower where the series changes definition. Confidence in intensity trends is moderate because sales adjustment and baseline choice matter. Confidence in loop-closure claims is low to moderate because recipient tonnages and counterfactuals are usually absent. Confidence in consumer-behaviour claims is moderate for self-report and low for net behaviour change. Confidence in policy effects is low at the level of measured outcome and moderate at the level of mechanism.
+
+#P These confidence ratings are not a statistical test. They are a structured way of saying where a reader should be cautious. The report's central conclusion—that retail has mastered rescue logistics but not prevention—does not depend on the weakest claims. It depends on the mass balances and intensity series that are disclosed with reasonable consistency. That is why the conclusion is robust to the data gaps, even though the specific numbers are not.
+
+#H2 10.3 What would close the gaps
+
+#P Closing the gaps requires a common template, not more disclosure for its own sake. The template should capture: total food handled; total food lost; surplus available for donation; food donated to people; food donated to animals; food fed to animals; composted; anaerobically digested; incinerated with energy recovery; landfilled; residual composition; and the boundary between retail operations and the wider supply chain. It should state the baseline, the boundary, the mass-balance equation and the assurance status. It should report absolute and intensity figures together, and it should disclose meal-equivalent conventions when meal counts are used.
+
+#P For consumer interventions, the minimum dataset would include participation, repeat use, basket size, substitution, total food purchased and a control group where possible. For loop closure, the minimum dataset would include material entering the loop, output, losses, energy and inputs, and the counterfactual. For policy evaluation, the minimum dataset would include a consistent baseline, a comparison group and a long enough series. These are ambitious but achievable, and they would make the next round of this report much stronger.
+
+#PB

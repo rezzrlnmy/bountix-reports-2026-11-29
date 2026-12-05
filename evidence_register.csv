@@ -1,0 +1,22 @@
+id,source,outcome_domain,design,grade,claim
+E1,Bloom et al. 2015,individual output,randomised trial,strong for the setting,"13% performance increase; 9% from minutes, 4% from calls per minute; attrition halved; promotion rate fell; 22% after self-selection"
+E2,Yang et al. 2022,collaboration structure,observational telemetry,moderate,"61,182 employees; networks more static and siloed; fewer bridges; synchronous communication decreased and asynchronous increased"
+E3,Microsoft WorkLab 2021,meeting and follow-up load,internal research synthesis,"weak (self-report, no control)",94% report more post-meeting follow-up; 63% more personal chat; 40% more additional meetings; over half spent more time preparing
+E4,Wang et al. 2024,meeting-to-async bridging,qualitative + design,emerging,13 interviews; survey of 198; five co-design groups; five post-meeting information uses
+E5,Microsoft WorkLab 2022,priorities and expectations,survey,weak (vendor),"31,102 workers, 31 markets; 53% prioritise health and wellbeing; 52% of Gen Z/Millennials likely to change employers"
+E6,Emanuel et al. 2026,individual and team output,randomised field experiment,strong,18.3% more coding feedback; gains concentrated among less-tenured; experienced engineers write less; proximity complements rather than substitutes
+E7,Mang & Anwar 2026,productivity (aggregate),meta-analysis,moderate (heterogeneous),"3,574 estimates, 82 studies; small positive average effect; hybrid benefits concentrated; variation by sex, parental status, region"
+E8,Maity & Lee 2025,SME productivity,systematic review,moderate (12 studies),"hybrid most effective; digital infrastructure, communication and cybersecurity constraints"
+E9,Atlassian 2024,meeting behaviour,vendor survey + case,weak (vendor),"65% prioritise fast response over progress; 50% more time in unnecessary meetings; 43% replaced a meeting with a Loom, 5,000 hours freed"
+E10,Gallup 2024,well-being and loneliness,survey + meta-analysis,moderate,20% reported a lot of loneliness; 25% remote vs 16% onsite; 41% reported a lot of stress
+E11,Gallup 2025,engagement and well-being,survey,moderate (cross-sectional),31% engaged fully remote vs 23% hybrid; 36% thriving vs 42% hybrid; stress 45% vs 39%; loneliness 27% vs 23%
+E12,Eurofound 2026,working-time quality and stress,survey + policy analysis,moderate,flexible work associated with better working-time quality and lower burnout; frequent out-of-hours contact a strong negative stressor
+E13,Eurofound 2021,working time limits,company survey,weak-moderate,home-based teleworkers twice as likely to exceed 48 hours; more free-time work
+E14,ILO 2021,home work prevalence and burden,analysis of surveys,moderate,560 million working from home in 2020; 25% with children under 12 reported concentration difficulties vs 5%
+E15,GitLab 2020,adoption practices,survey,weak (self-selected),"3,000 professionals; 56% fully remote and 12% synced to one time zone; 50% default to shared documents; 87% satisfied with tools"
+E16,Cucolaş & Russo 2023,project success and communication,multi-method,moderate,WFH and Scrum contribute to success with Scrum as mediator; async made meetings formal; response-time uncertainty; inconclusive on async
+E17,Ishikura 2026,individual productivity,company study,weak-moderate (single firm),Experienced teammates increase productivity in a fully remote company
+E18,Rishani et al. 2025,team creativity,experiment/observation,moderate,"176 student teams; multiteaming demands -> more async -> lower creativity via information elaboration (r=-0.23, p=0.003)"
+E19,Sustainability 2025,communication technology and overload,survey,moderate (cross-sectional),447 US remote workers; demands-resources mediation; piled-up tasks and information to manage
+E20,JGIM 2025,satisfaction and retention,practice intervention,moderate,Scheduled async time improved satisfaction and retention without reducing care quality; modest visit-volume and access declines
+E21,PMC11916424 2025,team well-being,team-level analysis,moderate,Gain/loss cycles; communication charters; replace inefficient sync formats with async updates

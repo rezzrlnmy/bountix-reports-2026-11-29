@@ -1,0 +1,282 @@
+[
+ {
+  "id": "50726197",
+  "author": "anon291",
+  "points": null,
+  "parent": 50724820,
+  "text": "Yes it&#x27;s been really annoying. People have been bugging me to review PRs. For me, this is work, but for them, several people on my team are having AI do the code review for them, then posting the comments with &#x27;Claude says...&#x27; I understand the purpose of AI code review... but your Claude is the same as my Claude.",
+  "story": "Cognitive Surrender \u2013 Addyosmani.com"
+ },
+ {
+  "id": "50715563",
+  "author": "brendanator",
+  "points": null,
+  "parent": 50714358,
+  "text": "AI code review[1] can check that guidelines in AGENTS.md (and the like) are being followed in PRs 1. https:&#x2F;&#x2F;www.sourcery.ai&#x2F; - disclosure, I&#x27;m the CEO",
+  "story": "The Exponential Rise of Agent Instruction Files"
+ },
+ {
+  "id": "50715039",
+  "author": "igleria",
+  "points": null,
+  "parent": 50713966,
+  "text": "Until I clicked the link I was assuming this was a new tool for AI code reviews. I certainly did not expect high school drama.",
+  "story": "Squashfs: Fix a lot of AI issues and AI style issues"
+ },
+ {
+  "id": "50664203",
+  "author": "locallylinear",
+  "points": null,
+  "parent": 50644982,
+  "text": "&gt; you almost certainly can&#x27;t literally have a team of people line-by-line reviewing PRs anymore, at least not across the whole codebase I agree. At my company though we have an AI code review bot that has to approve a PR, if a human doesn\u2019t or can\u2019t (some file paths require human review). I\u2019m curious if this is somewhat standard now, and if 1Password does something similar, why did their AI code review bot approve the malicious PR? Or did the attacker push up code without a PR (gulp)?",
+  "story": "1Password Security Incident"
+ },
+ {
+  "id": "50645419",
+  "author": "Antoniocl",
+  "points": null,
+  "parent": 50645330,
+  "text": "You could probably limit it to all pushes with limited productivity impact, assuming you keep your commits local until you&#x27;re fully ready for review. Many AI code review tools have CLI options, etc. Even at 30+ new PRs a day and maybe 10 change requests, it&#x27;s definitely a net negative to productivity but not ruinous",
+  "story": "1Password Security Incident"
+ },
+ {
+  "id": "50588017",
+  "author": "lerouxb",
+  "points": null,
+  "parent": 50580376,
+  "text": "I have never seen any AI code review tool miss that you&#x27;re leaving debug logging in. They are extremely picky about what you even put in the logging in the first place. Even when you&#x27;re just working on some PoC locally they are reluctant to write that code by default. Any AI review of a PR or when analyzing a codebase shouts and screams at the top of its lungs about this sort of thing. You&#x27;ll get review comments, alerts, static analysis reports, secbug tickets, etc coming out your",
+  "story": "We promoted developers into architects without informing them"
+ },
+ {
+  "id": "50576500",
+  "author": "matheusmoreira",
+  "points": null,
+  "parent": 50570803,
+  "text": "&gt; The sense of achievement is gone because there&#x27;s no skill in paying someone or something else to code for you. We don&#x27;t disagree on this, but that wasn&#x27;t my approach in the projects I actually cared about. I paid AIs to code with me: review my code, help me plan complex new features, challenge my ideas and the way I planned to execute them, teach me new skills. AIs taught me a lot of algorithms and data structures, taught me a lot of stuff about garbage collection and memory ",
+  "story": "Anthropic\u2019s Nasdaq debut"
+ },
+ {
+  "id": "50541462",
+  "author": "teeray",
+  "points": null,
+  "parent": 50539629,
+  "text": "It\u2019s hilarious already. People ask for code reviews and two or three people drop in with a bunch of AI code reviews comments from their respective agents. To which, of course, the author has their agent fix those comments. Repeat and repeat. The entire thing is a performance for some authors these days.",
+  "story": "Harvard researchers find AI coding agents shifted the bottleneck to code review"
+ },
+ {
+  "id": "50541216",
+  "author": "equinumerous",
+  "points": null,
+  "parent": 50540241,
+  "text": "&gt; Nowadays agents write better code than most developers so it\u2019s more about catching design or integration issues. Maybe most developers are mediocre, but all AI code I review is mediocre at best. Implicit dependencies, side effects, weird naming, bad abstractions, or no abstractions, obfuscated blocks of code that can be expressed much more simply... the point is, AI code is not optimized for human consumption, and I disagree that it is better than human code (or, I have just worked with bet",
+  "story": "Harvard researchers find AI coding agents shifted the bottleneck to code review"
+ },
+ {
+  "id": "50534575",
+  "author": "therealdrag0",
+  "points": null,
+  "parent": 50524283,
+  "text": "Best practices are a cultural phenomenon of agreement and alignment over overtime. There hasn\u2019t been enough time in experience for enough humans to culturally align on the best practices. They haven\u2019t been time to publish books and articles that indoctrinate the current generation of senior engineers to align on the best practices. And it\u2019s changing so fast. A year ago it was still best practice to read and understand all AI code.. but that has rapidly degraded and as much disputed. Now somewhat",
+  "story": "Software is breaking down at a systemic level"
+ },
+ {
+  "id": "50518083",
+  "author": "serginyo90",
+  "points": null,
+  "parent": 50338726,
+  "text": "Location: Saint Johns, FL (near Jacksonville) Remote: Yes Willing to relocate: Yes, any US state or Europe Technologies: TypeScript, Node.js, React, Next.js, Python, AWS (Lambda, SQS, EventBridge, RDS, DynamoDB), PostgreSQL, Redis, HubSpot and Salesforce APIs, LangGraph, Langfuse, Claude and OpenAI APIs, MCP, n8n R\u00e9sum\u00e9&#x2F;CV: https:&#x2F;&#x2F;serginyo90.github.io Email: serginyo1990@gmail.com Senior backend engineer, about 10 years of TypeScript and Node on AWS. Lately I connect LLMs to the ",
+  "story": "Ask HN: Who wants to be hired? (November 2026)"
+ },
+ {
+  "id": "50414539",
+  "author": "puszczyk",
+  "points": null,
+  "parent": 50414433,
+  "text": "- cursor is good and covers many different use cases (multimodel &quot;agents window&quot;, ai assistant in the editor chat, tab completion, cloud agents, ai code &amp; security reviews) - grok bot was first to market as &quot;openclaw for enterprises&quot; and feel they really pioneered this UX - grok models are so-so but 4.6 had a great bang for the buck; they may still return to the &quot;pareto frontier&quot; for coding given all the data that cursor has also the valuation is not only on gro",
+  "story": "OpenAI raises $11B at a $1.25T valuation"
+ },
+ {
+  "id": "50411429",
+  "author": "jtwaleson",
+  "points": null,
+  "parent": 50408270,
+  "text": "We recently benchmarked our AI code review agent (just pi with some custom prompts based on info from our context layer). Previously we used Gemini flash 3.8 as it was capable and affordable. However, haiku 5.5 just blows it out of the water. It&#x27;s more than 10x cheaper, 2x faster and finds 3x as many real issues.",
+  "story": "MaxxBench \u2013 \"Nice DeepSWE score. But is it true?\""
+ },
+ {
+  "id": "50408482",
+  "author": "default-kramer",
+  "points": null,
+  "parent": 50370787,
+  "text": "I won&#x27;t comment on the subjective complaints, but those typos are indeed ridiculous. A human editor should catch most of those, an AI should catch all of them. A second edition of a novel shortlisted for Man Booker should not be released in that state. This is like merging PRs with obvious bugs that the AI code review will catch every single time, but deliberately choosing not to do AI code reviews.",
+  "story": "The typo generation is damaging literature"
+ },
+ {
+  "id": "50373376",
+  "author": "2001zhaozhao",
+  "points": null,
+  "parent": 50367466,
+  "text": "Yep, Claude &amp; Codex desktop are innovating extremely rapidly. Some of the features like code review are hidden under commands, but basically obsolete whole heaps of AI code review startups when you use them.",
+  "story": "Ask HN: What's your current AI agentic setup?"
+ },
+ {
+  "id": "50368991",
+  "author": "acemarke",
+  "points": null,
+  "parent": 50368726,
+  "text": "(Replay engineer and Redux OSS maintainer) Yep. I see it myself, both in other people&#x27;s code, and our own. The _default_ behavior is a tendency to pile slop on slop, make poor architectural choices, slap bandaids on edge cases without considering the full ramifications, etc. This is more true if there isn&#x27;t oversight or feedback, and also depending on model quality. On the flip side: I personally use a strongly human-in-the-loop AI dev workflow [0]. Going back and forth on how much of ",
+  "story": "An end to buggy web apps"
+ },
+ {
+  "id": "50350810",
+  "author": "mohsen1",
+  "points": null,
+  "parent": 50338728,
+  "text": "Proofline | Founding Staff &#x2F; Principal Engineer | REMOTE (Worldwide, Berlin timezone overlap preferred) | Full-time | \u20ac120k-\u20ac200k + equity | https:&#x2F;&#x2F;proofline.sh&#x2F;careers&#x2F;founding-staff-principal-engine... Hi HN, I&#x27;m the founder of Proofline. We&#x27;re building an infrastructure-aware AI code reviewer that catches deployment failures before they reach production. Think of it as a type checker for your cloud infrastructure. We analyze code changes against Terraform, ",
+  "story": "Ask HN: Who is hiring? (November 2026)"
+ },
+ {
+  "id": "50342079",
+  "author": "jeffan",
+  "points": null,
+  "parent": 50340412,
+  "text": "Hey, Jeff I&#x27;m one of the co-founders. Totally agree for a small side project, having a single sub-agent that focuses on vibe testing is enough. But I would say even for medium sized features, it&#x27;s the same difference between asking your Codex to &quot;review the code make no mistakes&quot; and using a paid AI code review tool. As your product surface area increases, you need fundamentally different agent architecture to maintain context over time and across bug bash sessions. The bench",
+  "story": "Launch HN: Momentic (YC W24) \u2013 Agents that catch bugs by using your app"
+ },
+ {
+  "id": "50258729",
+  "author": "batikha",
+  "points": null,
+  "parent": 50258722,
+  "text": "Hi HN, we&#x27;re the team behind Heal. We recently wanted to measure the actual limits of static reasoning in LLMs: specifically, what classes of bugs AI code reviewers are fundamentally blind to because they lack a runtime. To measure this, we ran a benchmark. We took 5 products (3 open-source, 2 private) and replayed 236 real pull requests from their history. We ran three popular AI PR reviewers on default settings, and then ran Heal, our agent that builds an application sandbox (to control t",
+  "story": "Static reasoning can't prove runtime behavior: benchmark of AI PR reviewers"
+ },
+ {
+  "id": "50250065",
+  "author": "2001zhaozhao",
+  "points": null,
+  "parent": 50247453,
+  "text": "Very cool. I think a focus on AI code review and continuous knowledge graph synthesis are both right directions, and any system that provides the infrastructure to automatically handle these tasks eventually must do the job of a Git Forge, even if it runs locally. I am tackling the problem from a different direction, but I think there&#x27;s a lot here to be inspired by.",
+  "story": "The Git Forge for Agent-Human Collaboration"
+ },
+ {
+  "id": "50202765",
+  "author": "demibabs",
+  "points": null,
+  "parent": 50150681,
+  "text": "I feel like everyone knows at this point that the only solution to \u201cai code review\u201d is to just\u2026 not have a human review the code at all.",
+  "story": "Speeding up code review with `small-change`"
+ },
+ {
+  "id": "50192548",
+  "author": "solyin",
+  "points": null,
+  "parent": 50192279,
+  "text": "&gt; Like I think (or know) code reviews are also over. Whatever the size of code review chosen, merging totally unreviewed code to prod is still totally insane. There are a few AI code review products out there. The one I&#x27;ve used is fairly decent at picking out issues, though there&#x27;s definitely some shortcomings vs a human reviewer with additional context (especially since not everything is written down for the bot to access). So I wouldn&#x27;t say they are over. Even though the AI r",
+  "story": "OpenAI CLI"
+ },
+ {
+  "id": "50188748",
+  "author": "IX-103",
+  "points": null,
+  "parent": 50187479,
+  "text": "If you set up a really good AI code review pipeline then you can get pretty close. I&#x27;ve heard a couple of tech companies are targeting 80% of changes not needing human review and they&#x27;ll probably scale up from there.",
+  "story": "Rust Style Guide"
+ },
+ {
+  "id": "50186249",
+  "author": "bigfishrunning",
+  "points": null,
+  "parent": 50185976,
+  "text": "your experience with AI generated code, and AI code reviews, must be very different then mine.",
+  "story": "The compiler was supposed to end programming too"
+ },
+ {
+  "id": "50157689",
+  "author": "Paracompact",
+  "points": null,
+  "parent": 50157200,
+  "text": "The blog post mentions rising standards of quality enabled by AI-assisted code review, and that reverted code predates the era of AI. Even very competently managed codebases are not above mistakes, especially when held to as high of a standard as this.",
+  "story": "The reverts will continue until morale improves"
+ },
+ {
+  "id": "50154970",
+  "author": "vgordon",
+  "points": null,
+  "parent": 50133713,
+  "text": "Hey folks, I&#x27;m the co-founder and CEO of Faros, the company behind the Speed Trap report. Just wanted to add a nuance about the AI-powered code reviews. They definitely help with the speedup, but they still kick the can down the road, and we still don&#x27;t really know the long-term impact of 100% AI-generated code reviewed only by AI. Will be happy to answer any questions about the data or the methodology behind the report.",
+  "story": "AI Can Write the Code. Who Verifies It?"
+ },
+ {
+  "id": "50145453",
+  "author": "asdff",
+  "points": null,
+  "parent": 50127702,
+  "text": "So why aren&#x27;t they sounding the alarm on the obviously deficient postgres 18 that is currently obviously wreaking havoc on the earth, having not gone through any AI code review? Pull the plug already, right?",
+  "story": "Postgres 19 delayed after AI reviewers find more bugs than humans can fix"
+ },
+ {
+  "id": "50128972",
+  "author": "K0balt",
+  "points": null,
+  "parent": 50122951,
+  "text": "The furious pace of Ux \u201coptimisation\u201d that we see across the board (and especially at AI companies) is a hidden anti pattern. The time and frustration of learning a new ux is an acceptable burden when it frames real new capabilities or workflows. It\u2019s not good to rework your ux user experience every week just because you can. Not only that, but AI is categorically terrible at ux review. I don\u2019t mean aesthetics, I mean attention flow, workflow in general and what the user anticipates as a logical",
+  "story": "How the Claude Code team does code review"
+ },
+ {
+  "id": "50124678",
+  "author": "markbao",
+  "points": null,
+  "parent": 50124196,
+  "text": "We spend a few thousand dollars a month in AI code review costs. Compare that to the cost of human code review which can take up a third of an engineer\u2019s time. You\u2019re looking at $50-100K a year per engineer fully loaded in code review costs. If AI assists in code review (not even replaces \u2013 we still do human review ourselves), you could spend thousands a month per engineer and still come out ahead. Ironic that this comment talks about cost without weighing the numbers.",
+  "story": "How the Claude Code team does code review"
+ },
+ {
+  "id": "50062984",
+  "author": "bunderbunder",
+  "points": null,
+  "parent": 50060068,
+  "text": "IME, the biggest source of rework cost that happens at (or after) code review is when someone notices that the code, correctly or not, implements the wrong thing. For example, the feature, as implemented, doesn\u2019t sufficiently solve the original business problem. Or it solves it in a bad way, like because of overengineering or taking on unnecessary technical debt. I haven\u2019t really seen much evidence of AI code review catching either of these problems. I\u2019ve heard people complain that human code re",
+  "story": "AI coding agents generate more code, but not more software"
+ },
+ {
+  "id": "50741144",
+  "author": "abooodbah",
+  "points": null,
+  "parent": 50729675,
+  "text": "I think both sides in this thread, those comparing AI to Photoshop and those saying it removes real craft, make valid points. However, they are missing the actual essence of the discussion. Coding software is not an art form, it is labor, and labor is by definition fungible. There are like a million ways to take a good picture because its value comes from human expression and the way it is presented as a narrative. In contrast, when writing code, there are usually only one or a few ways to repre",
+  "story": "GameMaker adopts Godot's AI policy, hoping to establish consistency"
+ },
+ {
+  "id": "50734128",
+  "author": "flowerlad",
+  "points": null,
+  "parent": 50732864,
+  "text": "&gt; The day managing coding agents stops being micromanagement and actually becomes management will be the day coding is solved. This point has already been reached. Many developers I know are checking in AI-generated code without thoroughly reviewing every line. They feel it is a waste of time to review.",
+  "story": "The end of freelance web development"
+ },
+ {
+  "id": "50733896",
+  "author": "hitcv",
+  "points": null,
+  "parent": 50733762,
+  "text": "how much longer will people continue to cope about AI generated code being slop despite the fact that AI is better at programming than 99% of programmers?",
+  "story": "Laravel Go"
+ },
+ {
+  "id": "50731425",
+  "author": "advis",
+  "points": null,
+  "parent": 50730980,
+  "text": "I agree. AI is a tool and all the better to make it do all the time-consuming grunt work. It&#x27;s just that right now the line between AI assistance vs AI reliance is quite blurry. Roblox has some interesting examples of this, games with really solid gameplay that are (very likely) using AI-generated code and scripts, and even UI elements. But they are very well-made. &quot;Illegal Soccer&quot; is an example.",
+  "story": "GameMaker adopts Godot's AI policy, hoping to establish consistency"
+ },
+ {
+  "id": "50731323",
+  "author": "advis",
+  "points": null,
+  "parent": 50729675,
+  "text": "I think the issue is with AI generated code coming from relatively inexperienced devs. As someone who is inexperienced myself, I feel that when AI generates me some code, my understanding of the implications of that part of the codebase goes down. Or maybe I&#x27;m wrong about that. I actually enjoy not using AI, at least on personal projects.",
+  "story": "GameMaker adopts Godot's AI policy, hoping to establish consistency"
+ }
+]

@@ -1,0 +1,77 @@
+## 3. The Deployment Landscape
+
+The context is a learning crisis: 70 per cent of 10-year-olds in low- and middle-income countries could not read a simple text in 2022, up from 57 per cent in 2019, and the figure reached 86 per cent in Sub-Saharan Africa [1].
+
+Deployment in middle-income markets follows three patterns rather than one. The first is the national content platform: a ministry or public agency provides curricula, assessments, teacher training and sometimes practice exercises through a single account. These platforms scale access quickly because they are free or subsidised and already have institutional reach. The second is the private adaptive tutor: a commercial product that targets specific learning gaps, usually in mathematics and literacy, and is sold to schools, districts or families. The third is the generative-AI assistant: a newer category that can converse, explain and generate work, but is often piloted rather than procured because cost, accuracy and data protection remain unsettled. Most real deployments combine elements of all three.
+
+Public platforms have demonstrated that reach is possible. India's DIKSHA platform reported 180 million students, 7 million teachers and 135 million completions by 2023, with content in 36 languages and more than 60 billion learning minutes [15]. Indonesia's Rumah Belajar portal reported 332,251 active users in its Kelas Maya virtual-class feature in 2023, including 57,163 teachers and 275,088 students, while the separate Merdeka Mengajar platform reached two million users [21]. The Philippines' DepEd Commons recorded 9.6 million unique users in its first year, against a public-school learner population of about 17 million [22]. These numbers are genuinely large. They are also measures of account creation, content access and logins, not of sustained practice or learning. A learner who opens a worksheet once is a user; a learner who practises for 20 minutes three times a week is a different population.
+
+Private and low-cost models have reached learners that public platforms often miss, particularly in informal settlements and small towns. M-Shule, an SMS-based adaptive tutor in Kenya, reported more than 100,000 learners across more than 30 counties and seven languages, with above-70 per cent completion rates in some refugee settings [8]. Eneza Education, which delivers lessons and quizzes by SMS and app in Kenya and other markets, reported 10 million learners and 400 million messages by late 2019, although the company's own claim of a 22.7 per cent improvement in test scores is a vendor internal study and should be treated as promotional rather than independent evidence [11]. The difference between these models is not simply price. M-Shule is designed around a feature that nearly every feature phone has: text. It does not require a smartphone, a data plan or a quiet room. That design choice is the reason it can reach households that a tablet programme cannot.
+
+![Figure 1](fig/fig1_access_learning.png)
+
+Caption: Figure 1. Internet use by income group and selected learning-poverty estimates.
+Source: Figure 1 generated for this report from World Bank (2024) [3] and World Bank et al. (2022) [1].
+
+Caption: Table 1. Selected deployment indicators, their context and the evidence level.
+Source: ITU (2024) [4]; UNICEF and ITU (2020) [5]; World Bank (2023) [3]; UNESCO (2023) [2]; Carnegie Endowment for International Peace (2023) [15]; UNESCO (2023) case study on Indonesia [21]; DepEd Philippines (2021) [22]; Bangkok Post (2013) [20].
+
+| Indicator | Value | Context and year | Evidence level |
+|---|---|---|---|
+| Population using the internet | 93% high-income; 79% upper-middle; 56% lower-middle; 25% low-income | World Bank data, 2022 | Level 1 (official) |
+| People offline | 2.6 billion | Global, 2024; 27% of low-income population; 38% of Africa | Level 1 (official) |
+| Children and youth without home internet | 1.3 billion aged 3-17; 759 million youth aged 15-24 | Global estimate, 2020 | Level 1 (official) |
+| Schools connected | 40% primary; 50% lower secondary; 65% upper secondary | Global, 2023 | Level 1 (official) |
+| DIKSHA users | 180 million students; 7 million teachers; 135 million completions; 36 languages | India, 2023 | Level 3 (platform disclosure) |
+| Rumah Belajar Kelas Maya | 332,251 active users (57,163 teachers; 275,088 students) | Indonesia, 2023 | Level 3 (platform disclosure) |
+| Merdeka Mengajar | 2 million users | Indonesia, 2023 | Level 3 (platform disclosure) |
+| DepEd Commons | 9.6 million unique users in first year | Philippines, 2021; population about 17 million learners | Level 3 (government disclosure) |
+| One Tablet per Child | 860,000 tablets; budget above 1.7 billion baht; about $82 per device | Thailand, 2012-13 | Level 4 (press reporting) |
+
+The regional picture is uneven. In Southeast Asia, Indonesia and the Philippines have large, publicly funded platforms with millions of users, while Thailand's tablet programme shows what happens when procurement outruns pedagogy: 860,000 Grade 1 tablets were distributed at about $82 each within a budget above 1.7 billion baht, but 8.9 per cent of delivered devices had problems in the first year, and a later auditor-general report alleged that around 30 per cent had broken; the government disputed that figure, citing a repair rate of 0.62 per cent [20]. The episode is useful because it separates three questions that are often conflated: Was the device delivered? Was it repaired? Did it change learning? The evidence for the third question was never established. In Latin America, Mexico's Telesecundaria used televised lessons to expand junior-secondary access, with enrolment increasing by about 21 per cent, or 13.3 percentage points from a 63 per cent baseline, according to World Bank analysis [24]. Peru's one-million-laptop programme, by contrast, is widely cited as a case of hardware distribution without a matching instructional model; the 2023 GEM Report found no measurable learning improvement from that initiative [2]. In Sub-Saharan Africa, Kenya's M-Shule shows the potential of low-bandwidth design, while the region's 56:1 pupil-teacher ratio in primary school and the projected need for 15 million additional teachers by 2030 explain why any tutoring model must reduce rather than multiply teacher workload [19].
+
+## 4. Barrier One: Teacher Readiness and Capacity
+
+Teacher readiness is the barrier most often described as training, but training is only the surface. The deeper issue is role. A tutoring platform changes what a teacher is expected to do: from delivering a fixed lesson to facilitating practice, interpreting diagnostics, intervening with individuals and using assessment data. If the platform is introduced as a replacement, teachers may resist because their professional identity and job security are at stake. If it is introduced as a supplement with a clear instructional role, adoption is more likely. The evidence does not support the idea that a good algorithm can simply be dropped into a classroom and will improve teaching. It supports a narrower claim: adaptive practice can free time and target practice, but only when a teacher or trained facilitator uses the resulting information.
+
+Teacher supply and workload are the structural backdrop. UNESCO estimates that 44 million additional teachers are needed by 2030 to meet sustainable education goals, at a cost of about $120 billion a year, with one-third of the need in Sub-Saharan Africa; the region's primary pupil-teacher ratio is about 56:1 [19]. In such conditions, a platform that requires teachers to learn a new interface, enter data manually and redesign lessons without additional time is likely to be abandoned. The teacher's incentive to use the tool depends on whether it reduces their workload or adds to it. A dashboard that replaces repeated testing is attractive; a dashboard that creates another report to complete is not.
+
+The Delhi and Rajasthan Mindspark trials illustrate the dosage problem. In Delhi, average attendance in the intervention was about 58 per cent, and the estimated effects depended on actual use: intention-to-treat effects were 0.37 standard deviations in mathematics and 0.23 in Hindi, while instrumental-variable estimates for those who attended were 0.60 and 0.39 [6]. The gap between the two estimates is a lesson in implementation. The programme worked when students used it, but not every student used it. In Rajasthan, the smaller but longer trial found gains of 0.22 in mathematics and 0.20 in Hindi after 18 months, with the system used in 40 of 80 government schools [7]. The smaller effect is not a contradiction. It may reflect a different dose, a different implementation model or a different student population. It is a reminder that a positive trial does not guarantee the same result in every school.
+
+Teacher professional development should therefore be designed around instructional routines, not software clicks. Districts that have seen sustained use tend to combine a short initial orientation, ongoing coaching, shared planning time and a clear line of sight between platform reports and existing assessment. The Global Education Monitoring Report 2023 found that technology alone does not improve learning without pedagogical change, and that only 54 per cent of countries had national standards for digital skills [2]. Those standards matter because they give teachers a curriculum-aligned purpose for using a tool. A platform that cannot be mapped to the national curriculum asks teachers to do double work: use the vendor's sequence and still teach the mandated one.
+
+## 5. Barrier Two: Student Accessibility, Devices and Connectivity
+
+Accessibility is the barrier that decides who is in the room. A tutoring platform can have a strong algorithm and still reach only the students who own a smartphone, live near a network and have a private space to study. Those are not marginal conditions. The ITU's 2024 figures show that 2.6 billion people are offline, with the lowest income groups far behind [4]. The World Bank's 2023 data show fixed broadband subscriptions at 4.4 per 100 people in lower-middle-income countries and 0.5 in low-income countries, compared with more than 30 in high- and upper-middle-income countries [3]. Where broadband is that sparse, a tablet-based model will reach a small, selected group. The policy question becomes how to serve the many who are outside that group.
+
+Device cost is only part of the equation. The total cost of ownership includes the device, the connection, electricity, replacement parts, breakage, support and the teacher's time. Thailand's One Tablet per Child programme illustrates the hardware burden: 860,000 devices at about $82 each, with a budget above 1.7 billion baht, and an early report that 8.9 per cent of delivered tablets had problems; a later auditor-general report alleged 30 per cent breakage, a figure the government contested [20]. Even if the 30 per cent figure is contested, the episode shows that a device distribution strategy must include maintenance and replacement from the start. A tablet that is broken and unrepairable is not an access tool; it is a sunk cost.
+
+Caption: Table 2. Access modalities for K-12 tutoring: reach, constraints and evidence.
+Source: ITU (2024) [4]; UNICEF and ITU (2020) [5]; World Bank (2023) [3]; Jordan et al. (2025) [8]; Muralidharan, Singh and Ganimian (2019) [6]; UNESCO (2023) [2].
+
+| Modality | Typical reach | Main constraints | Evidence and design implication |
+|---|---|---|---|
+| SMS / USSD | Basic phones; very low bandwidth; wide geographic reach | No rich visuals; limited feedback; text literacy | M-Shule reports 0.46 SD gains with an SMS adaptive tutor [8]; suitable for low-cost, high-frequency practice |
+| Smartphone app | Smartphone owners; urban and peri-urban; higher data use | Data cost, storage, charging, device ownership | Common in private tutoring; requires zero-rating or device finance to reach low-income users |
+| Offline tablet / laptop | School or home; works without connection | Charging, breakage, content updates, single-device sharing | Mindspark lab model [6]; needs maintenance and a rotation plan |
+| Computer lab | Students without devices; school-based | Scheduling, lab technician, group pacing | Effective when integrated with teacher facilitation; weak as a sole model |
+| Interactive radio / TV | Remote and low-connectivity areas | One-way; limited individualisation | Useful for access and community engagement; weak for formative feedback |
+
+The evidence favours a hybrid, not a single modality. M-Shule's success is not evidence that SMS can replace a full tutor; it is evidence that a narrow, well-designed text service can produce measurable gains where richer tools cannot reach. Mindspark's lab-based implementation shows that a more capable device can work, but only with a rotation, a facilitator and a curriculum link [6]. The strongest deployments use the simplest reliable channel for the core practice and add richer channels where they are affordable. A district should start with the constraint, not the desired feature: if most students have basic phones, the product must work on basic phones; if most have smartphones but no data, it must work offline or on zero-rated networks; if most have neither, a school-based lab or community access point is the realistic model.
+
+Accessibility also includes accessibility for learners with disabilities, language minority students and girls facing domestic care burdens. A platform that assumes a quiet room and a private device may systematically exclude the students who need the most support. Designers can reduce these barriers with low-data interfaces, local-language audio, offline content, caregiver-facing dashboards and scheduling that fits school and household routines. These are not add-ons; they determine whether the platform is equitable. The World Bank's learning-poverty data show that the children furthest behind are often the least likely to have a study space or a device [1]. A tutoring product that serves only the connected and the resourced will widen the gap it claims to close.
+
+![Figure 2](fig/fig2_effects.png)
+
+Caption: Figure 2. Selected effect sizes from technology-supported tutoring studies.
+Source: Figure 2 generated for this report from Jordan et al. (2025) [8]; Kestin et al. (2025) [9]; Kulik and Fletcher (2016) [10]; Muralidharan, Singh and Ganimian (2019) [6]; J-PAL (n.d.) [7]. Values are not directly comparable.
+
+Caption: Table 3. Cost and access benchmarks used in this report.
+Source: Jordan et al. (2025) [8]; Khan Academy (2025) [17]; Alliance for Affordable Internet (2020) [16]; Bangkok Post (2013) [20]. Estimates are identified as estimates; the figures are not a standard cost model.
+
+| Benchmark | Figure | Context | Comparability note |
+|---|---|---|---|
+| M-Shule cost per standard deviation | About $22.70 | Kenya, SMS adaptive tutor | Estimated cost per SD gain; depends on scale and support |
+| Khanmigo list price | $4 per month or $44 per year; free teacher access | United States, consumer pricing | List price; excludes device, connectivity and support |
+| One gigabyte of mobile data | 4.69% of monthly income, 100-country average | 2019 data; down from 7.0% in 2015 | Not a device cost; Africa averaged about 9% |
+| One Tablet per Child device | About $82 per tablet | Thailand, 2012-13 | Excludes installation, maintenance and replacement |

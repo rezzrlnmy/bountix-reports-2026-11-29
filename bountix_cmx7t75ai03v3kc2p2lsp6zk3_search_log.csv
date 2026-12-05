@@ -1,0 +1,9 @@
+query,string_or_topic,channels,purpose,outcome
+Q1,"Interventions and outcomes: digital literacy intervention, older adults, randomized OR quasi-experimental",Europe PMC; PubMed; Crossref,Identify primary evaluations of structured digital literacy courses and workshops,Included in the 26-record candidate set
+Q2,Intergenerational OR mentoring OR peer learning OR community centre AND digital skills AND older adults,Europe PMC; PubMed; web,"Identify mentoring, community, and social-contact delivery models",Included
+Q3,Digital OR online OR scam OR fraud OR misinformation AND safety OR literacy AND older adults,Europe PMC; PubMed; web,"Identify online safety, fraud, and misinformation interventions",Included
+Q4,Digital navigator OR digital inclusion OR broadband OR device access AND library OR community,Europe PMC; web; agency archives,"Identify navigator, library, and access models",Included
+Q5,Systematic review OR rapid review OR meta-analysis OR scoping review AND digital literacy AND older adults,Europe PMC; Crossref; PubMed,Identify syntheses for effect estimates and outcome constructs,Included
+Q6,Digital literacy OR eHealth literacy AND (instrument OR measurement OR validation) AND older adults,Europe PMC; PubMed,Identify measurement heterogeneity and instrument limitations,Included
+Q7,Format OR dose OR duration OR blended OR app-based OR nudge OR workshop AND digital literacy AND older adults,Europe PMC; PubMed; web,Compare formats and examine dose and adherence,Included
+Q8,Digital navigator program evaluation OR library digital skills programme evaluation,TSLAC report archive; agency evaluation reports,Identify grey literature and implementation evidence,Included

@@ -1,0 +1,88 @@
+{
+  "total": 400,
+  "survey_years": {
+    "2023": 70,
+    "2024": 189,
+    "2025": 141
+  },
+  "satisfaction_mean": 7.19,
+  "income_floor_met_rate": 0.505,
+  "family_move_rate": 0.235,
+  "tax_change_rate": 0.125,
+  "avg_employer_cost_delta_usd": -699.75,
+  "negative_cost_delta_rate": 0.78,
+  "outcome": {
+    "Stay": 224,
+    "Moved to another country": 121,
+    "Exited the programme": 55
+  },
+  "programmes": {
+    "RW": 36,
+    "AE": 25,
+    "KE": 35,
+    "CO": 35,
+    "GE": 27,
+    "EE": 31,
+    "SG": 21,
+    "GR": 27,
+    "SA": 10,
+    "MX": 51,
+    "MT": 26,
+    "MY": 20,
+    "TW": 20,
+    "TH": 20,
+    "LK": 16
+  },
+  "region_stats": {
+    "Africa": {
+      "n": 71,
+      "avg_income": 3181.69,
+      "avg_satisfaction": 6.93,
+      "floor_met": 39,
+      "family_move": 9,
+      "tax_change": 9,
+      "delta_mean": -366.2,
+      "moved": 21
+    },
+    "Middle East/Oceania": {
+      "n": 35,
+      "avg_income": 3097.14,
+      "avg_satisfaction": 7.21,
+      "floor_met": 13,
+      "family_move": 7,
+      "tax_change": 4,
+      "delta_mean": -308.57,
+      "moved": 10
+    },
+    "Americas": {
+      "n": 86,
+      "avg_income": 3556.98,
+      "avg_satisfaction": 7.23,
+      "floor_met": 43,
+      "family_move": 26,
+      "tax_change": 9,
+      "delta_mean": -393.02,
+      "moved": 29
+    },
+    "Europe": {
+      "n": 111,
+      "avg_income": 3736.04,
+      "avg_satisfaction": 7.3,
+      "floor_met": 54,
+      "family_move": 33,
+      "tax_change": 13,
+      "delta_mean": -519.82,
+      "moved": 29
+    },
+    "Asia-Pacific": {
+      "n": 97,
+      "avg_income": 11708.25,
+      "avg_satisfaction": 7.21,
+      "floor_met": 53,
+      "family_move": 19,
+      "tax_change": 15,
+      "delta_mean": -1562.89,
+      "moved": 32
+    }
+  }
+}

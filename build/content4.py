@@ -1,0 +1,87 @@
+# -*- coding: utf-8 -*-
+"""Sections 9-14 for the behavioural-drivers report (tightened edition)."""
+
+BLOCKS = [
+    ("h1", "9. Original synthesis: consumer segments and effective trust signals"),
+    ("p", "The evidence supports a segment-specific communication logic, not one best message. Table 7 is an original synthesis: it maps the consumer segments from Sections 2-8 to the trust signals most likely to work, the signals with the weakest support, and the implementation priority. The ratings are relative within the table, not percentages, and should be tested in the target market before they fix a packaging or pricing strategy."),
+    ("table", {
+        "title": "Table 7. Original synthesis: consumer-segment preferences mapped to effective trust signals",
+        "headers": ["Segment", "Certification seal", "Named certifier", "Farm-practice story", "Local or benefit cue", "Priority"],
+        "widths": [1.25, 1.35, 1.45, 1.75, 1.95, 1.05],
+        "rows": [
+            ["Emerging regenerative market", "High", "High", "High", "High: nutrient density and price", "Premium story-led lead; three claims only if each is independently verified"],
+            ["Values-based shoppers", "High", "High", "Moderate-high", "Moderate: price and place", "Certified clarity first; one seal plus descriptor and shelf guidance"],
+            ["General consumers", "Moderate", "Low-moderate", "Low", "Moderate: familiar benefit", "Familiar cue, availability and simple value message; avoid niche terminology"],
+            ["BD Positive", "High", "High", "High", "High: biodiversity and integration", "Whole-farm story with the standard's name explained in one sentence"],
+            ["BD Neutral", "Moderate", "Moderate", "High", "Moderate: local or concrete benefit", "Concrete local proof; simple explanation; no philosophical claims"],
+            ["BD Negative", "Low", "Low-moderate", "Moderate", "Low", "Evidence and transparency; avoid emotional or activist framing"],
+            ["Government-trust", "High", "High: public body", "Moderate", "Moderate", "Use a public or government-backed mark; independent audit as reinforcement"],
+            ["Third-party-trust", "High", "High: named independent body", "Moderate", "Moderate", "Name the certifier and standard; show the audit trail"],
+        ],
+        "caption": "Ratings are the author's synthesis of the cited evidence. High = consistent support; Moderate = mixed or single-study support; Low = weak or counter-evidence. The table does not measure consumer behaviour and is a hypothesis to test."
+    }),
+    ("p", "Four rules follow. First, certification is necessary but insufficient for the emerging regenerative market and values-based shoppers: they want the seal backed by a specific practice and outcome. Second, general consumers respond more to a familiar category frame than to a novel certification; a 5 per cent premium with a clear meaning is likely to beat a 20 per cent premium with a standards taxonomy. Third, the BD segments show that a whole-farm standard can build a large positive segment while leaving a persistent negative minority that needs evidence, not reassurance. Fourth, government-trust and third-party-trust rows show that the same certification is read differently by different shoppers, so the message must name who verified the product and why that verification is credible."),
+    ("p", "The synthesis also identifies a gap: no reviewed study tested the full matrix in live retail with actual purchases. The evidence is mostly stated preference, commissioned research or national statistics. The matrix should structure an in-market test of a few claim variants, a defined segment, a controlled price and measured conversion and repeat purchase. Without that step it remains a reasoned hypothesis, not an effectiveness claim."),
+
+    ("h1", "10. Strategic implications for brands, retailers and certifiers"),
+    ("h2", "10.1 Pricing and portfolio architecture"),
+    ("p", "The evidence argues for a good-better-best architecture rather than one premium. An entry tier should sit close to the conventional comparator with a familiar frame. A mid tier should carry a verified claim, a named certification and a 5-10 per cent premium, closer to the modal WTP than the 20-30 per cent premium used in some premium retail. A top tier should carry multiple independently verified claims, justified by demonstrated outcomes. The portfolio manages both the risk of serving only the tail and the risk of leaving the producer with little value."),
+    ("h2", "10.2 Certification and claims"),
+    ("p", "Brands should choose a standard that matches the segment and supply chain, then translate it into one consumer-facing claim. A legally safe generic claim is cheap but weak on differentiation; a tiered private standard adds credibility but also cost and complexity; a holistic biodynamic standard creates a strong whole-farm story but limits mass-market recognition. The best choice is the standard that can be verified at the required cost and explained in the target market's language, with a secondary claim that adds a distinct benefit. Claims should be specific and accompanied by a short explanation of what verification covers; a claim that cannot be defended under a greenwashing review is worse than no claim."),
+    ("h2", "10.3 Retail, communication and measurement"),
+    ("p", "Retailers control access, placement and the guidance available at the point of decision. A premium-only placement narrows the audience; a well-explained mainstream placement broadens it. Practical measures include a shelf or in-store cue naming the standard and its benefit, shelf guidance or QR access to a short practice summary, and availability in the mainstream aisle at a justifiable price. Communication should be tested for comprehension, not just recall: can the shopper say what the claim means and why it matters? Measurement should track awareness, comprehension, trial, repeat purchase and price acceptance. A small A/B test with a defined segment and controlled price can reveal more than a large survey."),
+    ("table", {
+        "title": "Table 8. Action, evidence base, owner and measurement",
+        "headers": ["Action", "Evidence base", "Owner", "KPI", "Horizon"],
+        "widths": [1.55, 1.85, 1.15, 1.75, 0.95],
+        "rows": [
+            ["Test a 5-10 per cent premium with a named standard and one benefit", "Regenified (2024); ASU (2025); Erekalo et al. (2025)", "Brand / category", "Trial rate, repeat rate, price acceptance", "6-12 months"],
+            ["Use two or three meaningful seals with distinct functions", "ASU (2025); Sonntag et al. (2023); Rejman et al. (2023)", "Brand / retailer", "Comprehension; trust rating; conversion", "3-6 months"],
+            ["Add shelf guidance or QR access to a practice summary", "OTA/Euromonitor (2025); Regenified (2024)", "Retailer / brand", "In-store comprehension; basket size", "3-9 months"],
+            ["Align placement and price by segment rather than one premium tier", "Ribeiro et al. (2026); Gorton et al. (2025)", "Retailer / brand", "Share of shoppers reached; margin per unit", "6-18 months"],
+            ["Monitor greenwashing and claim-defence risk", "Rejman et al. (2023); Regenified (2024)", "Legal / compliance", "Claim rejection rate; complaint rate", "Ongoing"],
+        ],
+        "caption": "Actions are proposed by the author from the cited evidence; they are not field-tested recommendations."
+    }),
+    ("h2", "10.4 Key risks"),
+    ("p", "The main risks are greenwashing, cost pass-through, supply-chain complexity, claim proliferation and availability failure. Greenwashing risk rises when a claim is broad, unverified or inconsistent across the portfolio. Cost pass-through risk rises when the premium exceeds the segment's willingness to pay. Complexity risk rises when every supplier carries a different seal. Claim proliferation risk rises when the shelf presents more logos than the shopper can compare. Availability failure is the most immediate: a trust cue cannot convert a product that is not on the shelf or not explained. Mitigation is disciplined claim architecture, independent verification, simple consumer translation and a measurement plan linking claims to actual purchases."),
+
+    ("h1", "11. Limitations"),
+    ("p", "Methodological. Most evidence is stated preference, and stated willingness to pay overstates actual purchase. The UK chicken study's joint estimation found stated-only estimates about 9 per cent lower, but this is not a full correction for hypothetical bias. Contingent valuation and survey experiments add strategic bias, scope effects and social desirability. The evidence also excludes many products and regions, so patterns should not be generalised without local validation."),
+    ("p", "Market and comparability. Organic and regenerative markets differ in scale, price levels, certification density and consumer literacy. A 5 per cent premium may be a large or small share of category margin. Studies use different products, countries, premium levels and designs; pooling them would be misleading. The report gives named studies and ranges rather than a single pooled estimate. Market-size figures are national or regional estimates and are orders of magnitude, not precise forecasts."),
+    ("p", "Source and sponsorship. Several studies are commissioned by industry bodies or certification programmes. Findings may be methodologically sound but may reflect commissioner interests. Each source is named with a year, and commissioned or industry-linked work is flagged where relevant. Secondary and unverified figures are labelled as such; no source was invented and no figure was attributed to a source that was not read."),
+    ("p", "Ethical and legal. This is a consumer-insight synthesis, not legal advice. Regenerative and organic claims are regulated differently by country and are subject to greenwashing, labelling and advertising rules. A claim accurate in one market may be unlawful or misleading in another. Brands and retailers should obtain local legal review before publishing a claim, especially where it links a practice to a health, environmental or social outcome."),
+    ("p", "Research gaps. Key gaps are live retail evidence on claim combinations, long-term repeat-purchase data, category-level price elasticity, and the effect of digital versus shelf communication. There is little evidence on how certification trust changes across price tiers and generations. Future work should use revealed-preference data, actual-purchase panels and in-market tests, disaggregated by income, geography and certification awareness."),
+
+    ("h1", "12. Conclusion"),
+    ("p", "Consumer willingness to pay for regenerative agriculture is real but conditional. The most robust finding is that a generic claim is weak. Organic is the most legible anchor in many categories, but it is not the most valuable on every product; climate, animal welfare, nutrition and local origin can outperform or complement it. Certification helps when it is specific, named and verifiable, and when it is paired with a practice story and a benefit the shopper already understands. It hurts when it is generic, crowded or disconnected from price."),
+    ("p", "The gap between intention and purchase is wide. About 40 per cent of US respondents were unsure what regenerative means; the mode of regenerative WTP was 5 per cent; only about 10 per cent in the climate-friendly farming study were willing to pay more than a 10 per cent premium; and the UK chicken study found stated-only estimates understated the joint estimate by about 9 per cent. The market is growing in interest but not yet in mass adoption. The opportunity is a portfolio that serves segments at different price points, with claims simple enough to understand and specific enough to be believed."),
+    ("p", "Brands should test a few claim variants with real consumers and prices, then scale what converts. Retailers should make the product available and explainable in the mainstream, not only in a premium aisle. Certifiers should improve legibility and comparability, because a label that cannot be compared is hard to trust. The next phase will be shaped less by the availability of regenerative standards than by the ability to prove, communicate and price them in mainstream terms."),
+
+    ("h1", "13. Sources"),
+    ("p", "All sources below were consulted. Figures are attributed to the source and year in the text. Where a figure is secondary or unverified, the text says so."),
+    ("p", "1. Organic Trade Association and Euromonitor International (2025). Regenerative Agriculture: Consumer Insights. OTA."),
+    ("p", "2. Regenified (2024). Regenerative Agriculture Consumer Report."),
+    ("p", "3. Arizona State University, Swette Center for Sustainable Food Systems (2025). Regenerative Food Capstone Report."),
+    ("p", "4. United States Department of Agriculture, Economic Research Service (2025). U.S. Organic Market. USDA ERS."),
+    ("p", "5. Research Institute of Organic Agriculture (FiBL) and IFOAM Organics International (2025). The World of Organic Agriculture 2025. FiBL."),
+    ("p", "6. FiBL and IFOAM Organics International (2026). The World of Organic Agriculture 2026. FiBL."),
+    ("p", "7. Soil Association Certification (2025). 26th UK Organic Market Report. Soil Association."),
+    ("p", "8. Australian Organic Limited (2026). Australian Organic Market Report 2026. Australian Organic Limited."),
+    ("p", "9. Agriculture and Agri-Food Canada (2024). Organic packaged food trends in Japan. Government of Canada."),
+    ("p", "10. Sonntag, A., Lemken, D., Spiller, A. and Schulze, J. (2023). German consumer study of combined organic, animal-welfare, climate and nutrition labels (discrete choice experiment)."),
+    ("p", "11. Gorton, G. et al. (2025). Consumer knowledge and perceived authenticity of food claims (best-worst scaling survey). Food Policy."),
+    ("p", "12. Ishaq, R., Kolady, A. and Grebitus, K. (2024). Consumers' preferences for carbon-friendly beef from prescribed grazing. Agribusiness."),
+    ("p", "13. Erekalo, L., Christensen, T., Denver, C., Gemtou, S., Fountas, S. and Pedersen, P. (2025). Consumers' willingness to pay a premium for climate-friendly farming. Agribusiness."),
+    ("p", "14. Ribeiro, J. E., Gschwandtner, A. and Revoredo-Giha, C. (2026). Combining stated and revealed preferences for valuing attributes associated with organic chicken meat. European Review of Agricultural Economics, 53(2), 678-714."),
+    ("p", "15. Nøstvold, A. et al. (2023). Trust in agricultural certification institutions in the Canadian Arctic (latent class analysis)."),
+    ("p", "16. Rejman, K., Kaczorowska, J., Halicka, E. and Prandota, A. (2023). How do consumers living in European capital cities perceive foods with sustainability certificates? Foods, 12(23), 4215."),
+    ("p", "17. Regenerative Organic Alliance (2024). Required Baseline Certifications and ROC Framework. Regenerative Organic Alliance."),
+    ("p", "18. Demeter International (2025). International Demeter Biodynamic Standard. Demeter International."),
+    ("p", "19. Folques, A., Paredes, M. R., Apaolaza, V. and Hartmann, P. (2026). Beyond environmental concern: multiple consumer value logics driving willingness to pay for food forest produce. Business Strategy and the Environment."),
+    ("p", "20. Li, H. and Lin, W. (2023). Would altruistic consumers place a higher value on sustainable foods? Foods, 12(19), 3701."),
+    ("p", "21. Jaeger, S. R., Harker, F. R. and Ares, G. (2023). Consumer insights about sustainable and 'beyond organic' agriculture: a study of biodynamics in the United Kingdom, Australia, Singapore and Germany. Journal of Cleaner Production, 401, 136744."),
+
+    ("h1", "14. Annex: verification and companion file"),
+    ("p", "This report was built from public web sources using web search and page extraction, then generated with Python and ReportLab. Page count, extracted text length and source-list presence were checked programmatically. A companion evidence table, bounty_evidence_table.csv, records the premium estimates, market figures and source references in machine-readable form and is submitted alongside this PDF. Table 7 is original analysis derived from the cited studies; it is not a measurement and should be labelled as such if reused."),
+]

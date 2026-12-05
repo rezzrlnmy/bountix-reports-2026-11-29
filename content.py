@@ -1,0 +1,48 @@
+# -*- coding: utf-8 -*-
+"""Executive summary and references for the Bountix report."""
+
+EXEC_SUMMARY = [
+    "This report examines how employers in remote and hybrid economies are adopting digital mental-health interventions, what the evidence shows about their effectiveness and value, and what constraints shape implementation. It synthesises peer-reviewed meta-analyses and randomised trials, employer-level evaluations, government and agency reports, and industry studies, with explicit attention to funding conflicts and measurement limits.",
+
+    "The demand side is strong but uneven. Global surveys report high stress and loneliness, with fully remote employees more lonely than on-site peers. The World Health Organization estimates that 15 per cent of working-age adults have a mental disorder at any point in time, and that depression and anxiety cost the global economy about US$1 trillion a year in lost productivity. In the United States, large majorities of workers report mental-health challenges, fear of disclosure remains substantial, and one in four employees in a 2026 National Alliance on Mental Illness poll said they had considered quitting because of mental health. Employer provision lags stated value: only about 29 per cent of American Psychological Association respondents reported an employee assistance programme, while 92 per cent said mental-health support matters when choosing an employer. Small and medium-sized enterprises face fixed-cost, expertise and privacy constraints that large firms can absorb.",
+
+    "The market includes self-guided apps, guided internet-based cognitive behavioural therapy, coaching, digital employee assistance programmes, therapy-matching and stepped care, peer support, AI triage and blended care. The best evidence is for guided CBT-based programmes for mild-to-moderate depression and anxiety. A 2025 Bayesian meta-analysis of 81 trials and 98 interventions in 25,480 employees found small but significant pooled effects (depression theta = 0.167; anxiety theta = -0.211; stress theta = -0.165), with 82.7 per cent of trials at high risk of bias. Real-world evaluations report larger improvements, but they are observational, often vendor-funded and subject to selection. Maistrello and colleagues found 56 to 63 per cent first-use among 178,119 platform users, rising to 86 to 90 per cent in an analytic cohort defined by repeated assessment, a reminder that engagement statistics depend on who is counted.",
+
+    "Employer-level return estimates vary widely. A 19-employer analysis reported a pooled return-on-investment multiple of 2.3 and net savings of US$159 per member per month, falling to 1.8 when non-clinical costs were included; other studies estimate several thousand dollars per employee per year in avoided work impairment. Vendor models can claim multiples of ten or more, but they depend on assumptions that employers should test rather than accept. The evidence supports modest average benefits and plausible productivity offsets, not guaranteed financial returns.",
+
+    "Privacy and works-council rules are material. EU health-data law requires a lawful basis and an impact assessment, and consent is often not freely given in employment. German and Dutch co-determination rules, Eurofound's mapping of employee-representation rights, and the EU Artificial Intelligence Act's prohibition on workplace emotion recognition, with narrow medical or safety exceptions, constrain what platforms may collect and how they may triage. Aggregate, thresholded reporting and separation of clinical from people-management data are essential.",
+
+    "Implementation is the binding constraint. Clear communication, manager support, time, technical support and tailoring predict uptake; insufficient communication, lack of time, unclear instructions and anonymity concerns predict disuse. Demographic differences in need and use require stratified reporting and inclusive design. Employers should run a phased, measured pilot with a comparison group, pre-specified outcomes and a pre-agreed decision rule, rather than buying a multi-year platform on vendor claims alone.",
+]
+
+REFERENCES = [
+    "American Psychological Association. (2023). 2023 Work in America Survey. https://www.apa.org/pubs/reports/work-in-america/2023-workplace-health-well-being",
+    "Department for Work and Pensions. (2024). Employer survey 2024. GOV.UK. https://www.gov.uk/government/statistics/employer-survey-2024",
+    "Deloitte. (2024). Mental health and employers: The case for investment and a practical guide. Deloitte UK.",
+    "Dialogue. (2026). 13x the ROI: The business case for virtual mental health care. Dialogue. https://www.dialogue.co/en/report/appeco/business-case-virtual-mental-health-care/full",
+    "Espel-Huynh, H., et al. (2025). Changes in work impairment and associated cost savings among employees receiving psychotherapy: Retrospective cohort study. PubMed PMID 40693923.",
+    "European Commission. (2026). Guide to the prohibited AI practices under the EU AI Act. European Commission.",
+    "Eurofound. (2024). Employee monitoring and surveillance: The challenges of digitalisation. Publications Office of the European Union.",
+    "Gallup. (2024). State of the global workplace: 2024 report. Gallup.",
+    "Gesetz über die Mitbestimmung der Arbeitnehmer (Betriebsverfassungsgesetz), § 87 Abs. 1 Nr. 6.",
+    "Hawrilenko, M., Smolka, C., Ward, E., Kavelaars, R., Brown, M., & Chekroud, A. (2025). The impact of enhanced behavioral health services on total healthcare costs among US employers: A site-level analysis of 19 cohort studies. Journal of Health Economics and Outcomes Research, 12(1), 246-251. https://doi.org/10.36469/001c.138634",
+    "International Organization for Standardization. (2021). ISO 45003:2021 Occupational health and safety management - Psychological health and safety at work: Guidelines for managing psychosocial risks. ISO.",
+    "International Organization for Standardization. (2022). ISO/IEC 27001:2022 Information security, cybersecurity and privacy protection - Information security management systems - Requirements. ISO.",
+    "Journal of Medical Internet Research. (2025). Optimizing workplace digital mental health interventions: Systematic review and meta-analysis. 27, e71253.",
+    "KFF. (2024). 2024 employer health benefits survey. KFF.",
+    "Lee, C. T., Harty, S., Enrique, A., Jimenez-Diaz, A., Hisler, G., Duffy, D., & Richards, D. (2026). Changes in workplace productivity and estimated cost savings during internet-based CBT in the Irish National Health Service. Journal of Medical Internet Research, 28, e80689. https://doi.org/10.2196/80689",
+    "Maistrello, G., Phillips, W., Lee, D. S., & Romanelli, R. J. (2024). Utilization and engagement with an employer-provided digital mental health platform: An international perspective. JMIR Formative Research. https://doi.org/10.1177/20552076241277180",
+    "Mind Share Partners. (2025). 2025 mental health at work report. Mind Share Partners.",
+    "National Alliance on Mental Illness. (2026). NAMI poll: Workplace mental health. NAMI.",
+    "Peeters, S. B., de Mul, M., Thielen, F. W., Sinokki, M., Staszewska, K., Salvador-Carulla, L., Lukersmith, S., Olaya, B., & Hakkaart-van Roijen, L. (2026). Uptake and engagement with digital mental health in the workplace: A mixed-methods analysis of the EMPOWER trial. Internet Interventions, 43, 100911. https://doi.org/10.1016/j.invent.2026.100911",
+    "Regulation (EU) 2016/679 of the European Parliament and of the Council of 27 April 2016 on the protection of natural persons with regard to the processing of personal data and on the free movement of such data (General Data Protection Regulation). Official Journal of the European Union, L 119, 1-88.",
+    "Regulation (EU) 2024/1689 of the European Parliament and of the Council of 13 June 2024 laying down harmonised rules on artificial intelligence (Artificial Intelligence Act). Official Journal of the European Union, L 2024/1689.",
+    "Stratton, E., Jones, N., Peters, S. E., Torous, J., & Glozier, N. (2021). Digital mHealth interventions for employees: Systematic review and meta-analysis. Journal of Occupational and Environmental Medicine, 63(8), e512-e525. https://doi.org/10.1097/JOM.0000000000002267",
+    "Ward, E. J., Fragala, M. S., Birse, C. E., Hawrilenko, M., Smolka, C., Ambwani, G., Brown, M., Krystal, J. H., Corlett, P. R., & Chekroud, A. (2023). Assessing the impact of a comprehensive mental health program on frontline health service workers. PLOS ONE, 18(11), e0294414. https://doi.org/10.1371/journal.pone.0294414",
+    "Wet op de ondernemingsraden (WOR), artikel 27.",
+    "World Health Organization. (2022). WHO guidelines on mental health at work. World Health Organization. https://www.who.int/publications/i/item/9789240053052",
+    "World Health Organization & International Labour Organization. (2022). Mental health at work: Policy brief. World Health Organization. https://www.who.int/publications/i/item/9789240057944",
+    "Clement, S., Schauman, O., Graham, T., et al. (2015). What is the impact of mental health-related stigma on help-seeking? A systematic review of quantitative and qualitative studies. Psychological Medicine, 45(1), 11-27. https://doi.org/10.1017/S0033291714000129",
+    "State of Wisconsin, Division of Personnel Management. (2023). 2023 Annual Enterprise Wellness Report: Summary of 2023 State of Wisconsin Enterprise Wellness programs and activities. https://dpm.wi.gov/Documents/BEI/2023AnnualWellnessReportFINAL.pdf",
+    "go2HR. (2024). 2024 workplace mental health survey. go2HR.",
+]

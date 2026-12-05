@@ -1,0 +1,71 @@
+# 5. A typology of gig-work regimes
+
+## 5.1 Four ideal types
+
+The analysis distinguishes four regime types, following the brief's categories but defining them by legal design.
+
+**Employee-centric presumption.** The law presumes employment once certain facts are shown, and the platform must rebut the presumption. The burden is the defining feature. The EU Directive is the general model; Spain's Riders' Law is a sector-specific model. This type is strongest on status but weakest if the factual threshold is narrow or enforcement is weak.
+
+**Contractor-centric rebuttable regime.** The law presumes employment but creates a statutory exemption for a defined platform activity, so that covered workers remain contractors with a benefits package. California's Prop 22 regime is the clearest example. The type is not simply "contractor-only": it retains the ABC test for other workers and a benefits floor for the exempt group. Its analytical significance lies in the boundary between the exempt and non-exempt sectors.
+
+**Hybrid or middle-path.** The law creates a third status, a welfare fund, or a social-security entitlement that does not require an employment finding. India's Rajasthan framework is a welfare-registry hybrid; Brazil's proposed "trabalhador plataformizado" is a third-status hybrid; South Africa's proposed expanded definition would be a hybrid if enacted. The type can protect workers without reclassifying them, but it can also stabilize precarious work.
+
+**Deregulatory or fact-specific.** The law avoids general platform legislation and leaves classification to courts, inspectors or tax authorities applying subordination, control or economic-reality tests. France, Germany and the Netherlands are best characterized this way. The label is descriptive of legal form, not of political intent: these systems can produce employee outcomes, as the Dutch Deliveroo judgment shows, but they do so case by case. They may be more flexible and less prone to formal loopholes, but they impose higher litigation costs and greater uncertainty.
+
+The four types are ideal types. Real jurisdictions mix them. Spain is employee-centric in delivery but fact-specific outside it. California is contractor-centric for drivers and employee-centric for most other workers. India is a welfare-registry hybrid with a general labour-code framework. Brazil is deregulatory in current law with a proposed third category. South Africa is deregulatory today with a proposed hybrid. The typology should therefore be read as a map of dominant mechanisms, not as a box.
+
+## 5.2 Applying the typology
+
+{{table:1}}
+
+The matrix shows that the typology correlates with, but does not determine, outcomes. A general presumption can be weak if inspectors lack data; a welfare registry can be robust if contributions are enforced; a fact-specific system can produce strong protection in individual cases. The most important cross-cutting variable is not the label but the institutional capacity to investigate platforms, obtain algorithmic data and bring or support claims.
+
+A second finding is that the direction of reform is not linear. The EU is moving toward a general presumption; India is building a welfare architecture without status; Brazil is debating a third category; South Africa is considering a broad redefinition; the Netherlands is individualizing status through case law; California is preserving a contractor carve-out. These trajectories can coexist because they address different risks: status, earnings, social protection and voice.
+
+# 6. Enforcement-gap analysis
+
+## 6.1 The gap between rule and right
+
+Formal recognition is not the same as effective protection. A worker may be legally entitled to minimum wage, leave or social security without being able to prove the claim, afford the dispute, or persuade an inspector to act. The gap is produced by five mechanisms: evidentiary asymmetry, access barriers, institutional fragmentation, regulatory carve-outs and weak sanctions.
+
+**Evidentiary asymmetry.** Platforms control the data that would prove subordination: assignment logs, GPS traces, ratings, deactivation records, pricing algorithms and communications. Workers often have only their own experience. The EU Directive addresses this by requiring declarations, information and, in some cases, disclosure of evidence. Other systems rely on discovery or on the worker's ability to obtain records through litigation. Where data access is weak, a rebuttable presumption can be undermined by the platform's own unexplained records.
+
+**Access barriers.** Employment tribunals may be cheap, but they are not free. Legal aid is limited, language and documentation barriers are real, and class or collective claims are uncommon in many systems. A worker who loses a status case may face costs or retaliation. The result is a rationing of justice: the workers who enforce rights are those with resources, stable housing and time.
+
+**Institutional fragmentation.** Classification, tax, social security, health and safety and competition are often administered by different bodies. A worker may win an employment claim but still be treated as self-employed for tax; a platform may comply with welfare contributions but not with employment obligations. The EU Directive attempts to coordinate status, algorithmic management and data protection, but implementation remains national.
+
+**Carve-outs and arbitrage.** Sectoral exemptions, state-level statutes and self-employment schemes create routes around general rules. Prop 22, the Indian welfare model and Brazil's proposed third category all show how a platform can keep most workers outside employment while providing a narrower benefit. Regulatory arbitrage is strongest where platforms operate across jurisdictions and can reallocate work to the most permissive regime.
+
+**Weak sanctions.** Penalties matter only if they are likely and large enough to change behaviour. Fines may be treated as a cost of doing business. In some systems, the main sanction is retrospective back pay, which benefits individual workers but does not deter future misclassification. Inspectors need resources, detection methods and the power to fine or deregister.
+
+## 6.2 What the comparison shows
+
+{{table:2}}
+
+The enforcement gap is largest in jurisdictions with strong formal rights but weak data and inspection capacity. It is also significant in jurisdictions with modest formal rights, where the cost of litigation may exceed the benefit. The common thread is that the party with the information and the resources is usually the platform. Reform that does not address that asymmetry will produce rights on paper and little in practice.
+
+The most promising enforcement designs combine three elements: a burden-shifting rule, a statutory data-access or inspection right, and a remedy that is both retroactive and deterrent. The EU Directive comes closest by design, although its implementation will determine whether it works. Spain's Rider Law pairs a presumption with information duties. India's welfare model creates an administrative data trail through the Central Transaction Information and Management System, which can support both welfare delivery and enforcement. Brazil's pending bill would create contributions and obligations but does not yet provide an inspection regime. South Africa's proposed presumption would need strong CCMA and inspectorate capacity to matter.
+
+# 7. Reform momentum and the path to 2027
+
+## 7.1 Timeline
+
+{{table:3}}
+
+The timeline shows three phases. From 2020 to 2022, the field moved through court decisions and sector-specific statutes: Uber in the UK, the Riders' Law in Spain, the Deliveroo cases in France and the Netherlands, and Prop 22 in California. From 2023 to 2025, the focus shifted to general frameworks: the EU Directive, the Dutch Supreme Court's Uber ruling, India's Labour Codes, the UK Employment Rights Act and the Brazilian legislative process. From 2026 to 2027, the issue is implementation: transposition, committee reports, gazettes and first enforcement actions.
+
+## 7.2 Likely reform directions through 2027
+
+Four directions are plausible. The first is **presumption convergence**: the EU's 2 December 2026 deadline will push member states toward a general rebuttable presumption, and Spain and the Netherlands may adjust their national rules. The second is **welfare-registry expansion**: India's model, and to some extent Brazil's proposed contributions, will likely broaden social protection without full reclassification. The third is **third-category experimentation**: Brazil's committee substitute and South Africa's proposed expanded definition show that legislators are willing to create something between employment and self-employment. The fourth is **enforcement-first**: Germany's approach, and the UK's reliance on individual claims, will continue to produce case-by-case outcomes.
+
+The base case for 2027 is not a single global model. It is a patchwork in which the EU provides a strong floor, some member states exceed it, others lag; India and Brazil expand welfare and third-category rules; South Africa's reforms are still pending; and the United States remains a dual statutory patchwork. The most likely 2027 developments are national transposition laws in the EU, further Brazilian committee activity, South African NEDLAC and State Law Advisers processes, and continued Dutch litigation. A dramatic shift to a single global standard is unlikely by 2027.
+
+These are planning judgements, not forecasts. They are labelled as estimates because they depend on political negotiations, court appeals and implementation capacity that the report cannot predict. The useful watch indicators are: whether the EU transposition laws include a broad presumption and data-access rules; whether Brazil's bill reaches a vote and what category it creates; whether South Africa's Bills are promulgated in 2028 or delayed; whether India's state rules extend coverage beyond registration; and whether the Netherlands Court of Appeal's individualised approach survives appeal.
+
+# 8. Conclusion
+
+The evidence supports a simple conclusion: classification systems are converging on the problem, not on the answer. The EU has chosen a general presumption; Spain has chosen a delivery-specific presumption; California has chosen a dual regime; India has chosen welfare without status; Brazil is debating a third category; South Africa is considering a broad redefinition; and France, Germany and the Netherlands are relying on courts and inspectors. Each choice reflects a different view of risk, flexibility and the state's role.
+
+The rights gaps are structural. Platforms hold the data; workers hold the claims; regulators hold the power but often lack the resources; and the legal label determines which protections apply. A report that recommends only a status test will miss the enforcement and data dimensions. A report that recommends only a welfare fund will miss collective voice and job security. The strongest reforms combine a clear test, a real burden shift, audit and transparency, portable social protection and enforceable bargaining rights.
+
+Five implications follow. First, legislate the burden, not just the label: a presumption is only as good as the evidence available to the worker and the regulator. Second, require data access and algorithmic transparency, with independent oversight. Third, make social protection portable and contribution-based, so that welfare does not depend on a single employment relationship. Fourth, protect collective voice, including for workers who are not employees. Fifth, build enforcement capacity: inspections, dedicated investigators, accessible dispute resolution and meaningful penalties. These measures are not mutually exclusive, and they can be sequenced. The next two years will test whether the current wave of legislation produces real rights or a new set of labels.

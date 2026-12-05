@@ -1,0 +1,65 @@
+# -*- coding: utf-8 -*-
+"""Chapters 9-10: infrastructure and barriers."""
+
+CH9 = [
+("h1", "9. Infrastructure gaps: transport, storage and monitoring"),
+("h2", "9.1 The transport problem"),
+("p", "DAC plants are usually small and dispersed, while CO2 pipelines are large, expensive and shared. A 1,000-tonne-per-year plant produces a tiny flow compared with a 500,000-tonne terminal or an industrial cluster, so building a dedicated pipeline for it is uneconomic. The solution is a hub: multiple capture sources connect to a shared pipeline and injection hub. The South Texas and Louisiana projects are designed around this logic, as are the East Coast and HyNet clusters in Europe. But hubs take years to build and require anchor tenants, offtake agreements and a credible storage operator."),
+("p", "Pipeline transport of CO2 is technically mature, but it is not a drop-in utility. It requires compressive energy, materials compatible with dry or supercritical CO2, leak detection, and regulatory permitting for a new class of infrastructure. In the United States, the Pipeline Safety Regulation and environmental review processes shape timelines; in Europe, the EU's CO2 transport network and the Net-Zero Industry Act's storage provisions create a framework but not yet a dense network. The result is a catch-22: storage operators want CO2 to fill pores, but capture projects need permitted storage before they can invest."),
+("h2", "9.2 Storage site availability and pore space"),
+("p", "Global theoretical storage capacity is large, but usable, characterised and permitted capacity is much smaller. Deep saline aquifers, depleted oil and gas fields and basalt formations are the main options. Basaltic mineralisation, as in Iceland and Oman, offers very long-term storage but is site-specific. Depleted gas fields can be retrofitted but may have existing wells, pressure constraints and legacy liability. Saline aquifers are widespread but require detailed characterisation, plume modelling and long-term monitoring."),
+("p", "The binding constraints are not the total volume of pore space but the number of wells, the pressure regime, the distance from the capture source, the ownership of pore space, and the liability regime. In the United States, Class VI wells are the primary federal pathway for dedicated CO2 storage, but their permitting has been slow. In Europe, the Net-Zero Industry Act's 50 Mt target requires Member States to develop storage and transport infrastructure and to report annually, but operational capacity will vary. In the Middle East, oil and gas companies have extensive geological knowledge and existing infrastructure, which could advantage them, but pore-space ownership and cross-border rules are unsettled."),
+("h2", "9.3 Monitoring, verification and liability"),
+("p", "Permanent removal claims depend on monitoring, reporting and verification (MRV). For geological storage, this includes seismic and pressure monitoring, well integrity checks, groundwater sampling and surface observations. For mineralisation, it includes evidence of reaction and long-term stability. MRV is expensive relative to a small plant's revenue, which is why shared monitoring and standard protocols matter. Voluntary markets increasingly require third-party verification and robust permanence standards, but methodologies vary."),
+("p", "Liability is a longer-term issue. Operators and regulators must decide who is responsible if a plume migrates, a well leaks or a site is abandoned after the operator exits. Insurance, trust funds and statutory liability caps are still evolving. A clear liability regime is not a barrier to building a plant today, but it affects lender and investor confidence and the cost of long-term monitoring. Policy should publish liability rules early and fund monitoring transition periods."),
+("table", {
+ "caption": "Table 5. Infrastructure gaps, constraints and mitigation options",
+ "header": ["Gap", "Why it matters", "Evidence / constraint", "Mitigation"],
+ "widths": [1.45, 1.85, 2.15, 1.75],
+ "rows": [
+  ["Shared CO2 transport", "Small plants cannot justify dedicated pipelines", "Hub economics; pipeline lead times; permitting", "Anchor tenants; regional hubs; shared pipeline operators"],
+  ["Storage characterisation", "Unknown capacity and injectivity", "Survey, seismic, modelling costs; time", "Public storage databases; shared appraisal; government funding"],
+  ["Well licensing", "Class VI / equivalent permits slow injection", "Regulatory backlog; agency capacity", "Streamlined permitting; standardised applications; parallel review"],
+  ["Long-term monitoring", "MRV costs and liability uncertainty", "Monitoring cost per tonne; site integrity", "Common protocols; pooled monitoring; transition funds"],
+  ["Pore-space ownership", "Who can inject and who is liable", "Fracture, mineral and surface rights vary", "Clear registries; auctions; legal reform"],
+  ["International transport", "Cross-border DAC and storage trade", "Treaties, shipping, standards", "Australia-Singapore-type agreements; certification"],
+ ],
+ "source": "Author's synthesis of IEA (2020, 2022), European Union (2024), Global CCS Institute (2024) and project disclosures.",
+}),
+("h2", "9.4 The infrastructure bottleneck in practice"),
+("p", "The practical consequence is that a DAC project's schedule is often set by storage and permitting, not by the capture plant. Developers may complete engineering and secure offtake, then wait for a storage operator, a pipeline route or a regulator. This creates a portfolio risk: some projects proceed, others stall, and the cost of delay falls on the developers and the public support programmes. A policy that funds capture without funding storage is likely to produce a queue of plants with nowhere to put the CO2."),
+]
+
+CH10 = [
+("h1", "10. Barriers to scale: technical, economic, regulatory and social"),
+("h2", "10.1 A structured barrier assessment"),
+("p", "DAC faces a stack of barriers that interact. Energy cost and availability affect operating cost and siting; capital cost and cost of capital affect financing; storage and transport affect feasibility; permitting and liability affect timelines; and social acceptance affects siting. A barrier that is small in isolation can be decisive in combination. Table 6 summarises the main barriers, their mechanisms, the evidence and the severity of the challenge."),
+("figure", {"path": "/root/.hermes/cache/scratch/bountix-reports/figs/fig4_barriers.png", "caption": "Figure 3. Barrier severity vs tractability, 2026", "source": "Author's qualitative assessment synthesising the evidence in Sections 7-11. Positions are analytical judgements, not measured data."}),
+("table", {
+ "caption": "Table 6. Barrier assessment and mitigation",
+ "header": ["Barrier", "Mechanism", "Evidence and examples", "Severity", "Mitigation"],
+ "widths": [1.25, 1.55, 2.05, 0.95, 1.85],
+ "rows": [
+  ["Capital cost and cost of capital", "High upfront spend, long payback, first-of-a-kind risk", "US$600-1,000/t FOAK; 45Q covers part", "High", "Stable credits, low-cost finance, hub cost-share"],
+  ["Energy supply and heat", "Large electricity/heat demand; grid constraints", "1,500-2,500 kWh/t planning range", "High", "Renewables, waste heat, nuclear heat, storage"],
+  ["Storage and transport", "Pore space, wells, pipelines, permitting", "Hubs; Class VI delays; 50 Mt EU target", "Very high", "Fund shared infrastructure early; open access"],
+  ["Permitting and siting", "Environmental review, land, community consent", "Multi-year timelines in US/EU/AU", "High", "Strategic designation; one-stop shops; early engagement"],
+  ["Offtake and demand", "Uncertain buyers; price and quality risk", "Oversubscribed pilots; corporate offtake", "High", "Procurement contracts; standards; offtake guarantees"],
+  ["MRV and liability", "Verification cost; long-term liability", "Methodologies vary; liability evolving", "Medium-high", "Standard protocols; registries; liability clarity"],
+  ["Water and land", "Local constraints and competition", "Water use in some routes; land for air handlers", "Medium", "Water accounting; siting; co-location"],
+  ["Supply chain and sorbents", "Limited manufacturing capacity; cost", "Sorbent production scales slowly", "Medium-high", "Fund manufacturing standards; dual sourcing"],
+  ["Social licence", "Perception, local impacts, equity", "Community concerns near storage/plants", "Medium", "Early engagement; benefit sharing; transparency"],
+ ],
+ "source": "Author's synthesis of IEA (2022), One Earth (2023), CRS (2024), European Union (2024) and project disclosures. Severity is an analytical judgement.",
+}),
+("h2", "10.2 Economic barriers: the cost of capital is the gate"),
+("p", "The most important economic barrier is not the levelised cost of CO2 alone but the cost of capital. A project with a 15-year revenue stream and a first-of-a-kind risk profile faces a high discount rate, which raises the levelised cost even if the technical cost is low. Tax credits, grants and offtake contracts reduce risk, but they do not eliminate the need for a large upfront investment. The result is a market where projects are financed through a mix of government support, corporate balance sheets and project finance, with bankability depending on contracted revenue."),
+("p", "This has a distributional effect: large developers with access to capital can bid for support, while small innovators struggle. It also encourages hub-based, standardised projects over bespoke one-offs. Policy can counteract this by offering grants for pre-development, guarantees against construction risk, and long-term contracts that allow project finance. Without those, the sector will continue to produce a few flagship projects rather than a competitive industry."),
+("h2", "10.3 Regulatory and infrastructure barriers"),
+("p", "Permitting is a cross-cutting barrier. A DAC project may need land use permits, air quality permits, water permits, pipeline permits, storage well permits and environmental approvals. In some jurisdictions these are sequential, which adds years. In others, a single strategic project designation can accelerate review, but it can also create political opposition. The EU's Net-Zero Industry Act aims to reduce permitting burdens for strategic projects, and the US has used federal designations for DAC hubs, but the administrative capacity of agencies often lags the ambition."),
+("p", "Storage is the harder constraint. Even where pore space exists, characterisation is expensive, wells are few, and liability is unclear. A project may be allowed to capture but not to inject, or to inject only into a field already committed to industrial CO2. This is why the order of policy matters: storage licensing and transport infrastructure should precede or accompany capture deployment, not follow it."),
+("h2", "10.4 Social, ethical and equity barriers"),
+("p", "DAC is often presented as a technical fix, but it has social dimensions. Large air-handling facilities, pipelines and injection wells can affect local landscapes, water resources and property values. Communities may welcome the jobs and tax revenue or fear the risks. The carbon removal market also raises questions of fairness: who pays for removal, who receives the credits, and whether companies can use DAC to justify continued fossil fuel production. These are not peripheral issues; they shape siting and political support."),
+("p", "A credible policy response includes early community engagement, benefit-sharing, transparent monitoring and clear rules on the use of removal credits. It also requires honesty about scale: DAC is not a substitute for emissions reduction, and framing it as one can undermine trust. The IPCC's assessment emphasizes that CDR options have constraints and that deployment must be accompanied by rapid emissions cuts (IPCC, 2022)."),
+("callout", "Synthesis: the binding constraints are capital, energy and storage. Technical performance is good enough for deployment; the system around the technology is not yet ready for scale."),
+]

@@ -1,0 +1,8 @@
+
+# Abbreviations
+
+The report uses the following abbreviations: AI, artificial intelligence; API, application programming interface; BaaS, blockchain-as-a-service; DILRMP, Decentralized Irrigation and Land Resources Management Programme; DPoS, delegated proof of stake; Drex, the Central Bank of Brazil's digital currency initiative; e-Court, the e-court information system of India; IPFS, InterPlanetary File System; IoT, internet of things; NIC, National Informatics Centre; OCR, optical character recognition; NER, named entity recognition; NGDRS, National Generic Data Repository for the Land Records System; ULPIN, Unique Land Parcel Identification Number; UL, Unique Land. The full list of references is in the reference section.
+
+# Findings at a Glance
+
+The report's central finding, which is the answer to the fourth research question, is that the observed outcomes are determined by state capacity and the legal framework, not by the technology. The countries with the strongest state capacity, Rwanda and India, have the best observed outcomes: national cadastral digitisation and infrastructure adoption. The countries with the weakest state capacity, Nigeria and Bangladesh, have the weakest observed outcomes: a partnership without public statistics and a proposal without a pilot. The countries with the largest customary majorities, Ghana and Nigeria, have the weakest legal recognition of customary land, which is why the pilots are bounded. The report therefore recommends a sequence of reform: digitise the cadastre, enact the legal framework, deploy the blockchain audit trail, integrate the records, and only then extend to customary land. This sequence is the only one that has produced observed outcomes in the countries studied.

@@ -1,0 +1,25 @@
+# 7. Transparency and explainability features
+
+## 7.1 What the evidence supports
+
+The transparency literature distinguishes several features that are often collapsed into a single "explanation". These include disclosure that AI is used; a description of the system's purpose and limits; the data used and its source; the logic or factors behind a recommendation; the model's performance and error rates; the ability to contest a decision; and the availability of a human alternative. They differ in cost, in what they reveal, and in whether they are likely to improve or distort trust.
+
+Ben David et al. (2021) provide the strongest experimental evidence that explanation type matters, but also that the effect depends on context. Accuracy-based explanations helped when the model performed well; feature-based and accuracy-based explanations helped more after failure; when performance was immaculate, the choice mattered less. The study did not test every feature, and it used a simulated advisor. Its practical implication is that explanations should be matched to the consumer's need: a summary of what the system does and does not do for routine questions, and a more detailed reason-for-the-recommendation for consequential ones.
+
+Cao (2025) finds that autonomy and intelligence enhance perceived interpretability and interactivity, and that structural assurance—evidence that the system is governed, monitored and backed—matters for trust. This supports a design position that combines explanation with assurance: a plain-language description plus evidence of testing, audit and recourse. Explanation alone is weaker than explanation plus accountability.
+
+Burrell (2016) provides the conceptual caution. Opacity arises from corporate secrecy, technical illiteracy and the intrinsic complexity of machine learning, and these require different remedies. A firm that cannot explain a model because it is a black box should not pretend that a longer narrative solves the problem. The appropriate remedy depends on the source of opacity, and for many consumer financial decisions the right answer is a simpler model, a human review or a decision the consumer can understand—not a post-hoc rationalization.
+
+## 7.2 Design implications
+
+Five design implications follow from the evidence. First, disclose the boundary: state whether the output is AI-generated, AI-assisted or human-reviewed, and what the human's role is. Second, explain the recommendation in terms the consumer can act on: the factors that mattered, the assumptions used and the conditions under which the advice would change. Third, state the limits explicitly, including the domains in which the system should not be relied on. Fourth, provide a low-friction route to review, correction or appeal, with a named accountable owner. Fifth, publish or provide evidence of performance and bias testing in a form that is comprehensible, and do not equate documentation with suitability.
+
+# 8. Synthesis
+
+The evidence supports a conditional conclusion. AI-generated financial advice can be useful, especially for low-stakes, repetitive and well-specified tasks, but the same technology can produce confident, plausible and wrong guidance that consumers lack the expertise to detect. Trust is therefore best treated as a calibration property of the whole system—model, interface, institution and redress—not as a feeling that disclosure can manufacture.
+
+Three design principles are robust across the evidence. Explain competence, not mystique. Consumers respond to perceived competence and intelligibility, and elaborate complexity can signal expertise without improving understanding (Chevrier et al., 2026; Burrell, 2016). Pair explanation with assurance, because trust in organisations depends on accountability as much as on information (Cao, 2025; Consumer Reports, 2025). And preserve a human path that is real, not nominal: a review route that is slow, obscure or discretionary is not a meaningful safeguard (CSA, 2024; ASIC, 2024a).
+
+The policy implication is proportionate. Regulators should require disclosure of AI involvement, reasons for consequential recommendations, evidence of testing, and an effective appeal route, while leaving firms free to choose the technology. They should also monitor governance, because the Australian review shows that adoption can outpace controls (ASIC, 2024a). Consumers should be treated as capable of calibrated use when given intelligible information and a credible alternative, not as passive recipients of either a model or a salesperson.
+
+The evidence base does not support stronger claims. It does not show that AI advice improves financial outcomes, that a particular disclosure increases trust by a measurable amount across populations, or that cross-national differences are driven by culture rather than by market structure, regulation and survey design. Those are the questions that future research should answer with longitudinal and field designs.

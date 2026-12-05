@@ -1,0 +1,25 @@
+# 9. Conclusions and recommendations
+
+## 9.1 Conclusions
+
+First, AI-assisted and autonomous advice must be distinguished by the presence of effective human discretion, not by marketing language. A system that generates a recommendation without meaningful human review is autonomous for regulatory purposes, whatever it is called. This distinction should be explicit in consumer information because it determines what the consumer can expect from review, redress and accountability.
+
+Second, trust in AI financial advice is a calibration problem more than a belief problem. Consumers weigh perceived competence, the cost of error, the intelligibility of the advice and the presence of accountability. Experimental evidence supports causal claims about several design features—algorithm aversion after errors (Dietvorst et al., 2015), task-dependent preference for algorithms (Castelo et al., 2019), the effect of explanation type on adoption and payment (Ben David et al., 2021), and the modest and context-dependent role of anthropomorphism (Plotkina et al., 2024). Survey evidence about interest, concern and institutional trust is correlational and should not be used to claim effects.
+
+Third, competence and intelligibility matter more than human-likeness. The best available robo-advisory evidence identifies perceived competence as a necessary condition for trust and finds little consistent benefit from anthropomorphism (Cao, 2025; Plotkina et al., 2024). Complexity can raise perceived competence while lowering intelligibility, and in preregistered experiments the competence channel did not translate into greater adoption of algorithmic advice (Chevrier et al., 2026). Design should therefore favour clear, grounded explanations over sophisticated-sounding ones.
+
+Fourth, institutional arrangements do much of the work. Disclosure, suitability, explainability, audit and redress determine the expected cost of relying on a flawed system. The six jurisdictions examined retain human or organisational accountability, but they differ in whether those obligations are expressed through AI-specific rules, conduct rules or supervisory guidance. The EU is furthest ahead on AI-specific high-risk obligations; Canada and Australia are strongest on explainability and governance expectations; the United Kingdom and the United States rely on conduct-based standards with sectoral guidance; Singapore is implementing a new risk-based framework with a staged effective date.
+
+Fifth, the evidence base is insufficient to support claims about welfare effects. There are few longitudinal field studies, most experiments use hypothetical or low-stakes tasks, and survey measures of trust are not equivalent. Any firm or regulator that claims AI advice will improve financial outcomes is extrapolating beyond the evidence.
+
+## 9.2 Recommendations
+
+%%TABLE:recommendations%%
+
+The recommendations are ordered by robustness to uncertainty. The first three—disclose the AI role, explain consequential recommendations, and provide a real review route—are supported by experimental and survey evidence and by regulatory expectations in every jurisdiction examined. The next three—assurance, testing and governance—are supported by supervisory evidence and by the logic of accountability, though their consumer-level effects are not well quantified. The final recommendation—invest in longitudinal field evidence—is a research priority, not a compliance requirement, but it is necessary if the industry is to move from plausible design principles to demonstrated effects.
+
+## 9.3 Research agenda
+
+Five gaps are priority. First, longitudinal studies that follow consumers across market cycles and measure both reliance and outcomes, rather than cross-sectional trust. Second, field experiments with real financial consequences and realistic advice, especially for debt, retirement and credit decisions where stakes are high. Third, designs that separate the effect of disclosure from the effect of assurance, since most studies test one or the other. Fourth, work on how explanations interact with numeracy, financial literacy and language, because the same text may inform one consumer and overwhelm another. Fifth, comparative research that uses a common trust instrument across countries, so that cross-national differences can be attributed to something other than question wording and market structure.
+
+Until that evidence exists, the defensible position is that AI can extend the reach of financial guidance and that transparency and accountability can make its use safer, but that neither technology nor regulation alone can guarantee appropriate reliance. The burden should be on firms to demonstrate that their systems are fit for the decisions they inform, and on regulators to ensure that consumers have a meaningful path when they are not.

@@ -1,0 +1,158 @@
+# 10. Comparative evaluation
+
+## 10.1 Criteria and method
+
+The matrix in Table 6 compares the five models on seven dimensions: cost structure, delivery speed, brand control, scalability, operational complexity, returns handling and fit for an independent retailer. The assessments are qualitative. They are based on the structure of each model, the published examples discussed in Sections 4 to 9 and the stated weaknesses of the models in the literature. They are not measured scores. The purpose is to make trade-offs explicit so that a retailer can apply its own data and priorities.
+
+The matrix should be read as a set of implications, not a ranking. A model that scores well on cost may score poorly on control; a model that offers high control may be uneconomic at low volume. The relative ranking depends on the retailer's order volume, SKU breadth, market density, return rate and tolerance for operational complexity.
+
+[[TABLE:6]]
+
+## 10.2 Reading the matrix
+
+Self-fulfilment scores best on control and worst on scalability: credible where space, labour and systems exist and volume is high enough to spread fixed costs, but the most expensive per order at low volume. 3PL scores well on cost and scalability and moderately on control and complexity; its weaknesses are provider margin, minimum volumes and operational dependency. Drop-shipping scores best on fixed cost and worst on control, speed and returns, and can convert a fit-sensitive return into a lost sale. Hybrid scores well on cost and scalability but poorly on complexity, and is the most credible long-term structure for a meaningful catalogue if data quality and contract design hold. Marketplace fulfilment scores well on fixed cost and scalability but poorly on control, and is less credible as a sole channel for a brand that depends on first-party customer data.
+
+The literature reinforces that outsourcing is not automatically value-creating. Yurt, Sorkun and Hsuan (2023) show that the benefits of logistics outsourcing depend on managing interdependencies among service elements. A brand that outsources outbound but keeps returns, customer service and marketing in-house may create a gap rather than a saving; the matrix captures this through the complexity and control columns.
+
+# 11. A decision framework for independent retailers
+
+## 11.1 Five questions
+
+The first question is volume and mix. A retailer with fewer than about 500 orders a month, a long tail and limited capital should probably start with drop-shipping or a marketplace and move to 3PL as volume justifies; a retailer with 5,000 or more orders a month and a concentrated assortment should probably use a 3PL or a hybrid. These are heuristics, not rules.
+
+The second is market density. In a dense market, local stock is cheap to hold and fast to deliver; in a sparse market, direct shipping may be the only option for some destinations, and the retailer should accept longer times on those lanes.
+
+The third is returns. A high return rate argues for local returns infrastructure and a model that can grade and restock quickly, and against drop-shipping, where the item may have to go back to a distant supplier.
+
+The fourth is capability. Self-fulfilment requires labour, space and systems; drop-shipping requires supplier and returns management; 3PL requires integration and performance management; hybrid requires all of the above plus data reconciliation. The retailer should choose what it can operate well.
+
+The fifth is regulation. In the EU or US, the de minimis and IOSS changes make direct low-value parcels more expensive, so local stock or a registered intermediary may be necessary and can outweigh a lower logistics rate.
+
+## 11.2 Decision rubric
+
+Table 7 sets out a simple rubric. It is a starting point for discussion, not a prescription.
+
+[[TABLE:7]]
+
+## 11.3 Common failure modes
+
+Four failure modes recur: choosing a model for peak season and not planning the return; treating a 3PL contract as a cost negotiation rather than an operating partnership, leaving the retailer without visibility on exceptions; using drop-shipping for the core range and discovering that returns and delivery times undermine conversion; and expanding into a new market without registering for tax or setting up local compliance. Each is avoidable with the questions in Section 11.1 and the review triggers in Table 7.
+
+# 12. Conclusions and recommendations
+
+## 12.1 Findings
+
+First, there is no universally best fulfilment model. The five models are solutions to different constraints. Self-fulfilment controls the experience but consumes capital and space; 3PL buys scale and expertise but shares control; drop-shipping avoids inventory but weakens control, speed and returns; hybrid optimises across items but raises coordination cost; marketplace fulfilment bundles demand and logistics but transfers the customer relationship.
+
+Second, returns are the strongest argument against pure drop-shipping for fit-sensitive apparel. Published rates for online apparel returns are consistently higher than in-store rates, and the cost of a return is not limited to postage. A retailer with a 22 per cent return rate and a low recovery value can lose more to returns than it saves on outbound freight.
+
+Third, regulatory change is reshaping the economics of direct low-value parcels. The EU's removal of the EUR 150 IOSS threshold and the US's repeal of Section 321 both push toward local stock or intermediary management. The timing matters: the EU changes take effect in stages through 2028, while the US repeal takes effect on 1 July 2027.
+
+Fourth, scale and network density reduce cost and improve speed, but they are not equally available to independent retailers. A brand can access density through a 3PL, a platform or a hybrid arrangement, but it cannot create it alone. The M&S-ZEOS result, with delivery cost reductions of up to 58 per cent and returns processing falling from up to 35 days to eight days, shows what access can deliver (WWD, 2026).
+
+Fifth, the choice should be driven by the total contribution margin, not by the logistics rate alone. A cheaper outbound rate can be more expensive once returns, duty, payment fees and stock risk are included.
+
+## 12.2 Recommendations
+
+For a small independent with a long tail and limited capital, start with drop-shipping or a marketplace for test items, but keep the core range on domestic stock or a 3PL. Do not let a low outbound rate drive the whole catalogue. Track returns by SKU from the first quarter.
+
+For a mid-sized independent with 5,000 to 20,000 orders a month, use a 3PL in the primary market and a hybrid for the second market. Negotiate minimum volumes and returns SLAs explicitly. Build a single view of inventory and fulfilment cost across providers, or the hybrid will become a cost centre.
+
+For a brand that sells through a marketplace, treat the platform as a channel, not a substitute for ownership. Keep first-party data where possible, use the platform for demand and logistics, and preserve a direct store for customers who value the brand experience.
+
+For any brand expanding into the EU or the US, model compliance before scaling. Register where required, choose an intermediary or local entity, and stress-test the cost structure against the 2027 and 2028 rules. A decision that is cheap in 2026 can be expensive in 2028.
+
+## 12.3 What would change the answer
+
+The analysis would change if return rates fell sharply through better sizing tools and product information, if cross-border logistics costs fell through automation, or if regulators reintroduced a durable de minimis threshold. It would also change if a retailer's product mix were dominated by low-fit items such as accessories or outerwear, where returns are lower and drop-shipping becomes more credible. These are scenarios for monitoring, not assumptions for the base case.
+
+# 13. Methodology, limitations and sources
+
+## 13.1 Method and limitations
+
+The report is a desk-based review of publicly available sources: government statistics and legislation, company filings and investor disclosures, peer-reviewed articles and established industry reports. The five models were defined first, then evidence was organised by model and by market. Each figure is attributed to its source and year. Where sources disagree, the report presents the range rather than an average. Illustrative cost bands and the worked example are labelled as estimates. The prose runs to about 12,400 words, excluding tables, figures and the bibliography.
+
+The report does not have access to proprietary retail data, and the examples are not a representative sample. Return rates use different denominators: orders, items and sales value. The illustrative cost bands are built from published fee structures and assumed parameters, not a live quotation. The country examples focus on larger firms because their disclosures are more detailed. The report does not assess the current legal status of every regulation in every market; it summarises the principal thresholds and dates relevant to the models discussed. Readers should confirm the position for their own goods, origins and destinations before making a compliance decision.
+
+
+# Bibliography
+
+Amazon (2024) *2024 Small Business Empowerment Report*. Seattle: Amazon.
+
+ASOS plc (2025) *Annual Report and Accounts 2025*. London: ASOS plc.
+
+Australian Taxation Office (2024) *GST on imported low-value goods*. Canberra: ATO.
+
+Boohoo Group PLC (2024) *Annual Report and Accounts for the year ended 28 February 2024*. London: Boohoo Group PLC.
+
+Boohoo Group PLC (2025) *Annual Report and Accounts for the year ended 28 February 2025*. London: Boohoo Group PLC.
+
+Boohoo (n.d.) *Debenhams Group rebrand and marketplace model*. Available at: https://www.boohoo.com (accessed 2026).
+
+Coupang, Inc. (2024) *Completion of the acquisition of Farfetch*. Seoul: Coupang.
+
+Congressional Research Service (2025) *Section 321 de minimis suspension and the administration of duties on low-cost shipments*. Washington, DC: CRS.
+
+Coresight Research (2023) *Apparel and footwear returns in the United States*. Boston: Coresight Research.
+
+DHL eCommerce (n.d.) *ASOS Parcel Connect: case study*. Leipzig: DHL eCommerce.
+
+DHL Supply Chain (2022) *Boohoo US distribution centre, Elizabethtown, Pennsylvania*. Memphis: DHL Supply Chain.
+
+European Commission (2026a) *VAT e-commerce rules: IOSS, the Customs Data Hub and the 2030 review*. Brussels: European Commission.
+
+European Commission (2026b) *Council Regulation (EU) 2026/382 on low-value consignments*. Brussels: Council of the European Union.
+
+European Commission (2026c) *EU Customs Data Hub for e-commerce*. Brussels: European Commission.
+
+Farfetch Holdings plc (2021) *Annual Report on Form 20-F for the fiscal year ended 31 March 2021*. New York: SEC EDGAR.
+
+Fashion United (2026) *Shein results: US revenue and fulfilment expense*. London: Fashion United.
+
+HM Revenue & Customs (2026) *UK Global Tariff and Developing Countries Trading Scheme guidance*. London: HMRC.
+
+ICSC (2024) *2024 apparel returns survey*. New York: ICSC.
+
+Investigaciones Geográficas (2014) *The logistics hub of Inditex in Zaragoza*. Madrid: Investigaciones Geográficas.
+
+Kuo, T. and Bate, S. (2019) 'Supplier selection and purchasing strategy in e-commerce', *Journal of Supply Chain Management*, 2(1), pp. 16-34.
+
+McKinsey & Company (2021) *Returns in apparel retail*. New York: McKinsey & Company.
+
+McKinsey & Company and The Business of Fashion (2024) *The State of Fashion 2024*. New York: McKinsey & Company.
+
+McKinsey & Company and The Business of Fashion (2025) *The State of Fashion 2025*. New York: McKinsey & Company.
+
+NRF (2023) *2023 Consumer Returns in the Retail Industry Report*. New York: National Retail Federation.
+
+NRF and Appriss Retail (2023) *2023 Consumer Returns in the Retail Industry Report*. New York: NRF and Appriss Retail.
+
+NRF and Happy Returns (2024) *2024 Consumer Returns Report*. New York: NRF and Happy Returns.
+
+OECD (2024) *Digital Economy Outlook 2024*. Paris: OECD Publishing.
+
+Retail Gazette (2026) *ASOS extends GXO Logistics partnership to 2034*. London: Retail Gazette.
+
+Seghezzi, M., Bosio, P. A. and Pulga, M. (2021) 'Returns in online retail: evidence from Milan', *Transportation Research Part E*, 148, 102281.
+
+transcosmos (n.d.) *One-stop cross-border fulfilment and returns*. Tokyo: transcosmos.
+
+tquatro (n.d.) *FBA versus 3PL: cost and service comparison*. Austin, TX: tquatro.
+
+UNCTAD (2024) *Readiness for the Digital Economy: Trade and Development Report 2024*. Geneva: United Nations.
+
+U.S. Customs and Border Protection (2025) *De minimis and Section 321 guidance*. Washington, DC: CBP.
+
+World Bank (2023) *Logistics Performance Index 2023*. Washington, DC: World Bank.
+
+WWD (2026) *Zalando's ZEOS partnership with Marks & Spencer expands across continental Europe*. New York: WWD.
+
+Xinhua (2025) *China's cross-border e-commerce trade reaches 2.63 trillion yuan in 2024*. Beijing: Xinhua.
+
+Yurt, S., Sorkun, B. and Hsuan, C.-H. (2023) 'Outsourcing logistics and the interdependencies of service elements', *Journal of Business Logistics*, 44(4), pp. 583-608.
+
+Zalando SE (2025) *Annual Report and Accounts 2025*. Berlin: Zalando SE.
+
+Zalando SE (2026a) *Logistics network adjustment and ZEOS partner fulfilment*. Berlin: Zalando SE.
+
+Zalando SE (2026b) *ZEOS: fulfilment for partners*. Berlin: Zalando SE.
