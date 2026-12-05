@@ -403,106 +403,24 @@ Companion files: [summary CSV per order](bountix_cmx50grr802htkc2putsrwbnd_sourc
 | cmx8emx5m04dzkc2pydz6iqyx | 7,852 | [bountix_cmx8em15h04dpkc2p8p4dy66h.pdf](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx8em15h04dpkc2p8p4dy66h.pdf) |
 | cmx7zmsd0041ckc2po26utytc | 2,881 | [bountix_cmx7zm0li040kkc2pdjsg1noa.pdf](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx7zm0li040kkc2pdjsg1noa.pdf) |
 
-## 2026-12-04 batch 32 (10 orders)
+## 2026-12-05 pending batch (API offline, deliverables staged)
 
-| Order ID | Report (words) | Link |
-| --- | --- | --- |
-| cmx8ix8aq04hmkc2plprj655m | 7,713 | [bountix_cmx8iw27q04gukc2pde65q6el.pdf](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx8iw27q04gukc2pde65q6el.pdf) |
-| cmx8ix8a104hkkc2pp4wxgxo9 | 7,741 | [bountix_cmx8iw4y804gykc2pu799fjwd.pdf](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx8iw4y804gykc2pu799fjwd.pdf) |
-| cmx8ix89804hikc2p50hy0hja | 7,685 | [bountix_cmx8iw7ct04h2kc2pohszmklo.pdf](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx8iw7ct04h2kc2pohszmklo.pdf) |
-| cmx8ix88i04hgkc2p9dl7t7lq | 7,868 | [bountix_cmx8iw9uj04h6kc2pzxwm8qv1.pdf](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx8iw9uj04h6kc2pzxwm8qv1.pdf) |
-| cmx8ix87q04hekc2ptaitc8x1 | 7,926 | [bountix_cmx8iwcbw04hakc2pyypvbik4.pdf](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx8iwcbw04hakc2pyypvbik4.pdf) |
-| cmx8gs2xv04gakc2p58w8lrd4 | 7,871 | [bountix_cmx8gr09u04fikc2p72nfm4b2.pdf](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx8gr09u04fikc2p72nfm4b2.pdf) |
-| cmx8gs2x704g8kc2p7nxwu924 | 7,987 | [bountix_cmx8gr2rr04fmkc2p9w1ip87e.pdf](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx8gr2rr04fmkc2p9w1ip87e.pdf) |
-| cmx8gs2wh04g6kc2ppes8kmpy | 7,948 | [bountix_cmx8gr52k04fqkc2p66v064m3.pdf](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx8gr52k04fqkc2p66v064m3.pdf) |
-| cmx8gs2vp04g4kc2pkkxp2k39 | 7,679 | [bountix_cmx8gr7ib04fukc2pi24flhfy.pdf](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx8gr7ib04fukc2pi24flhfy.pdf) |
-| cmx8gs2uz04g2kc2paxq6a2mz | 7,758 | [bountix_cmx8gr9wv04fykc2pxyzdmely.pdf](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx8gr9wv04fykc2pxyzdmely.pdf) |
-
-## 2026-12-04 batch 34 (8 recovered 2026-12-01 orders)
-
-| Order ID | Report (words) | Link |
-| --- | --- | --- |
-| cmx4pqyqh02aakc2puvkp5ztj | 5,223 | [bountix_cmx4pq8jw029qkc2phy0vn8fo.pdf](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx4pq8jw029qkc2phy0vn8fo.pdf) |
-| cmx4pqysx02agkc2p2iah8nyh | 5,380 | [bountix_cmx4pq22j029ekc2pp7ptr9rp.pdf](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx4pq22j029ekc2pp7ptr9rp.pdf) |
-| cmx4pqyto02aikc2pcfxtoxmk | 5,220 | [bountix_cmx4ppzv1029akc2poq56t40s.pdf](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx4ppzv1029akc2poq56t40s.pdf) |
-| cmx4rw47j02bskc2p9p23rqb3 | 16,915 | [bountix_cmx4rv74d02bckc2pvq62pmh8.pdf](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx4rv74d02bckc2pvq62pmh8.pdf) |
-| cmx4rw48h02bukc2plku9t7u0 | 13,245 | [bountix_cmx4rv4vl02b8kc2p3v03vtkj.pdf](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx4rv4vl02b8kc2p3v03vtkj.pdf) |
-| cmx4rw49g02bwkc2p1wsjpncg | 13,145 | [bountix_cmx4rv2q002b4kc2ph8fwevvi.pdf](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx4rv2q002b4kc2ph8fwevvi.pdf) |
-| cmx4rw4ac02bykc2pzbwv5yf7 | 12,202 | [bountix_cmx4rv0hy02b0kc2p8njfzxrm.pdf](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx4rv0hy02b0kc2p8njfzxrm.pdf) |
-| cmx4rw4b302c0kc2pn5kubjza | 12,196 | [bountix_cmx4ruya202awkc2puqk6a3dr.pdf](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx4ruya202awkc2puqk6a3dr.pdf) |
-
-## 2026-12-04 batch 35 (10 orders)
-
-| Order ID | Report (words) | Link |
-| --- | --- | --- |
-| cmx4nltgv028skc2pjqdsuowd | 14,179 | [bountix_cmx4nk3on0240kc2p08xybt6k.pdf](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx4nk3on0240kc2p08xybt6k.pdf) |
-| cmx4pqyrd02ackc2pakh7ibfp | 7,947 | [bountix_cmx4pq6gw029mkc2pnxnlnmiv_full.pdf](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx4pq6gw029mkc2pnxnlnmiv_full.pdf) |
-| cmx4pqys602aekc2pjtfe8y88 | 6,375 | [bountix_cmx4pq4bn029ikc2pu0afgaph.pdf](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx4pq4bn029ikc2pu0afgaph.pdf) |
-| cmx4u1b8c02dakc2pagrm04dd | 4,968 | [bountix_cmx4u0gsi02cukc2pb5ki9ddc.pdf](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx4u0gsi02cukc2pb5ki9ddc.pdf) |
-| cmx4u1b9502dckc2pi1pvu3ai | 4,373 | [bountix_cmx4u0eok02cqkc2pkxi3burp.pdf](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx4u0eok02cqkc2pkxi3burp.pdf) |
-| cmx4u1b9x02dekc2pyyel8321 | 4,936 | [bountix_cmx4u0cil02cmkc2pscp6ovp0.pdf](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx4u0cil02cmkc2pscp6ovp0.pdf) |
-| cmx4u1bap02dgkc2p70ynefth | 4,992 | [bountix_cmx4u0abp02cikc2p63390592.pdf](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx4u0abp02cikc2p63390592.pdf) |
-| cmx4u1bbg02dikc2pva4rr3gz | 4,950 | [bountix_cmx4u082k02cekc2pxkhqybbg.pdf](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx4u082k02cekc2pxkhqybbg.pdf) |
-| cmx4w6gb202etkc2pvqb8h6lr | 2,952 | [bountix_cmx4w5jkb02edkc2pf3hd8jfz.pdf](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx4w5jkb02edkc2pf3hd8jfz.pdf) |
-| cmx4w6gbw02evkc2pgir32hx2 | 3,205 | [bountix_cmx4w5h8p02e9kc2p6yc3unkf.pdf](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx4w5h8p02e9kc2p6yc3unkf.pdf) |
-
-## 2026-12-04 batch 36 (10 orders)
-
-| Order ID | Report (words) | Link |
-| --- | --- | --- |
-| cmx4w6gcq02exkc2pglmrkk06 | 3,524 | [bountix_cmx4w5f3a02e5kc2pc0uw3qs6.pdf](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx4w5f3a02e5kc2pc0uw3qs6.pdf) |
-| cmx4w6gdi02ezkc2pchz0vdnz | 2,719 | [bountix_cmx4w5cs502e1kc2p1jdpxk8j.pdf](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx4w5cs502e1kc2p1jdpxk8j.pdf) |
-| cmx4w6ge902f1kc2pg8ye8wco | 3,521 | [bountix_cmx4w5ai402dxkc2poajk1se9.pdf](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx4w5ai402dxkc2poajk1se9.pdf) |
-| cmx4yblog02gbkc2pc7n6unpo | 13,624 | [bountix_cmx4yaul202fvkc2puiohjdhz.pdf](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx4yaul202fvkc2puiohjdhz.pdf) |
-| cmx4yblp902gdkc2pwj87gkpk | 13,720 | [bountix_cmx4yasei02frkc2pvhrr1f8l.pdf](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx4yasei02frkc2pvhrr1f8l.pdf) |
-| cmx4yblq202gfkc2p7clllvop | 14,450 | [bountix_cmx4yaq8x02fnkc2put5y0e40.pdf](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx4yaq8x02fnkc2put5y0e40.pdf) |
-| cmx4yblqu02ghkc2p8qytdr1l | 13,574 | [bountix_cmx4yanyu02fjkc2pb69la3vg.pdf](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx4yanyu02fjkc2pb69la3vg.pdf) |
-| cmx4yblrk02gjkc2p9l1wkz7j | 12,720 | [bountix_cmx4yalod02ffkc2p01xw3nk2.pdf](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx4yalod02ffkc2p01xw3nk2.pdf) |
-| cmx56w8qj02mekc2p5lumayoq | 10,042 | [bountix_cmx56va7w02lskc2pumyd8q17.pdf](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx56va7w02lskc2pumyd8q17.pdf) — data: [`bountix_cmx56va7w02lskc2pumyd8q17_dataset.csv`](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx56va7w02lskc2pumyd8q17_dataset.csv); charts: [`chart_pack/`](https://github.com/rezzrlnmy/bountix-reports-2026-11-29/tree/main/chart_pack) |
-| cmx56w8pi02mckc2pqejkn0p5 | 10,772 | [bountix_cmx56vchw02lwkc2pmlq6jorq.pdf](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx56vchw02lwkc2pmlq6jorq.pdf) |
-## 2026-12-04 batch 37 (3 orders)
-
-| Order ID | Report (words) | Link |
-| --- | --- | --- |
-| cmx8l18vz04iokc2pgmjn6wyv | 3,974 | [bountix_cmx8l18vz04iokc2pgmjn6wyv.pdf](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx8l18vz04iokc2pgmjn6wyv.pdf) |
-| cmx7zm5hp040skc2pog7ksto6 | 2,979 | [bountix_cmx7zm5hp040skc2pog7ksto6.pdf](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx7zm5hp040skc2pog7ksto6.pdf) |
-| cmx7zm7wv040wkc2pi53tv08b | 2,791 | [bountix_cmx7zm7wv040wkc2pi53tv08b.pdf](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx7zm7wv040wkc2pi53tv08b.pdf) |
-
-## 2026-12-04 batch 38 (3 orders)
-
-| Order ID | Report (words) | Link |
-| --- | --- | --- |
-| cmxcmx8l16h | 3,932 | [bountix_cmx8l16hd04ikkc2pkaoxrbkv.pdf](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx8l16hd04ikkc2pkaoxrbkv.pdf) |
-| cmxcmx8l1bb | 3,989 | [bountix_cmx8l1bbz04iskc2prc0ahywc.pdf](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx8l1bbz04iskc2prc0ahywc.pdf) |
-| cmxcmx8l1dn | 3,993 | [bountix_cmx8l1dnp04iwkc2pq3jzc4pv.pdf](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx8l1dnp04iwkc2pq3jzc4pv.pdf) |
-
-## 2026-12-04 batch 39 (2 orders)
-
-| Order ID | Report (words) | Link |
-| --- | --- | --- |
-| cmx7xhmds03yvkc2pb31sr4lk | 3,960 | [bountix_cmx7xhmds03yvkc2pb31sr4lk.pdf](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx7xhmds03yvkc2pb31sr4lk.pdf) |
-| cmx7xhmcc03yrkc2pxz7yqpik | 4,395 | [bountix_cmx7xhmcc03yrkc2pxz7yqpik.pdf](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx7xhmcc03yrkc2pxz7yqpik.pdf) |
-
-## Batch 2026-12-04
-
-| Order | Bounty | Report |
-|---|---|---|
-| cmx591eie02nukc2p5bq8xfty | cmx590pzc02nekc2p8bdhvkjx | [Open-source LLM licensing and enterprise adoption thresholds](bountix_cmx591eie02nukc2p5bq8xfty.pdf) |
-| cmx591ej702nwkc2p0b9szl8b | cmx590nqb02nakc2pty6t3dvj | [Cross-border data-localization mandates and mid-market costs](bountix_cmx591ej702nwkc2p0b9szl8b.pdf) |
-| cmx591ejz02nykc2p7jjwy2fw | cmx590lij02n6kc2p7p90l0bo | [Algorithmic management and worker well-being](bountix_cmx591ejz02nykc2p7jjwy2fw.pdf) |
-| cmx591ekq02o0kc2p86x5v8sc | cmx590j9u02n2kc2pyx3m7pl4 | [Direct-air-capture economics and incentive landscapes](bountix_cmx591ekq02o0kc2p86x5v8sc.pdf) |
-| cmx591eli02o2kc2pe60h098w | cmx590h0i02mykc2p0nqaieom | [Cybersecurity insurance growth and SME adoption gaps](bountix_cmx591eli02o2kc2pe60h098w.pdf) |
-| cmx5b6k9h02pckc2psuvj1p1d | cmx5b5rba02owkc2prwkojsg8 | [Decentralized renewable microgrids for off-grid communities](bountix_cmx5b6k9h02pckc2psuvj1p1d.pdf) |
-| cmx5b6kab02pekc2p8j5la89p | cmx5b5p4e02oskc2prn06w6jy | [Regulatory landscapes and consumer acceptance of cultured meat](bountix_cmx5b6kab02pekc2p8j5la89p.pdf) |
-| cmx5b6kb302pgkc2pa2tn4x48 | cmx5b5mtk02ookc2plv5lj813 | [Digital detox and screen-time trends among Gen-Z](bountix_cmx5b6kb302pgkc2pa2tn4x48.pdf) |
-| cmx5b6kcr02pkkc2ptnehpnqa | cmx5b5icj02ogkc2pdistfd35 | [Global CCUS adoption barriers and cost trajectories](bountix_cmx5b6kcr02pkkc2ptnehpnqa.pdf) |
+| Order ID | Bounty | Report | Link |
+| --- | --- | --- | --- |
+| cmx591eie02nukc2p5bq8xfty | cmx590pzc02nekc2p8bdhvkjx |  | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/Open-source LLM licensing and enterprise adoption thresholds) |
+| cmx591ej702nwkc2p0b9szl8b | cmx590nqb02nakc2pty6t3dvj |  | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/Cross-border data-localization mandates and mid-market costs) |
+| cmx591ejz02nykc2p7jjwy2fw | cmx590lij02n6kc2p7p90l0bo |  | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/Algorithmic management and worker well-being) |
+| cmx591ekq02o0kc2p86x5v8sc | cmx590j9u02n2kc2pyx3m7pl4 |  | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/Direct-air-capture economics and incentive landscapes) |
+| cmx591eli02o2kc2pe60h098w | cmx590h0i02mykc2p0nqaieom |  | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/Cybersecurity insurance growth and SME adoption gaps) |
+| cmx5b6k9h02pckc2psuvj1p1d | cmx5b5rba02owkc2prwkojsg8 |  | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/Decentralized renewable microgrids for off-grid communities) |
+| cmx5b6kab02pekc2p8j5la89p | cmx5b5p4e02oskc2prn06w6jy |  | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/Regulatory landscapes and consumer acceptance of cultured meat) |
+| cmx5b6kb302pgkc2pa2tn4x48 | cmx5b5mtk02ookc2plv5lj813 |  | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/Digital detox and screen-time trends among Gen-Z) |
+| cmx5b6kcr02pkkc2ptnehpnqa | cmx5b5icj02ogkc2pdistfd35 |  | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/Global CCUS adoption barriers and cost trajectories) |
 
 ## 2026-12-04 batch 42b (2 orders)
 
-| Order ID | Report | Link |
-| --- | --- | --- |
-| | cmx7vbpij03x3kc2pbndicll2 | Student-debt restructuring programs in post-secondary education | [bountix_cmx7vbpij03x3kc2pbndicll2.pdf |](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx7vbpij03x3kc2pbndicll2.pdf |) |
-| | cmx7vbrxr03x7kc2pm7mkct67 | Public-subsidy incentives for rural broadband deployment | [bountix_cmx7vbrxr03x7kc2pm7mkct67.pdf |](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx7vbrxr03x7kc2pm7mkct67.pdf |) |
+| Order ID | Bounty | Report | Link |
+| --- | --- | --- | --- |
 
 ## 2026-12-05 batch 1 (10 orders)
 
@@ -518,3 +436,12 @@ Companion files: [summary CSV per order](bountix_cmx50grr802htkc2putsrwbnd_sourc
 | cmx5fgvpz02sfkc2p4khkwh0u | cmx5ffsyu02rtkc2pohm4ufrx | Data Insight Report: Consumer Subscription Fatigue and Churn Drivers Across High-Income Markets | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx5ffsyu02rtkc2pohm4ufrx.pdf) |
 | cmx5fgvr202shkc2psjfhz4dd | cmx5ffqok02rpkc2pf8mjacqm | Policy Brief: Digital Nomad Visa Programs — Economic Impact and Regulatory Comparison Across Twenty Jurisdictions | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx5ffqok02rpkc2pf8mjacqm.pdf) |
 | cmx5fgvrv02sjkc2p0y0j33qx | cmx5ffogf02rlkc2p4kqaremc | Research Report: Generative AI Adoption Patterns and Workforce Impact in Global Creative Agencies | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx5ffogf02rlkc2p4kqaremc.pdf) |
+| cmx7t7azt03vjkc2pmzfk50xy | cmx7t6y0j03urkc2p7jp9wmwj |  | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/Industry Research Report: Competitive Dynamics of AI-Powered Content Creation Tools for Small Businesses Worldwide (2023–2026)) |
+| cmx7t7az203vhkc2p6c9z6fa0 | cmx7t70b703uvkc2pff3ef6ca |  | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/Policy Brief: Harmonization Efforts for Cross-Border Digital Service Taxes Among Emerging Economies) |
+| cmx7vcgqr03xhkc2puq7jlw31 | cmx7vbkmm03wvkc2pbkspldhf |  | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/Research report: Classification of gig-economy workers across national labor-law regimes — rights gaps and reform trajectories) |
+| cmx7vcgq003xfkc2pync0akpu | cmx7vbn2u03wzkc2pculu4p10 |  | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/Research report: Barriers to commercial-scale vertical farming — technology readiness, capital costs, and market access for urban food producers) |
+| cmx7vcgp803xdkc2p8scd9r9k | cmx7vbpij03x3kc2pbndicll2 |  | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/Research report: Student-debt restructuring programs in post-secondary education — default reduction, payment-burden relief, and borrower outcome evidence world) |
+| cmx7vcgoe03xbkc2p5fm73ewz | cmx7vbrxr03x7kc2pm7mkct67 |  | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/Research report: Effectiveness of public-subsidy incentives for rural broadband deployment — rollout speed, cost efficiency, and connectivity-equity outcomes ac) |
+| cmx7xhmek03yxkc2plc6p97oa | cmx7xgout03y5kc2pwrc73oju |  | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/Research report: gig-economy platform fee structures and their impact on freelancer earnings-retention rates across global freelance marketplaces) |
+| cmx7zmsbl0418kc2pz6q3av0s | cmx7zm5hp040skc2pog7ksto6 |  | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/Research Report: Mental-Health Support Gaps in Platform-Mediated Gig Work Across Low-Income Urban Centers) |
+| cmx7zmsav0416kc2p5nce0a2w | cmx7zm7wv040wkc2pi53tv08b |  | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/Research Report: Community Solar Adoption Barriers and Enablers in Mid-Sized European Municipalities) |
