@@ -511,3 +511,11 @@ Companion files: [summary CSV per order](bountix_cmx50grr802htkc2putsrwbnd_sourc
 | cmxa780bl0071o30x42dtvc3v | cmxa767di006xo30xg2xxnvw6 | [AI moderation tools: adoption drivers and operational challenges](bountix_cmxa767di006xo30xg2xxnvw6.pdf) |
 | cmxa52uoa0063o30xmkh0z16b | cmxa50pdc005bo30xhjbmt252 | [Generative AI tools and freelance copywriting](bountix_cmxa50pdc005bo30xhjbmt252.pdf) |
 | cmxa52unc0061o30x504xf3c1 | cmxa50ry5005fo30xgaj9vcfm | [Asynchronous collaboration and team performance](bountix_cmxa50ry5005fo30xgaj9vcfm.pdf) |
+| cmxa52umk005zo30xztgx77om | cmxa50uif005jo30xgvvewwr6 | [research report: product-as-a-service expansion in home appliance mark](bountix_cmxa50uif005jo30xgvvewwr6.pdf) |
+| cmxa52ulq005xo30xeybupvc6 | cmxa50wwr005no30xpzhx1hnv | [research report: gamification mechanics and user retention outcomes in](bountix_cmxa50wwr005no30xpzhx1hnv.pdf) |
+| cmxa2xpgx004so30xmpix3tk3 | cmxa2w2jv004co30xlan8z1fb | [research report: macroalgae cultivation for carbon sequestration and l](bountix_cmxa2w2jv004co30xlan8z1fb.pdf) |
+| cmxa2xpg5004qo30xutteos4n | cmxa2w530004go30xmypvrwof | [research report: liability insurance frameworks for autonomous commerc](bountix_cmxa2w530004go30xmypvrwof.pdf) |
+| cmx8l2dth04j6kc2pdko9hn6o | cmx8l1g5104j0kc2ppgdywapz | [research report: auditing bias-detection techniques used by small and ](bountix_cmx8l1g5104j0kc2ppgdywapz.pdf) |
+| cmx7gccfm03mfkc2pg6f4s8n8 | cmx7gbk4y03ltkc2pdbgzgz6u | [research report: decentralized autonomous organization (DAO) governanc](bountix_cmx7gbk4y03ltkc2pdbgzgz6u.pdf) |
+| cmx7gcce303mbkc2pj273y5c6 | cmx7gbova03m1kc2pw03lmsye | [research report: B Corp certification outcomes for early-stage startup](bountix_cmx7gbova03m1kc2pw03lmsye.pdf) |
+| cmx7gccd803m9kc2pszrw0w9x | cmx7gbra003m5kc2p8hle1n9i | [research report: platform-cooperative growth trajectory and funding la](bountix_cmx7gbra003m5kc2p8hle1n9i.pdf) |
