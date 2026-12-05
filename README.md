@@ -471,3 +471,12 @@ Companion files: [summary CSV per order](bountix_cmx50grr802htkc2putsrwbnd_sourc
 | cmx7mrupw03rlkc2pgxby84aj | cmx7mr3s503r5kc2pyp2tugcf | Research Report: Fintech Adoption Among Gig-Economy Workers in Low- and Middle-Income Countries — Platform Wallets, Micro-Credit Access, and Financial Resilienc | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx7mr3s503r5kc2pyp2tugcf.pdf) |
 | cmx7mrup603rjkc2phj9c0nv1 | cmx7mr66z03r9kc2pakiem53t | Research Report: Online Marketplace Reputation and Trust Systems — Comparative Analysis of Rating Algorithms, Review Moderation, and Consumer Behaviour Across G | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx7mr66z03r9kc2pakiem53t.pdf) |
 | cmx7mruoc03rhkc2pttdp3dsg | cmx7mr8jj03rdkc2ppy02d4gs | Research Report: Climate-Adaptation Technology Investment Trends in Vulnerable Coastal Communities — Funding Flows, Implementation Gaps, and Community-Level Res | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx7mr8jj03rdkc2ppy02d4gs.pdf) |
+
+## 2026-12-05 batch 3 (4 orders)
+
+| Order ID | Bounty | Report | Link |
+| --- | --- | --- | --- |
+| cmx7kmnxi03qhkc2pu87gff54 | cmx7klxm503pvkc2p08719zw4 | Research report: the global pet-tech market — product categories, consumer willingness-to-pay, and competitive landscape 2019–2026 | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx7klxm503pvkc2p08719zw4.pdf) |
+| cmx7kmnwt03qfkc2pd27kbq74 | cmx7km00403pzkc2plqx4vjxf | Research report: AI-assisted freelance work — productivity gains, tool adoption rates, and skill-shift expectations among independent knowledge workers globally | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx7km00403pzkc2plqx4vjxf.pdf) |
+| cmx7kmnw203qdkc2pioeiz7n2 | cmx7km2go03q3kc2pnqrnvu24 | Research report: urban e-scooter and micro-mobility regulation — policy frameworks, safety outcomes, and city-level compliance mechanisms worldwide post-2020 | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx7km2go03q3kc2pnqrnvu24.pdf) |
+| cmx7kmnv603qbkc2p8swafuvk | cmx7km4tm03q7kc2pedlatzap | Research report: alternative-protein market growth outside western markets — consumer adoption drivers, pricing barriers, and regional supply-chain dynamics | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx7km4tm03q7kc2pedlatzap.pdf) |
