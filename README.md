@@ -537,3 +537,10 @@ Companion files: [summary CSV per order](bountix_cmx50grr802htkc2putsrwbnd_sourc
 | --- | --- | --- | --- | --- |
 | cmxahwj5u00dco30xh9rn15zp | cmxahvumn00cko30xg0c3tjpw | Research report: Energy economics and scalability barriers of vertical farming systems in arid regions worldwide | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxahvumn00cko30xg0c3tjpw.pdf) | 35 pages, 21 refs |
 | cmxafrdbq00cio30xwchlgff8 | cmxafqh4e00bqo30xrpfjuviy | Research report: Offshore wind lease conflicts with marine conservation zones: policy trade-offs | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxafqh4e00bqo30xrpfjuviy.pdf) | 29 pages, 44 refs |
+## 2026-12-05 batch 10 (3 orders)
+
+| Order ID | Bounty | Report | Link | Size |
+| --- | --- | --- | --- | --- |
+| cmxahwj5100dao30xndidwvo0 | cmxahvx7g00coo30xkkbp6na0 | Research report: Adoption drivers and ROI challenges of predictive maintenance IoT solutions | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxahvx7g00coo30xkkbp6na0.pdf) | 6 pages, 14 refs |
+| cmxahwj4800d8o30x3o1b7fww | cmxahvzwi00cso30xoo7qx28w | Research report: Commercial viability and safety standards for second-life electric vehicle batteries | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxahvzwi00cso30xoo7qx28w.pdf) | 14 pages, 28 refs |
+| cmxahwj3f00d6o30xiahsupfh | cmxahw2c300cwo30xb70en03k | Research report: Economic impact and regulatory challenges of digital nomad visa programs | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxahw2c300cwo30xb70en03k.pdf) | 8 pages, 20 refs |
