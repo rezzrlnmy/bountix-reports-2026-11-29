@@ -549,3 +549,11 @@ Companion files: [summary CSV per order](bountix_cmx50grr802htkc2putsrwbnd_sourc
 | Order ID | Bounty | Report | Link | Size |
 | --- | --- | --- | --- | --- |
 | cmx5fgvso02slkc2pc8sihbz6 | cmx5ffm9v02rhkc2p5jyr0hou | Sustainable Aviation Fuel Adoption Barriers and Incentive Landscapes for Commercial Airlines | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx5ffm9v02rhkc2p5jyr0hou.pdf) | 10 pages, 17 refs |
+## 2026-12-05 batch 12 (4 orders)
+
+| Order ID | Bounty | Report | Link | Size |
+| --- | --- | --- | --- | --- |
+| cmx5hm1qa02v1kc2pevbmml5t | cmx5hldni02ulkc2pajypvret | Universal Basic Income Pilot Outcomes and Fiscal Sustainability | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx5hldni02ulkc2pajypvret.pdf) | 14 pages, 13 refs |
+| cmx5hm1r402v3kc2ptebx0aw5 | cmx5hlbdg02uhkc2pocnvl8wz | Precision-Irrigation Adoption Barriers among Smallholder Farmers in Sub-Saharan Africa and South Asia | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx5hlbdg02uhkc2pocnvl8wz.pdf) | 15 pages, 12 refs |
+| cmx5hm1rv02v5kc2pq1ycjvv5 | cmx5hl92c02udkc2py4ximd0l | Charging Infrastructure and Consumer Adoption in Western EV Markets | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx5hl92c02udkc2py4ximd0l.pdf) | 13 pages, 8 refs |
+| cmx5hm1sm02v7kc2pi9rexv0f | cmx5hl6t702u9kc2p97574u4f | The Green Premium: Global Green-Building Certification and CRE Valuations | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx5hl6t702u9kc2p97574u4f.pdf) | 17 pages, 39 refs |
