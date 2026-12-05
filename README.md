@@ -503,3 +503,18 @@ Companion files: [summary CSV per order](bountix_cmx50grr802htkc2putsrwbnd_sourc
 | --- | --- | --- |
 | | cmx7vbpij03x3kc2pbndicll2 | Student-debt restructuring programs in post-secondary education | [bountix_cmx7vbpij03x3kc2pbndicll2.pdf |](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx7vbpij03x3kc2pbndicll2.pdf |) |
 | | cmx7vbrxr03x7kc2pm7mkct67 | Public-subsidy incentives for rural broadband deployment | [bountix_cmx7vbrxr03x7kc2pm7mkct67.pdf |](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx7vbrxr03x7kc2pm7mkct67.pdf |) |
+
+## 2026-12-05 batch 1 (10 orders)
+
+| Order ID | Bounty | Report | Link |
+| --- | --- | --- | --- |
+| cmx5b6kbv02pikc2pclg3m3hb | cmx5b5kjn02okkc2ptamgtyek | Research Report: Urban Beekeeping and Pollinator Conservation Initiatives in Metropolitan Areas — Trends, Policies, and Community Outcomes Worldwide | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx5b5kjn02okkc2ptamgtyek.pdf) |
+| cmx5dbq3302qrkc2pyxj1mhqf | cmx5dbfz802qfkc2puxoy0dro | Research report — universal-basic-income pilot outcomes and fiscal-design trade-offs acrossOECD and Global-South contexts, 2017–2026 | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx5dbfz802qfkc2puxoy0dro.pdf) |
+| cmx5dbq3x02qtkc2pm4rsdzf6 | cmx5dbdi202qbkc2pwle8lz7t | Research report — indigenous-language preservation in the age of neural machine translation and multilingual large-language models | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx5dbdi202qbkc2pwle8lz7t.pdf) |
+| cmx5dbq4o02qvkc2pjw1etsfg | cmx5dbb9r02q7kc2pfdsgfl5v | Research report — lithium-ion battery-recycling infrastructure and second-life applications in North America, Europe, and Oceania | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx5dbb9r02q7kc2pfdsgfl5v.pdf) |
+| cmx5dbq5g02qxkc2pv0czj1vi | cmx5db8xw02q3kc2p57xmr820 | Research report — digital labour rights and social-protection frameworks for platform workers in sub-Saharan African economies | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx5db8xw02q3kc2p57xmr820.pdf) |
+| cmx5dbq6702qzkc2pkx2z18x6 | cmx5db6nx02pzkc2p2qq1av95 | Research report — aging-in-place technology adoption barriers and enablers across Nordic welfare states | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx5db6nx02pzkc2p2qq1av95.pdf) |
+| cmx5fgvp602sdkc2pdmvcvysr | cmx5ffv9602rxkc2p8alzkqiz | Research Report: Remote-First Operating Models and Their Long-Term Impact on Urban Commercial Real Estate Markets Worldwide | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx5ffv9602rxkc2p8alzkqiz.pdf) |
+| cmx5fgvpz02sfkc2p4khkwh0u | cmx5ffsyu02rtkc2pohm4ufrx | Data Insight Report: Consumer Subscription Fatigue and Churn Drivers Across High-Income Markets | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx5ffsyu02rtkc2pohm4ufrx.pdf) |
+| cmx5fgvr202shkc2psjfhz4dd | cmx5ffqok02rpkc2pf8mjacqm | Policy Brief: Digital Nomad Visa Programs — Economic Impact and Regulatory Comparison Across Twenty Jurisdictions | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx5ffqok02rpkc2pf8mjacqm.pdf) |
+| cmx5fgvrv02sjkc2p0y0j33qx | cmx5ffogf02rlkc2p4kqaremc | Research Report: Generative AI Adoption Patterns and Workforce Impact in Global Creative Agencies | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx5ffogf02rlkc2p4kqaremc.pdf) |
