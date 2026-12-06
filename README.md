@@ -620,3 +620,13 @@ Companion files: [summary CSV per order](bountix_cmx50grr802htkc2putsrwbnd_sourc
 | cmxbe1xp300u8o30x08cjh74z | cmxbe11pt00tmo30xea6exzz9 | Data insight report on subscription churn drivers among independent fi | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxbe11pt00tmo30xea6exzz9.pdf) | 10 pages, 6,342 words |
 | cmxbg73mo00vao30x6zeyso9q | cmxbg6e9x00uoo30xugb47hq0 | research report on urban air mobility infrastructure economics: e-vtol | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxbg6e9x00uoo30xugb47hq0.pdf) | 11 pages, 8,780 words |
 | cmxbg73nh00vco30x40cfuh2o | cmxbg6bvt00uko30x4k4lf608 | research report on the global market for ai-driven drug repurposing pl | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxbg6bvt00uko30x4k4lf608.pdf) | 11 pages, 6,091 words |
+
+## 2026-12-06 batch 19 (5 orders)
+
+| Order ID | Bounty | Report | Link | Size |
+| --- | --- | --- | --- | --- |
+| cmxbe1xni00u4o30xrpj3osxp | cmxbe16re00tuo30xgc6s8eir | Market-entry feasibility study for plant-based dairy alternatives expa | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxbe16re00tuo30xgc6s8eir.pdf) | 9 pages, 5,676 words |
+| cmxbe1xpx00uao30xdsa7eb0q | cmxbe0z2u00tio30xqrau0bcw | Literature review on cognitive-behavioral therapy applications in work | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxbe0z2u00tio30xqrau0bcw.pdf) | 9 pages, 4,856 words |
+| cmxbg73ka00v4o30xb2zr35ie | cmxbg6m9h00v0o30x8ijn4l3p | research report on synthetic-biology derived beauty ingredients: regul | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxbg6m9h00v0o30x8ijn4l3p.pdf) | 9 pages, 7,103 words |
+| cmxbg73l400v6o30xzg022urn | cmxbg6jfx00uwo30x8ejmeucx | research report on small-modular reactor deployment for remote mining  | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxbg6jfx00uwo30x8ejmeucx.pdf) | 9 pages, 6,430 words |
+| cmxbg73lx00v8o30xf0xlakgk | cmxbg6gwc00uso30x4k8d1f2u | research report on decentralized self-sovereign identity frameworks fo | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxbg6gwc00uso30x4k8d1f2u.pdf) | 9 pages, 7,034 words |
