@@ -611,3 +611,12 @@ Companion files: [summary CSV per order](bountix_cmx50grr802htkc2putsrwbnd_sourc
 |---|---|---|
 | cmxb7mg3a00qro30xzuwmh4z5 | cmxb7lmxs00q5o30xm9vhd5xh | [Literature review: psychological safety and team performance in hybrid work environments (2019–2025)](bountix_cmx7lmxs00q5o30xm9vhd5xh.pdf) |
 | cmxb7mg1u00qno30x45xnj5ji | cmxb7lrs600qdo30x18gg93tl | [Policy brief: municipal frameworks for e-scooter fleet management and public space allocation](bountix_cmx7lrs600qdo30x18gg93tl.pdf) |
+
+## 2026-12-06 batch 19 (4 orders)
+
+| Order ID | Bounty | Report | Link | Size |
+| --- | --- | --- | --- | --- |
+| cmxbe1xoa00u6o30x4n3y4q37 | cmxbe14db00tqo30xqqc00kkx | Policy brief on standardized labeling requirements for secondhand e-co | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxbe14db00tqo30xqqc00kkx.pdf) | 16 pages, 7,881 words |
+| cmxbe1xp300u8o30x08cjh74z | cmxbe11pt00tmo30xea6exzz9 | Data insight report on subscription churn drivers among independent fi | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxbe11pt00tmo30xea6exzz9.pdf) | 10 pages, 6,342 words |
+| cmxbg73mo00vao30x6zeyso9q | cmxbg6e9x00uoo30xugb47hq0 | research report on urban air mobility infrastructure economics: e-vtol | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxbg6e9x00uoo30xugb47hq0.pdf) | 11 pages, 8,780 words |
+| cmxbg73nh00vco30x40cfuh2o | cmxbg6bvt00uko30x4k4lf608 | research report on the global market for ai-driven drug repurposing pl | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxbg6bvt00uko30x4k4lf608.pdf) | 11 pages, 6,091 words |
