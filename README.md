@@ -639,3 +639,13 @@ Companion files: [summary CSV per order](bountix_cmx50grr802htkc2putsrwbnd_sourc
 | cmxbbwsx100t6o30xo6h5lza6 | cmxbbvxs900seo30xs48hgrgw | Literature review: microlearning effectiveness in enterprise training programs 2020-2025 | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxbbvxs900seo30xs48hgrgw.pdf) | 12 pages, 7,927 words |
 | cmxbbwsw600t4o30xblkv3qf5 | cmxbbw18x00sio30xan7hboaf | Industry research report: adoption of flexible benefits platforms among mid-market employers 2024-2026 | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxbbw18x00sio30xan7hboaf.pdf) | 13 pages, 6,419 words |
 | cmxbbwstc00syo30xg2xyx4e3 | cmxbbw9i200suo30x0mejqyhs | Market-entry feasibility study: modular furniture brands targeting compact-living demographics | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxbbw9i200suo30x0mejqyhs.pdf) | 12 pages, 5,867 words |
+
+## 2026-12-06 batch 21 (5 orders)
+
+| Order ID | Bounty | Report | Link | Size |
+| --- | --- | --- | --- | --- |
+| cmxbbwsv800t2o30xjwinxeje | cmxbbw3r700smo30xdt50pplc | Data insight report: consumer subscription churn drivers in streaming services, developed economies | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxbbw3r700smo30xdt50pplc.pdf) | 14 pages, 7,303 words |
+| cmxb3c4sp00oho30xkp1agsim | cmxb3bgc800o1o30x6sxro5hv | Behavioral outcomes of gamified financial literacy applications among young adults in emerging economies | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxb3bgc800o1o30x6sxro5hv.pdf) | 14 pages, 10,405 words |
+| cmxb3c4ry00ofo30xbut9fc4f | cmxb3bio300o5o30xqwxk4uxs | Lifecycle environmental performance of commercial biodegradable packaging alternatives | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxb3bio300o5o30xqwxk4uxs.pdf) | 13 pages, 8,176 words |
+| cmxb3c4r400odo30xdyptnqxc | cmxb3blcd00o9o30xeo504jv1 | Financial viability and governance of community-owned renewable energy cooperatives | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxb3blcd00o9o30xeo504jv1.pdf) | 14 pages, 9,946 words |
+| cmxb3c4te00ojo30xlqtv3j2s | cmxb3bdn600nxo30xzz3cd3pw | Drone-assisted medical logistics: adoption barriers and unit economics | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxb3bdn600nxo30xzz3cd3pw.pdf) | 14 pages, 11,262 words |
