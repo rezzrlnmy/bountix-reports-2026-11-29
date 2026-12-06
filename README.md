@@ -658,3 +658,15 @@ Companion files: [summary CSV per order](bountix_cmx50grr802htkc2putsrwbnd_sourc
 | cmxaz1tg400mio30x39s2g1sd | cmxaz10p700lqo30xo7snetl1 | Research report: algae-based biofuel commercialization pathways for heavy-duty transport | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxaz10p700lqo30xo7snetl1.pdf) | 17 pages, 11,372 words |
 | cmxaz1tf600mgo30xpl6ayn4g | cmxaz133r00luo30xmn17ftrt | Research report: quantum computing preparedness strategies and risk assessment framework | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxaz133r00luo30xmn17ftrt.pdf) | 31 pages, 12,561 words |
 | cmxaz1tdl00mco30x1km2q9a3 | cmxaz18ba00m2o30x0z6x9a1u | Research report: consumer adoption patterns and return-rate economics of try-before-you-buy | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxaz18ba00m2o30x0z6x9a1u.pdf) | 20 pages, 6,546 words |
+
+## 2026-12-06 batch 23 (5 orders)
+
+| Order ID | Bounty | Report | Link | Size |
+| --- | --- | --- | --- | --- |
+| cmxb16yz800nco30xat5ubhvd | cmxb16kor00mko30xmesjdbbr | Policy brief: regulatory frameworks governing synthetic media and deepfake detection mandates in electoral processes worldwide | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx16kor00mko30xmesjdbbr.pdf) | 15 pages, 8,629 words |
+| cmxb16yx000n6o30xx793y39c | cmxb16s9h00mwo30x8jlxx50r | Research report: economic incentives and liability frameworks for private-sector space-debris remediation | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx16s9h00mwo30x8jlxx50r.pdf) | 24 pages, 10,978 words |
+| cmxb16yw700n4o30x9npqjuz5 | cmxb16utc00n0o30xvvhrznxg | Industry research report: global green ammonia production capacity and trade route feasibility | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx16utc00n0o30xvvhrznxg.pdf) | 22 pages, 10,106 words |
+| cmxaz1tec00meo30xd4020xrm | cmxaz15qn00lyo30xewzty9tm | Research report on accessibility and cost-effectiveness of 3D-printed prosthetic limbs | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxaz15qn00lyo30xewzty9tm.pdf) | 22 pages, 12,884 words |
+| cmxawwnib00l6o30xmt5o89mr | cmxawvx3y00kqo30x8vtkvip9 | Housing supply elasticity and neighborhood impact analysis following short-term rental zoning | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxawvx3y00kqo30x8vtkvip9.pdf) | 9 pages, 4,676 words |
+
+Companion data: green ammonia capacity pipeline, cost sensitivity and route economics CSVs.

@@ -1,0 +1,14 @@
+case,electricity_usd_per_mwh,capex_usd_per_kw,load_factor_pct,efficiency_pct,h2_lcoh_usd_per_kg,lcoa_usd_per_t,note
+Base case,45.0,900.0,50.0,62.0,3.77,744.0,"Reference case; 20-year life, 8% WACC, 2% O&M."
+Low-cost / low-CAPEX,25.0,600.0,60.0,68.0,1.91,417.0,Best-site renewable resource and learning-curve CAPEX.
+High-cost / high-CAPEX,90.0,1400.0,45.0,60.0,7.4,1384.0,"High electricity, small scale, low utilisation, higher losses."
+Electricity + USD 10/MWh,55.0,900.0,50.0,62.0,4.3,839.0,One-way sensitivity; electricity is the largest single driver.
+Electricity - USD 10/MWh,35.0,900.0,50.0,62.0,3.23,650.0,One-way sensitivity.
+CAPEX +30%,45.0,1170.0,50.0,62.0,4.1,815.0,One-way sensitivity; includes O&M.
+CAPEX -30%,45.0,630.0,50.0,62.0,3.43,673.0,One-way sensitivity.
+Load factor 40%,45.0,900.0,40.0,62.0,4.1,803.0,"Downtime, grid curtailment or weak offtake."
+Load factor 60%,45.0,900.0,60.0,62.0,3.43,704.0,Higher utilisation; less capital per tonne.
+Efficiency 60%,45.0,900.0,50.0,60.0,3.99,766.0,Higher specific electricity use.
+Efficiency 70%,45.0,900.0,50.0,70.0,3.01,668.0,Best-modern stack; still below 2030 best-case cost.
+Synthesis line USD 120/t,45.0,900.0,50.0,62.0,3.77,783.0,"Compression, purification, storage and loading."
+Synthesis line USD 60/t,45.0,900.0,50.0,62.0,3.77,703.0,One-way sensitivity.
