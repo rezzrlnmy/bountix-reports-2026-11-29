@@ -670,3 +670,12 @@ Companion files: [summary CSV per order](bountix_cmx50grr802htkc2putsrwbnd_sourc
 | cmxawwnib00l6o30xmt5o89mr | cmxawvx3y00kqo30x8vtkvip9 | Housing supply elasticity and neighborhood impact analysis following short-term rental zoning | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxawvx3y00kqo30x8vtkvip9.pdf) | 9 pages, 4,676 words |
 
 Companion data: green ammonia capacity pipeline, cost sensitivity and route economics CSVs.
+
+
+## 2026-12-06 batch 24 (3 orders)
+
+| Order ID | Bounty | Report | Link | Size |
+| --- | --- | --- | --- | --- |
+| cmxb16yyh00nao30xgq3xs2nk | cmxb16n3v00moo30xdqqgyiie | Commercial viability and scalability of 3D-printed construction materials in affordable housing | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxb16n3v00moo30xdqqgyiie.pdf) | 27 pages, 12,791 words |
+| cmxawvzr900kuo30xyyukcylx | cmxawvzr900kuo30xyyukcylx | Global workforce readiness gaps in offshore wind construction | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxawvzr900kuo30xyyukcylx.pdf) | 28 pages, 16,213 words |
+| cmxawwnj300l8o30xve5yzeec | cmxawvudj00kmo30xblisvi15 | SME adoption barriers and vendor evaluation criteria for automated carbon-accounting software | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxawvudj00kmo30xblisvi15.pdf) | 12 pages |
