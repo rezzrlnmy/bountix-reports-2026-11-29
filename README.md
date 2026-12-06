@@ -573,3 +573,12 @@ Companion files: [summary CSV per order](bountix_cmx50grr802htkc2putsrwbnd_sourc
 | cmx5lwd4y02xukc2p0hp3r3as | cmx5lw8mp02xqkc2pky9fpp3e | Policy brief: token concentration and voter apathy in global DAOs | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx5lw8mp02xqkc2pky9fpp3e.pdf) | 8 pages, 21 refs |
 | cmx77rp8h03h2kc2prpl8lj3m | cmx77rhdo03gykc2pxb0c97vm | Community Solar Access Inequality: Who Benefits and Who Is Locked Out | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx77rhdo03gykc2pxb0c97vm.pdf) | 28 pages, 24 refs |
 | cmx77rpaq03h8kc2pv35iu5on | cmx77ra9t03gmkc2pj4tpntuz | Subscription Fatigue: Consumer Decision Friction and Churn in Streaming | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx77ra9t03gmkc2pj4tpntuz.pdf) | 26 pages, 31 refs |
+
+
+## 2026-12-05 batch 15 (3 orders)
+
+| Order ID | Bounty | Report | Link | Size |
+| --- | --- | --- | --- | --- |
+| cmx77rp9a03h4kc2pa3gezt84 | cmx77rf1403gukc2plcxkdfer | Algorithmic Transparency in Small-Business Lending: What Automated Credit Decisions Disclose and Do Not | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx77rf1403gukc2plcxkdfer.pdf) | 12 pages, 8,949 words |
+| cmx77rpa103h6kc2paq8o5ind | cmx77rcoh03gqkc2pldlv2m69 | The Future of Freelancer Benefits Provision: How Platform Intermediaries Fill Gaps | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx77rcoh03gqkc2pldlv2m69.pdf) | 15 pages, 10,709 words |
+| cmx77rpbg03hakc2plmdgu2e9 | cmx77r7wd03gikc2per2tcxzt | Remote Work Productivity Paradox: Output Quality vs Hours Tracked in Distributed Teams | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx77r7wd03gikc2per2tcxzt.pdf) | 13 pages, 9,295 words |
