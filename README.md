@@ -582,3 +582,11 @@ Companion files: [summary CSV per order](bountix_cmx50grr802htkc2putsrwbnd_sourc
 | cmx77rp9a03h4kc2pa3gezt84 | cmx77rf1403gukc2plcxkdfer | Algorithmic Transparency in Small-Business Lending: What Automated Credit Decisions Disclose and Do Not | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx77rf1403gukc2plcxkdfer.pdf) | 12 pages, 8,949 words |
 | cmx77rpa103h6kc2paq8o5ind | cmx77rcoh03gqkc2pldlv2m69 | The Future of Freelancer Benefits Provision: How Platform Intermediaries Fill Gaps | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx77rcoh03gqkc2pldlv2m69.pdf) | 15 pages, 10,709 words |
 | cmx77rpbg03hakc2plmdgu2e9 | cmx77r7wd03gikc2per2tcxzt | Remote Work Productivity Paradox: Output Quality vs Hours Tracked in Distributed Teams | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx77r7wd03gikc2per2tcxzt.pdf) | 13 pages, 9,295 words |
+
+## 2026-12-06 batch 16 (3 orders)
+
+| Order ID | Bounty | Report | Link | Size |
+| --- | --- | --- | --- | --- |
+| cmxa2xphq004uo30xqjfwur2g | cmxa2w04r0046o30xu23h9s9h | Low-Earth-orbit satellite broadband in underserved rural communities | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxa2w04r0046o30xu23h9s9h.pdf) | 8 pages, 5,935 words |
+| cmxabh1q0009ro30xje0xuxcd | cmxabg99u009bo30xk6kmkrue | Effectiveness and limitations of AI-powered academic integrity tools | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxabg99u009bo30xk6kmkrue.pdf) | 8 pages, 5,472 words |
+| cmxafrda400ceo30x42pemouw | cmxafqm2e00byo30x0w07uerx | IP implications of generative AI training-data licensing models | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxafqm2e00byo30x0w07uerx.pdf) | 32 pages, 20,973 words |
