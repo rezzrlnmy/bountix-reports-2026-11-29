@@ -649,3 +649,12 @@ Companion files: [summary CSV per order](bountix_cmx50grr802htkc2putsrwbnd_sourc
 | cmxb3c4ry00ofo30xbut9fc4f | cmxb3bio300o5o30xqwxk4uxs | Lifecycle environmental performance of commercial biodegradable packaging alternatives | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxb3bio300o5o30xqwxk4uxs.pdf) | 13 pages, 8,176 words |
 | cmxb3c4r400odo30xdyptnqxc | cmxb3blcd00o9o30xeo504jv1 | Financial viability and governance of community-owned renewable energy cooperatives | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxb3blcd00o9o30xeo504jv1.pdf) | 14 pages, 9,946 words |
 | cmxb3c4te00ojo30xlqtv3j2s | cmxb3bdn600nxo30xzz3cd3pw | Drone-assisted medical logistics: adoption barriers and unit economics | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxb3bdn600nxo30xzz3cd3pw.pdf) | 14 pages, 11,262 words |
+
+## 2026-12-06 batch 22 (4 orders)
+
+| Order ID | Bounty | Report | Link | Size |
+| --- | --- | --- | --- | --- |
+| cmxbbwsuc00t0o30xuc55w692 | cmxbbw6sf00sqo30xehj59dfd | Policy brief: open-source software procurement guidelines for municipal governments worldwide | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxbbw6sf00sqo30xehj59dfd.pdf) | 7 pages, 3,686 words |
+| cmxaz1tg400mio30x39s2g1sd | cmxaz10p700lqo30xo7snetl1 | Research report: algae-based biofuel commercialization pathways for heavy-duty transport | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxaz10p700lqo30xo7snetl1.pdf) | 17 pages, 11,372 words |
+| cmxaz1tf600mgo30xpl6ayn4g | cmxaz133r00luo30xmn17ftrt | Research report: quantum computing preparedness strategies and risk assessment framework | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxaz133r00luo30xmn17ftrt.pdf) | 31 pages, 12,561 words |
+| cmxaz1tdl00mco30x1km2q9a3 | cmxaz18ba00m2o30x0z6x9a1u | Research report: consumer adoption patterns and return-rate economics of try-before-you-buy | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxaz18ba00m2o30x0z6x9a1u.pdf) | 20 pages, 6,546 words |
