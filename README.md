@@ -604,3 +604,10 @@ Companion files: [summary CSV per order](bountix_cmx50grr802htkc2putsrwbnd_sourc
 | cmxb5haqe00pbo30x8lxmp5mu | cmxb5gtkc00ovo30xxhwmciyt | Coffee supply-chain traceability standards and farmer compensation mechanisms globally | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxb5gtkc00ovo30xxhwmciyt.pdf) | 8 pages, 4,473 words |
 | cmxb5hapl00p9o30xiqnzozoj | cmxb5gw2r00ozo30xacr3x4oy | Consumer data-privacy risks in wearable fitness tracking devices | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxb5gw2r00ozo30xacr3x4oy.pdf) | 6 pages, 2,441 words |
 | cmxb5haoq00p7o30xeb5ar8p9 | cmxb5gyux00p3o30xri4754ky | BNPL regulatory trajectories and consumer protection in emerging markets | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxb5gyux00p3o30xri4754ky.pdf) | 8 pages, 4,482 words |
+
+## 2026-12-06 batch 2 (2 orders)
+
+| Order | Bounty | Report |
+|---|---|---|
+| cmxb7mg3a00qro30xzuwmh4z5 | cmxb7lmxs00q5o30xm9vhd5xh | [Literature review: psychological safety and team performance in hybrid work environments (2019–2025)](bountix_cmx7lmxs00q5o30xm9vhd5xh.pdf) |
+| cmxb7mg1u00qno30x45xnj5ji | cmxb7lrs600qdo30x18gg93tl | [Policy brief: municipal frameworks for e-scooter fleet management and public space allocation](bountix_cmx7lrs600qdo30x18gg93tl.pdf) |
