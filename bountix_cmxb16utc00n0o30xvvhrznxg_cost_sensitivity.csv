@@ -1,0 +1,12 @@
+case,electricity_usd_per_mwh,capex_usd_per_kw,load_factor,efficiency,h2_lcoh_usd_per_kg,lcoa_usd_per_t
+Low-cost / low CAPEX,25.0,600,0.6,0.68,1.925,419.5
+Base,45.0,900,0.5,0.62,3.708,734.0
+High-cost / high CAPEX,90.0,1400,0.45,0.6,7.184,1347.1
+"Base, electricity +USD 10/MWh",55.0,900,0.5,0.62,4.246,828.8
+"Base, electricity -USD 10/MWh",35.0,900,0.5,0.62,3.171,639.2
+"Base, CAPEX +30%",45.0,1170,0.5,0.62,4.04,792.4
+"Base, CAPEX -30%",45.0,630,0.5,0.62,3.377,675.5
+"Base, load factor 40%",45.0,900,0.4,0.62,4.03,790.8
+"Base, load factor 60%",45.0,900,0.6,0.62,3.493,696.1
+"Base, 60% efficiency",45.0,900,0.5,0.6,3.832,755.8
+"Base, 70% efficiency",45.0,900,0.5,0.7,3.284,659.3

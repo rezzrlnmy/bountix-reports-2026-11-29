@@ -1,0 +1,110 @@
+[
+ {
+  "origin_port": "Yanbu, Saudi Arabia",
+  "destination_port": "Rotterdam, Netherlands",
+  "great_circle_km": 4223,
+  "basis": "Great-circle distance between approximate port coordinates"
+ },
+ {
+  "origin_port": "Yanbu, Saudi Arabia",
+  "destination_port": "Singapore",
+  "great_circle_km": 7500,
+  "basis": "Great-circle distance between approximate port coordinates"
+ },
+ {
+  "origin_port": "Duqm, Oman",
+  "destination_port": "Rotterdam, Netherlands",
+  "great_circle_km": 5806,
+  "basis": "Great-circle distance between approximate port coordinates"
+ },
+ {
+  "origin_port": "Duqm, Oman",
+  "destination_port": "Singapore",
+  "great_circle_km": 5428,
+  "basis": "Great-circle distance between approximate port coordinates"
+ },
+ {
+  "origin_port": "Fujairah, UAE",
+  "destination_port": "Rotterdam, Netherlands",
+  "great_circle_km": 5276,
+  "basis": "Great-circle distance between approximate port coordinates"
+ },
+ {
+  "origin_port": "Mundra, India",
+  "destination_port": "Singapore",
+  "great_circle_km": 4365,
+  "basis": "Great-circle distance between approximate port coordinates"
+ },
+ {
+  "origin_port": "Mundra, India",
+  "destination_port": "Rotterdam, Netherlands",
+  "great_circle_km": 6393,
+  "basis": "Great-circle distance between approximate port coordinates"
+ },
+ {
+  "origin_port": "Ain Sokhna, Egypt",
+  "destination_port": "Rotterdam, Netherlands",
+  "great_circle_km": 4088,
+  "basis": "Great-circle distance between approximate port coordinates"
+ },
+ {
+  "origin_port": "Agadir, Morocco",
+  "destination_port": "Algeciras, Spain",
+  "great_circle_km": 741,
+  "basis": "Great-circle distance between approximate port coordinates"
+ },
+ {
+  "origin_port": "Agadir, Morocco",
+  "destination_port": "Rotterdam, Netherlands",
+  "great_circle_km": 2643,
+  "basis": "Great-circle distance between approximate port coordinates"
+ },
+ {
+  "origin_port": "Walvis Bay, Namibia",
+  "destination_port": "Rotterdam, Netherlands",
+  "great_circle_km": 8391,
+  "basis": "Great-circle distance between approximate port coordinates"
+ },
+ {
+  "origin_port": "Nouadhibou, Mauritania",
+  "destination_port": "Rotterdam, Netherlands",
+  "great_circle_km": 8361,
+  "basis": "Great-circle distance between approximate port coordinates"
+ },
+ {
+  "origin_port": "Gladstone, Australia",
+  "destination_port": "Tokyo, Japan",
+  "great_circle_km": 6728,
+  "basis": "Great-circle distance between approximate port coordinates"
+ },
+ {
+  "origin_port": "Dampier, Australia",
+  "destination_port": "Singapore",
+  "great_circle_km": 2818,
+  "basis": "Great-circle distance between approximate port coordinates"
+ },
+ {
+  "origin_port": "Dampier, Australia",
+  "destination_port": "Rotterdam, Netherlands",
+  "great_circle_km": 13343,
+  "basis": "Great-circle distance between approximate port coordinates"
+ },
+ {
+  "origin_port": "Santos, Brazil",
+  "destination_port": "Rotterdam, Netherlands",
+  "great_circle_km": 9385,
+  "basis": "Great-circle distance between approximate port coordinates"
+ },
+ {
+  "origin_port": "Mejillones, Chile",
+  "destination_port": "Long Beach, USA",
+  "great_circle_km": 8094,
+  "basis": "Great-circle distance between approximate port coordinates"
+ },
+ {
+  "origin_port": "Santos, Brazil",
+  "destination_port": "Singapore",
+  "great_circle_km": 6805,
+  "basis": "Great-circle distance between approximate port coordinates"
+ }
+]

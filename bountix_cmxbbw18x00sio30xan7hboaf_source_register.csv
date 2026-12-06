@@ -1,0 +1,36 @@
+source_id,title,publisher,year,url,evidence_grade,source_type
+S1,2026 Employer Health Benefits Survey,KFF,2026,kff.org/health-costs/2026-employer-health-benefits-survey/,G2,Employer/health survey
+S2,2025 Employer Health Benefits Survey,KFF,2025,kff.org/health-costs/2025-employer-health-benefits-survey/,G2,Employer/health survey
+S3,"News release: workers now pay $7,471 for family coverage",KFF,2026,kff.org,G2,Employer/health survey
+S4,Updates From EBRI's Flexible Spending Account Database,Employee Benefit Research Institute,2025,ebri.org/retirement/content/updates-from-ebri-s-flexible-spending-account-database,G2,Employer/health survey
+S5,"FSA Database 2024 data, as reported",Detroit Free Press,2026,freep.com,G2,Employer/health survey (secondary)
+S6,Trends with Benefits: 2026 Employee Benefits Survey,SHRM,2026,shrm.org,G2,Employer/health survey
+S7,2026 Employee Benefits Survey programme page,SHRM,2026,shrm.org/topics-tools/research/employee-benefits-survey,G2,Employer/health survey
+S8,"Publication 15-B (2026), Employer's Tax Guide to Fringe Benefits",Internal Revenue Service,2026,irs.gov/publications/p15b,G1,Statutory/official
+S9,"Publication 969 (2026), Health Savings Accounts and Other Tax-Favored Health Plans",Internal Revenue Service,2026,irs.gov/publications/p969,G1,Statutory/official
+S10,Revenue Procedure 2025-32,Internal Revenue Service,2025,irs.gov,G1,Statutory/official
+S11,Notice 2026-5,Internal Revenue Service,2026,irs.gov,G1,Statutory/official
+S12,"Employer Costs for Employee Compensation, June 2026, Tables 1 and 6",U.S. Bureau of Labor Statistics,2026,stats.bls.gov/news.release/ecec.t01.htm,G1,Statutory/official
+S13,"Employee Benefits Technology Market Size & Share Analysis, 2026-2031",Mordor Intelligence,2026,mordorintelligence.com/industry-reports/employee-benefits-technology-market,G4,Market research
+S14,"Benefits Navigation Platform - Global Market Share and Ranking, 2026-2032",QY Research,2026,qyresearch.com/reports/6878602/benefits-navigation-platform,G4,Market research
+S15,"Employee Benefits Technology Platforms Market, Global Forecast 2026-2032",GlobalInfo Research,2026,giiresearch.com,G4,Market research
+S16,Benefits Administration Solutions: Key Vendor Selection and Technology Trends (doc. 8647997),Gartner,2026,gartner.com/en/documents/8647997,G4,Market research
+S17,H1 2025 Results presentation,Edenred,2025,edenred.com,G3,Company disclosure
+S18,2025 annual results,Edenred,2025,media.edenred.com/2025-annual-results/,G3,Company disclosure
+S19,Edenred accelerates ... by acquiring leading platform Reward Gateway,Edenred,2023,media.edenred.com,G3,Company disclosure
+S20,Reward Gateway acquisition by Edenred - deal presentation,Edenred,2023,edenred.com/system/files/documents/2023-05-16-reward-gateway-acquisition-by-edenred-deal-presentation.pdf,G3,Company disclosure
+S21,2026 Annual Report,Pluxee,2026,pluxeegroup.com,G3,Company disclosure
+S22,Flexible employee benefits product pages and Microsoft LSA case,Forma,2026,joinforma.com,G5,Vendor product page
+S23,"Why Forma: LSA, FSA, HSA, HRA",Forma,2026,joinforma.com/platform/why-forma,G5,Vendor product page
+S24,Our story (Twic rebrand; $40M Series B),Forma,2026,joinforma.com/about-us/our-story,G5,Vendor product page
+S25,"Company information: clients, subscribers, partners, countries",Wellhub,2026,landing.jobs/at/wellhub,G3,Company disclosure
+S26,"Corporate and careers pages: single card, acquisitions",Swile,2026,swile.co,G5,Vendor product page
+S27,EV Salary Sacrifice for Employers: A Plain-English Guide,BOUNCE,2026,bounceev.com/blog/ev-salary-sacrifice-for-employers-a-plain-english-guide,G5,Vendor product page
+S28,Best Flexible Benefits Platforms in the UK 2026,B2B Review Lab,2026,b2breviewlab.com/best/benefits-administration-uk-flexible-benefits/,G5,Third-party review
+S29,NYC Health + Hospitals commuter benefits provider page,Edenred Benefits,2026,edenredbenefits.com/hhc,G5,Vendor product page
+S30,SHRM Research Reveals the Strategic Benefits Shifts Reshaping the Workplace in 2026,SHRM,2026,shrm.org/about/press-room,G2,Employer/health survey
+S31,"SHRM members 'struggling' to fund GLP-1 drugs, pulling back on mental health benefits",HR Dive,2026,hrdive.com,G2,Employer/health survey
+S32,"ECEC factsheet: compensation percentile estimates, March 2026",U.S. Bureau of Labor Statistics,2026,blsmon1.bls.gov/ecec/factsheets/compensation-percentile-estimates.htm,G1,Statutory/official
+S33,2025 General Meeting presentation (Beyond 22-25; Italy fee cap),Edenred,2025,edenred.com,G3,Company disclosure
+S34,26 U.S.C. 125 - Cafeteria plans,"Legal Information Institute, Cornell Law School",2026,law.cornell.edu/uscode/text/26/125,G1,Statutory/official
+S35,"Asia-Pacific Benefits Technology Market, 2026-2031",Mordor Intelligence,2026,mordorintelligence.com/industry-reports/asia-pacific-benefits-technology-market,G4,Market research
