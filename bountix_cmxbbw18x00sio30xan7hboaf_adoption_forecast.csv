@@ -1,0 +1,33 @@
+indicator,year,value,source_id,evidence_type
+Average family health premium (US$),2025,26993,S1/S2,official survey
+Average single health premium (US$),2025,9325,S2,official survey
+Average family health premium (US$),2026,28303,S1,official survey
+Average single health premium (US$),2026,9804,S1,official survey
+Worker contribution to family premium (US$),2025,6850,S2,official survey
+Worker contribution to family premium (US$),2026,7471,S3,official survey
+Employers offering an FSA (%),2025,62,S6,employer survey
+Employers offering an FSA (%),2026,62,S6,employer survey
+Employers offering an HSA (%),2025,63,S6,employer survey
+Employers offering an HSA (%),2026,63,S6,employer survey
+Employers offering HDHP-linked savings (%),2026,66,S6,employer survey
+Fully insured plans (%),2025,70,S6,employer survey
+Fully insured plans (%),2026,67,S6,employer survey
+Self-insured plans (%),2025,27,S6,employer survey
+Self-insured plans (%),2026,29,S6,employer survey
+Private-sector FSA access (%),2024,47,S4,government statistics
+State/local FSA access (%),2024,72,S4,government statistics
+Average FSA contribution (US$),2023,1413,S4,database analysis
+Average FSA contribution (US$),2024,1431,S5,database analysis
+Account holders taking a distribution (%),2023,88,S4,database analysis
+Account holders taking a distribution (%),2024,89,S5,database analysis
+Average distribution (US$),2024,1503,S5,database analysis
+Average forfeiture (US$),2023,436,S4,database analysis
+Average forfeiture (US$),2024,404,S5,database analysis
+Employers offering AI subscriptions (%),2025,16,S6,employer survey
+Employers offering AI subscriptions (%),2026,33,S6,employer survey
+Employee benefits technology market (US$ bn),2025,3.46,S13,market estimate
+Employee benefits technology market (US$ bn),2026,3.76,S13,market estimate
+Benefits navigation platform market (US$ bn),2025,4.258,S14,market estimate
+Benefits navigation platform market (US$ bn),2026,4.827,S14,market estimate
+Benefits technology platforms market (US$ bn),2025,5.58,S15,market estimate
+Benefits technology platforms market (US$ bn),2026,6.43,S15,market estimate

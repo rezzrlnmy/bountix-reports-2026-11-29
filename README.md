@@ -630,3 +630,12 @@ Companion files: [summary CSV per order](bountix_cmx50grr802htkc2putsrwbnd_sourc
 | cmxbg73ka00v4o30xb2zr35ie | cmxbg6m9h00v0o30x8ijn4l3p | research report on synthetic-biology derived beauty ingredients: regul | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxbg6m9h00v0o30x8ijn4l3p.pdf) | 9 pages, 7,103 words |
 | cmxbg73l400v6o30xzg022urn | cmxbg6jfx00uwo30x8ejmeucx | research report on small-modular reactor deployment for remote mining  | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxbg6jfx00uwo30x8ejmeucx.pdf) | 9 pages, 6,430 words |
 | cmxbg73lx00v8o30xf0xlakgk | cmxbg6gwc00uso30x4k8d1f2u | research report on decentralized self-sovereign identity frameworks fo | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxbg6gwc00uso30x4k8d1f2u.pdf) | 9 pages, 7,034 words |
+
+## 2026-12-06 batch 20 (4 orders)
+
+| Order ID | Bounty | Report | Link | Size |
+| --- | --- | --- | --- | --- |
+| cmxbe1xmn00u2o30xn256hro3 | cmxbe19hd00tyo30xte6m72xr | Industry research report: modular construction supply chain resilience and cost trajectories post-2022, worldwide | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxbe19hd00tyo30xte6m72xr.pdf) | 14 pages, 9,564 words |
+| cmxbbwsx100t6o30xo6h5lza6 | cmxbbvxs900seo30xs48hgrgw | Literature review: microlearning effectiveness in enterprise training programs 2020-2025 | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxbbvxs900seo30xs48hgrgw.pdf) | 12 pages, 7,927 words |
+| cmxbbwsw600t4o30xblkv3qf5 | cmxbbw18x00sio30xan7hboaf | Industry research report: adoption of flexible benefits platforms among mid-market employers 2024-2026 | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxbbw18x00sio30xan7hboaf.pdf) | 13 pages, 6,419 words |
+| cmxbbwstc00syo30xg2xyx4e3 | cmxbbw9i200suo30x0mejqyhs | Market-entry feasibility study: modular furniture brands targeting compact-living demographics | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxbbw9i200suo30x0mejqyhs.pdf) | 12 pages, 5,867 words |
