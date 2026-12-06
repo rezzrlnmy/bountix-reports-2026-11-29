@@ -262,7 +262,7 @@ def footer(canv, doc, title_short, bounty):
         canv.setFont("Helvetica", 7.0)
         canv.setFillColor(GREY)
         canv.drawString(LM, PAGE_H - 12.4 * mm,
-                        f"{title_short} | Research report | 5 December 2026")
+                        f"{title_short} | Research report | 6 December 2026")
         canv.drawRightString(PAGE_W - RM, PAGE_H - 12.4 * mm, f"Bounty {bounty}")
     canv.setStrokeColor(RULE)
     canv.setLineWidth(0.5)
@@ -275,10 +275,10 @@ def footer(canv, doc, title_short, bounty):
     canv.restoreState()
 
 
-def make_doc(path, title_short, bounty):
+def make_doc(path, title_short, bounty, subject="Global workforce readiness in offshore wind construction"):
     doc = BaseDocTemplate(
         path, pagesize=A4, leftMargin=LM, rightMargin=RM, topMargin=TM, bottomMargin=BM,
-        title=title_short, author="Bountix research", subject="Policy trade-offs in offshore wind siting",
+        title=title_short, author="Bountix research", subject=subject,
     )
     frame = Frame(LM, BM, CONTENT_W, PAGE_H - TM - BM, id="normal",
                   leftPadding=0, rightPadding=0, topPadding=0, bottomPadding=0)
