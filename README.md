@@ -590,3 +590,9 @@ Companion files: [summary CSV per order](bountix_cmx50grr802htkc2putsrwbnd_sourc
 | cmxa2xphq004uo30xqjfwur2g | cmxa2w04r0046o30xu23h9s9h | Low-Earth-orbit satellite broadband in underserved rural communities | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxa2w04r0046o30xu23h9s9h.pdf) | 8 pages, 5,935 words |
 | cmxabh1q0009ro30xje0xuxcd | cmxabg99u009bo30xk6kmkrue | Effectiveness and limitations of AI-powered academic integrity tools | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxabg99u009bo30xk6kmkrue.pdf) | 8 pages, 5,472 words |
 | cmxafrda400ceo30x42pemouw | cmxafqm2e00byo30x0w07uerx | IP implications of generative AI training-data licensing models | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxafqm2e00byo30x0w07uerx.pdf) | 32 pages, 20,973 words |
+
+## 2026-12-06 batch 17 (1 order)
+
+| Order ID | Bounty | Report | Link | Size |
+| --- | --- | --- | --- | --- |
+| cmxb5has000pfo30xqwkyn7hk | cmxb5gomy00ono30xvnkzpjrg | Gig-economy worker classification in six OECD jurisdictions | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxb5gomy00ono30xvnkzpjrg.pdf) | 15 pages, 12,283 words |
