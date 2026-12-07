@@ -742,3 +742,11 @@ Companion data: green ammonia capacity pipeline, cost sensitivity and route econ
 | --- | --- | --- | --- | --- |
 | cmxczzub101abo30xm4a77cn5 | cmxczxt250191o30xtt4hbvn4 | industry research report on modular construction techniques in afforda | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxczxt250191o30xtt4hbvn4.pdf) | 19 pages, 9,342 words |
 | cmxczzua801a9o30xfsi2jzsb | cmxczxwhi0195o30x1zfsmokx | data insight report on plant-based seafood alternative consumer sentim | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxczxwhi0195o30x1zfsmokx.pdf) | 20 pages, 9,849 words |
+
+## 2026-12-07 batch 33 (3 orders)
+
+| Order ID | Bounty | Report | Link | Size |
+| --- | --- | --- | --- | --- |
+| cmxcxztka017qo30xl232k48j | cmxcxzgzg017mo30xp2dvln4e | Research report on the operational economics and environmental impact  | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxcxzgzg017mo30xp2dvln4e.pdf) | 23 pages, 12,583 words |
+| cmxcxztni017yo30xkjkqwj53 | cmxcxz6dy0176o30xa6ldzzc1 | Research report on refillable packaging adoption in the global cosmeti | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxcxz6dy0176o30xa6ldzzc1.pdf) | 20 pages, 9,191 words |
+| cmxcxztlv017uo30xfjdhifft | cmxcxzbl7017eo30xnly3u7f9 | Research report on the effectiveness of AI-powered adaptive tutoring t | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxcxzbl7017eo30xnly3u7f9.pdf) | 14 pages, 9,219 words |
