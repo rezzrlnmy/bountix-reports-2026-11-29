@@ -696,3 +696,11 @@ Companion data: green ammonia capacity pipeline, cost sensitivity and route econ
 | --- | --- | --- | --- | --- |
 | cmxb16yxr00n8o30xrkgc71in | cmxb16ps300mso30x110mu3pz | Data insight report: non-invasive BCI consumer wellness - adoption trends and ethical/privacy concerns | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx16ps300mso30x110mu3pz.pdf) | 10 pages, 6,667 words |
 | cmxaz1tcr00mao30x2oytbocs | cmxaz1b3w00m6o30xzavajl72 | Research report: macroeconomic effects of localized UBI pilots on regional price stability and workforce participation | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxaz1b3w00m6o30xzavajl72.pdf) | 9 pages, 8,692 words |
+
+## 2026-12-07 batch 27 (3 orders)
+
+| Order ID | Bounty | Report | Link | Size |
+| --- | --- | --- | --- | --- |
+| cmxawwngq00l2o30x5n36wbnp | cmxaww2hm00kyo30x2sw8qmd3 | Research report: gamification mechanics and engagement outcomes in mobile learning for adult vocational education | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxaww2hm00kyo30x2sw8qmd3.pdf) | 9 pages, 6,730 words |
+| cmxaurhuv00kco30xu7mdbn7h | cmxauqouv00jwo30xp8gwzrli | Research report: green ammonia value chains - production cost trajectories and trade route feasibility | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxauqouv00jwo30xp8gwzrli.pdf) | 8 pages, 5,494 words |
+| cmxaslg8200iho30xx5bj2ree | cmxaslg8200iho30xx5bj2ree | Research report: workflow software friction points and toolchain consolidation in distributed creative agency teams | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxaslg8200iho30xx5bj2ree.pdf) | 9 pages, 4,398 words |
