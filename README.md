@@ -712,3 +712,11 @@ Companion data: green ammonia capacity pipeline, cost sensitivity and route econ
 | cmxasmc0z00j1o30x3gse9ak2 | cmxaslimm00ilo30xyqffu77o | Research report: practical barriers to carbon footprint measurement adoption among independent retail merchants | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxaslimm00ilo30xyqffu77o.pdf) | 9 pages, 6,468 words |
 | cmxasmc0700izo30xq0khgwke | cmxasll0j00ipo30xsnll7fp9 | Research report: learner trust and employer recognition of nano-degrees in emerging technology sectors | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxasll0j00ipo30xsnll7fp9.pdf) | 9 pages, 7,572 words |
 | cmxasmbzd00ixo30xu0k3uwkj | cmxaslnmx00ito30xxavri00l | Research report: digital subscription churn behavior and price sensitivity across streaming and utility services | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxaslnmx00ito30xxavri00l.pdf) | 8 pages, 6,309 words |
+
+## 2026-12-07 batch 29 (3 orders)
+
+| Order ID | Bounty | Report | Link | Size |
+| --- | --- | --- | --- | --- |
+| cmxaqh69x00i7o30xshfqixa3 | cmxaqg5rc00hfo30x46si90xk | Research report: digital twin implementation barriers and ROI indicators in mid-sized construction firms | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxaqg5rc00hfo30x46si90xk.pdf) | 9 pages, 8,848 words |
+| cmxaqh69800i5o30xwxmoancj | cmxaqg8yl00hjo30x20vvxik5 | Research report: central bank digital currency pilot programs and cross-border remittance efficiency | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxaqg8yl00hjo30x20vvxik5.pdf) | 9 pages, 6,632 words |
+| cmxaqh68j00i3o30xneuqsxae | cmxaqgbh500hno30x0f80k0u8 | Research report: clinical validity and user engagement rates of gamified mental health applications | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxaqgbh500hno30x0f80k0u8.pdf) | 12 pages, 7,662 words |
