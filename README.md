@@ -689,3 +689,10 @@ Companion data: green ammonia capacity pipeline, cost sensitivity and route econ
 | cmxaurhu500kao30xkq36m4fg | cmxauqrfu00k0o30xmh7n0oy9 | Research report: consumer trust and churn drivers for neobanks serving gig-economy workers | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxauqrfu00k0o30xmh7n0oy9.pdf) | 9 pages, 6,425 words |
 | cmxaurhtc00k8o30x9qgk9502 | cmxauqtzc00k4o30xexvtw163 | Research report: collaborative robot safety standards and workforce integration in automotive assembly plants | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxauqtzc00k4o30xexvtw163.pdf) | 9 pages, 7,137 words |
 | cmxasmc2h00j5o30xin7pw3nj | cmxaslcwe00ido30x3e494wb5 | Research report: adoption drivers and churn patterns of micro-SaaS tools among solo-founded businesses, 2023-2026 | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxaslcwe00ido30x3e494wb5.pdf) | 12 pages, 5,416 words |
+
+## 2026-12-07 batch 26 (2 orders)
+
+| Order ID | Bounty | Report | Link | Size |
+| --- | --- | --- | --- | --- |
+| cmxb16yxr00n8o30xrkgc71in | cmxb16ps300mso30x110mu3pz | Data insight report: non-invasive BCI consumer wellness - adoption trends and ethical/privacy concerns | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx16ps300mso30x110mu3pz.pdf) | 10 pages, 6,667 words |
+| cmxaz1tcr00mao30x2oytbocs | cmxaz1b3w00m6o30xzavajl72 | Research report: macroeconomic effects of localized UBI pilots on regional price stability and workforce participation | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxaz1b3w00m6o30xzavajl72.pdf) | 9 pages, 8,692 words |
