@@ -758,3 +758,12 @@ Companion data: green ammonia capacity pipeline, cost sensitivity and route econ
 | cmx79wv3h03ipkc2p366vqjgo | cmx79wdg203i5kc2prvlbxaz8 | Renewable Energy Microgrid Deployment Patterns in Pacific Island Nations | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx79wdg203i5kc2prvlbxaz8.pdf) | 21 pages, 9,151 words |
 | cmx7c20p203k1kc2pw4gc9qjz | cmx7c1c5z03jhkc2p7r5u97c3 | Urban Vertical-Farming Profitability and Crop-Selection Strategies | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx7c1c5z03jhkc2p7r5u97c3.pdf) | 11 pages, 6,100 words |
 | cmx7c20pr03k3kc2pzkbzyt5x | cmx7c19qk03jdkc2pgp7ju9y3 | Open-Source LLM Licensing Models and Enterprise Adoption Pathways | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx7c19qk03jdkc2pgp7ju9y3.pdf) | 14 pages, 13,430 words |
+
+## 2026-12-07 batch 35 (4 orders)
+
+| Order ID | Bounty | Report | Link | Size |
+| --- | --- | --- | --- | --- |
+| cmxdscy2d03j2mh4ngzha2xif | cmxdsch1r03iamh4ncasprz8x | research report: key churn predictors in b2b saas subscriptions — a cr | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxdsch1r03iamh4ncasprz8x.pdf) | 20 pages, 14,408 words |
+| cmxdscy0303iwmh4n48s2guvf | cmxdscpxt03immh4nfct3zbt6 | research report: open-source supply chain vulnerabilities in enterpris | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxdscpxt03immh4nfct3zbt6.pdf) | 20 pages, 14,982 words |
+| cmxdscxz503iumh4nhe5hktcj | cmxdscsuf03iqmh4n32fybc93 | research report: biofortified crop interventions for micronutrient def | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxdscsuf03iqmh4n32fybc93.pdf) | 20 pages, 15,729 words |
+| cmxdsacws03i2mh4noqy5m7pr | cmxds8ci803h4mh4n3upd1c7d | research report: global trends in community-led water stewardship prog | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxds8ci803h4mh4n3upd1c7d.pdf) | 20 pages, 16,197 words |
