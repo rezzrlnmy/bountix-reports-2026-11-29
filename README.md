@@ -704,3 +704,11 @@ Companion data: green ammonia capacity pipeline, cost sensitivity and route econ
 | cmxawwngq00l2o30x5n36wbnp | cmxaww2hm00kyo30x2sw8qmd3 | Research report: gamification mechanics and engagement outcomes in mobile learning for adult vocational education | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxaww2hm00kyo30x2sw8qmd3.pdf) | 9 pages, 6,730 words |
 | cmxaurhuv00kco30xu7mdbn7h | cmxauqouv00jwo30xp8gwzrli | Research report: green ammonia value chains - production cost trajectories and trade route feasibility | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxauqouv00jwo30xp8gwzrli.pdf) | 8 pages, 5,494 words |
 | cmxaslg8200iho30xx5bj2ree | cmxaslg8200iho30xx5bj2ree | Research report: workflow software friction points and toolchain consolidation in distributed creative agency teams | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxaslg8200iho30xx5bj2ree.pdf) | 9 pages, 4,398 words |
+
+## 2026-12-07 batch 28 (3 orders)
+
+| Order ID | Bounty | Report | Link | Size |
+| --- | --- | --- | --- | --- |
+| cmxasmc0z00j1o30x3gse9ak2 | cmxaslimm00ilo30xyqffu77o | Research report: practical barriers to carbon footprint measurement adoption among independent retail merchants | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxaslimm00ilo30xyqffu77o.pdf) | 9 pages, 6,468 words |
+| cmxasmc0700izo30xq0khgwke | cmxasll0j00ipo30xsnll7fp9 | Research report: learner trust and employer recognition of nano-degrees in emerging technology sectors | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxasll0j00ipo30xsnll7fp9.pdf) | 9 pages, 7,572 words |
+| cmxasmbzd00ixo30xu0k3uwkj | cmxaslnmx00ito30xxavri00l | Research report: digital subscription churn behavior and price sensitivity across streaming and utility services | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxaslnmx00ito30xxavri00l.pdf) | 8 pages, 6,309 words |
