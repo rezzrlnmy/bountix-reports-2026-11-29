@@ -720,3 +720,11 @@ Companion data: green ammonia capacity pipeline, cost sensitivity and route econ
 | cmxaqh69x00i7o30xshfqixa3 | cmxaqg5rc00hfo30x46si90xk | Research report: digital twin implementation barriers and ROI indicators in mid-sized construction firms | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxaqg5rc00hfo30x46si90xk.pdf) | 9 pages, 8,848 words |
 | cmxaqh69800i5o30xwxmoancj | cmxaqg8yl00hjo30x20vvxik5 | Research report: central bank digital currency pilot programs and cross-border remittance efficiency | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxaqg8yl00hjo30x20vvxik5.pdf) | 9 pages, 6,632 words |
 | cmxaqh68j00i3o30xneuqsxae | cmxaqgbh500hno30x0f80k0u8 | Research report: clinical validity and user engagement rates of gamified mental health applications | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxaqgbh500hno30x0f80k0u8.pdf) | 12 pages, 7,662 words |
+
+## 2026-12-07 batch 30 (3 orders)
+
+| Order ID | Bounty | Report | Link | Size |
+| --- | --- | --- | --- | --- |
+| cmxaqh67v00i1o30xejy38tzs | cmxaqgdvj00hro30x6l4s5xj5 | Research report: passive house lifecycle cost competitiveness | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxaqgdvj00hro30x6l4s5xj5.pdf) | 7 pages, 4,897 words |
+| cmxaqh67300hzo30xagm3y47y | cmxaqggh600hvo30xtcdrncy4 | Research report (b/cmxaqggh600hvo30xtcdrncy4) | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxaqggh600hvo30xtcdrncy4.pdf) | see PDF |
+| cmxaoc0h100gzo30xl0b7th9z | cmxaoatzo00g7o30x1jyxbezb | Research report (b/cmxaoatzo00g7o30x1jyxbezb) | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxaoatzo00g7o30x1jyxbezb.pdf) | see PDF |
