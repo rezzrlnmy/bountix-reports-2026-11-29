@@ -767,3 +767,9 @@ Companion data: green ammonia capacity pipeline, cost sensitivity and route econ
 | cmxdscy0303iwmh4n48s2guvf | cmxdscpxt03immh4nfct3zbt6 | research report: open-source supply chain vulnerabilities in enterpris | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxdscpxt03immh4nfct3zbt6.pdf) | 20 pages, 14,982 words |
 | cmxdscxz503iumh4nhe5hktcj | cmxdscsuf03iqmh4n32fybc93 | research report: biofortified crop interventions for micronutrient def | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxdscsuf03iqmh4n32fybc93.pdf) | 20 pages, 15,729 words |
 | cmxdsacws03i2mh4noqy5m7pr | cmxds8ci803h4mh4n3upd1c7d | research report: global trends in community-led water stewardship prog | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxds8ci803h4mh4n3upd1c7d.pdf) | 20 pages, 16,197 words |
+
+## 2026-12-07 batch 35 (1 orders)
+
+| Order ID | Bounty | Report | Link | Size |
+| --- | --- | --- | --- | --- |
+| cmxdscy1k03j0mh4nf2czfm9z | cmxdsck4m03iemh4nd0ccs2et | research report: voluntary carbon market verification standards — a co | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxdsck4m03iemh4nd0ccs2et.pdf) | 18 pages, 14,482 words |
