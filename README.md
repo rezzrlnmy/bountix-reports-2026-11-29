@@ -728,3 +728,10 @@ Companion data: green ammonia capacity pipeline, cost sensitivity and route econ
 | cmxaqh67v00i1o30xejy38tzs | cmxaqgdvj00hro30x6l4s5xj5 | Research report: passive house lifecycle cost competitiveness | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxaqgdvj00hro30x6l4s5xj5.pdf) | 7 pages, 4,897 words |
 | cmxaqh67300hzo30xagm3y47y | cmxaqggh600hvo30xtcdrncy4 | Research report (b/cmxaqggh600hvo30xtcdrncy4) | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxaqggh600hvo30xtcdrncy4.pdf) | see PDF |
 | cmxaoc0h100gzo30xl0b7th9z | cmxaoatzo00g7o30x1jyxbezb | Research report (b/cmxaoatzo00g7o30x1jyxbezb) | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxaoatzo00g7o30x1jyxbezb.pdf) | see PDF |
+
+## 2026-12-07 batch 31 (2 orders)
+
+| Order ID | Bounty | Report | Link | Size |
+| --- | --- | --- | --- | --- |
+| cmxawwnjt00lao30xv0rr7d94 | cmxawvs1i00kio30xpprpjhx9 | Research report: Regulatory landscape and operational feasibility of drone-ba... | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxawvs1i00kio30xpprpjhx9.pdf) | 9 pages |
+| cmxaoc0fi00gvo30xpszgu5qh | cmxaoazu000gfo30xpkkhjs8s | Research report: Research report: adoption patterns and platform economics of... | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxaoazu000gfo30xpkkhjs8s.pdf) | 9 pages |
