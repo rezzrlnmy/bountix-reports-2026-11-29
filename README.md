@@ -679,3 +679,13 @@ Companion data: green ammonia capacity pipeline, cost sensitivity and route econ
 | cmxb16yyh00nao30xgq3xs2nk | cmxb16n3v00moo30xdqqgyiie | Commercial viability and scalability of 3D-printed construction materials in affordable housing | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxb16n3v00moo30xdqqgyiie.pdf) | 27 pages, 12,791 words |
 | cmxawvzr900kuo30xyyukcylx | cmxawvzr900kuo30xyyukcylx | Global workforce readiness gaps in offshore wind construction | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxawvzr900kuo30xyyukcylx.pdf) | 28 pages, 16,213 words |
 | cmxawwnj300l8o30xve5yzeec | cmxawvudj00kmo30xblisvi15 | SME adoption barriers and vendor evaluation criteria for automated carbon-accounting software | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxawvudj00kmo30xblisvi15.pdf) | 12 pages |
+
+## 2026-12-07 batch 25 (5 orders)
+
+| Order ID | Bounty | Report | Link | Size |
+| --- | --- | --- | --- | --- |
+| cmxaurhwd00kgo30xudfxr3lf | cmxauqj4n00joo30x0ovof288 | Research report: community solar adoption drivers and equity metrics in North American municipalities | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxauqj4n00joo30x0ovof288.pdf) | 9 pages, 5,867 words |
+| cmxaurhvl00keo30x7ammk8i8 | cmxauqmdr00jso30xkhgz2xw2 | Research report: regulatory harmonization for digital health wearables in EU and APAC markets | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxauqmdr00jso30xkhgz2xw2.pdf) | 12 pages, 7,845 words |
+| cmxaurhu500kao30xkq36m4fg | cmxauqrfu00k0o30xmh7n0oy9 | Research report: consumer trust and churn drivers for neobanks serving gig-economy workers | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxauqrfu00k0o30xmh7n0oy9.pdf) | 9 pages, 6,425 words |
+| cmxaurhtc00k8o30x9qgk9502 | cmxauqtzc00k4o30xexvtw163 | Research report: collaborative robot safety standards and workforce integration in automotive assembly plants | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxauqtzc00k4o30xexvtw163.pdf) | 9 pages, 7,137 words |
+| cmxasmc2h00j5o30xin7pw3nj | cmxaslcwe00ido30x3e494wb5 | Research report: adoption drivers and churn patterns of micro-SaaS tools among solo-founded businesses, 2023-2026 | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxaslcwe00ido30x3e494wb5.pdf) | 12 pages, 5,416 words |
