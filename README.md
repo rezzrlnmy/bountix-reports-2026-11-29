@@ -735,3 +735,10 @@ Companion data: green ammonia capacity pipeline, cost sensitivity and route econ
 | --- | --- | --- | --- | --- |
 | cmxawwnjt00lao30xv0rr7d94 | cmxawvs1i00kio30xpprpjhx9 | Research report: Regulatory landscape and operational feasibility of drone-ba... | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxawvs1i00kio30xpprpjhx9.pdf) | 9 pages |
 | cmxaoc0fi00gvo30xpszgu5qh | cmxaoazu000gfo30xpkkhjs8s | Research report: Research report: adoption patterns and platform economics of... | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxaoazu000gfo30xpkkhjs8s.pdf) | 9 pages |
+
+## 2026-12-07 batch 32 (2 orders)
+
+| Order ID | Bounty | Report | Link | Size |
+| --- | --- | --- | --- | --- |
+| cmxczzub101abo30xm4a77cn5 | cmxczxt250191o30xtt4hbvn4 | industry research report on modular construction techniques in afforda | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxczxt250191o30xtt4hbvn4.pdf) | 19 pages, 9,342 words |
+| cmxczzua801a9o30xfsi2jzsb | cmxczxwhi0195o30x1zfsmokx | data insight report on plant-based seafood alternative consumer sentim | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxczxwhi0195o30x1zfsmokx.pdf) | 20 pages, 9,849 words |
