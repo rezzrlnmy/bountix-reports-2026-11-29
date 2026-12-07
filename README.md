@@ -750,3 +750,15 @@ Companion data: green ammonia capacity pipeline, cost sensitivity and route econ
 | cmxcxztka017qo30xl232k48j | cmxcxzgzg017mo30xp2dvln4e | Research report on the operational economics and environmental impact  | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxcxzgzg017mo30xp2dvln4e.pdf) | 23 pages, 12,583 words |
 | cmxcxztni017yo30xkjkqwj53 | cmxcxz6dy0176o30xa6ldzzc1 | Research report on refillable packaging adoption in the global cosmeti | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxcxz6dy0176o30xa6ldzzc1.pdf) | 20 pages, 9,191 words |
 | cmxcxztlv017uo30xfjdhifft | cmxcxzbl7017eo30xnly3u7f9 | Research report on the effectiveness of AI-powered adaptive tutoring t | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxcxzbl7017eo30xnly3u7f9.pdf) | 14 pages, 9,219 words |
+
+## 2026-12-07 batch 19 (7 orders)
+
+| Order ID | Bounty | Report | Link | Size |
+| --- | --- | --- | --- | --- |
+| cmxd4a5w301eho30x7z7buv6z | cmxd482xg01djo30xue3h0elo | Cognitive load management tools for distributed teams: a systematic literature review | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxd482xg01djo30xue3h0elo.pdf) | 19 pages, 6,974 words |
+| cmxd4a5va01efo30xoo8otaka | cmxd485tc01dno30xqw9xg0pp | Cross-border digital payment adoption among small merchants in emerging markets | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxd485tc01dno30xqw9xg0pp.pdf) | 19 pages, 7,945 words |
+| cmxd4a5ug01edo30x48h7sfbz | cmxd488jg01dro30xbhnxd6t4 | Regulatory frameworks for community-owned renewable energy grids: a comparative policy analysis | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxd488jg01dro30xbhnxd6t4.pdf) | 15 pages, 7,885 words |
+| cmxd4a5tj01ebo30xep2ltqnt | cmxd48b6701dvo30xr5fedq1w | Plant-based dairy alternatives targeting health-conscious consumers: market, formulation and regulatory analysis | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxd48b6701dvo30xr5fedq1w.pdf) | 15 pages, 7,951 words |
+| cmxd2509501cbo30xhyzdo3wm | cmxd22tcv01b3o30xhw8vb05d | Global e-commerce return logistics optimization: a comparative industry study | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxd22tcv01b3o30xhw8vb05d.pdf) | 10 pages, 7,775 words |
+| cmxd2507f01c7o30xmkqapwx3 | cmx22z2l01bbo30xechrxtyj | Micro-influencer campaign performance metrics across emerging markets | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx22z2l01bbo30xechrxtyj.pdf) | 15 pages, 7,541 words |
+| cmxd2505n01c3o30xs8xp418w | cmx2349r01bjo30xeh1uitw2 | Eco-friendly packaging transition strategies for direct-to-consumer brands | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx2349r01bjo30xeh1uitw2.pdf) | 10 pages, 7,713 words |
