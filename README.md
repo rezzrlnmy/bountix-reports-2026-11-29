@@ -807,3 +807,14 @@ cmxdcut1l01kwo30x540zy1v0 | cmxdcsznw01jso30xycd2luzj | Market-entry feasibility
 | cmx7c20qi03k5kc2pbla9mck2 | cmx7c17k203j9kc2p9px9gc0g | Research report: secondary-fashion resale platforms — growth drivers, consumer demographics, and brand-partnership models worldwide | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx7c17k203j9kc2p9px9gc0g.pdf) | 12 pp, 6,048 words |
 | cmxa52uks005vo30x7lck0i99 | cmxa50zox005ro30xjtm9nrhy | research report: cost trajectory analysis of alkaline and pem electrolyzers for green hydrogen production in industrial decarbonization contexts | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxa50zox005ro30xjtm9nrhy.pdf) | 31 pp, 17,573 words |
 | cmx7e76my03l7kc2pwwbunkde | cmx7e6xec03krkc2p2vqk8iya | Research report: peer-to-peer energy trading in residential communities — technology readiness, business models, and regulatory frameworks across global markets | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx7e6xec03krkc2p2vqk8iya.pdf) | 9 pp, 4,965 words |
+
+
+## 2026-12-08 batch 40 (4 orders)
+
+| Order ID | Bounty | Report | Link | Size |
+| --- | --- | --- | --- | --- |
+
+| cmx79wv1y03ilkc2pyyo8mzmv | cmx79wi7j03idkc2ph9v6afzj | Research Report: Algorithmic Management in Platform Work — Worker Autonomy, Performance Monitoring, and Regulatory Responses in Ride-Hailing and Food-Delivery S | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx79wi7j03idkc2ph9v6afzj.pdf) | 18 pp, 7,975 words, 24 sources, 4 tables, compliance matrix |
+| cmx79wv2q03inkc2p0sc7a2ok | cmx79wfuc03i9kc2pv8ownvhw | Research Report: Consumer Acceptance and Market-Growth Dynamics of Alternative Fertilizers — Insect-Based, Algal, and Biochar Products in Commercial Agriculture | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx79wfuc03i9kc2pv8ownvhw.pdf) | 18 pp, 7,448 words, 28 sources, 4 tables |
+| cmx79wv4703irkc2pbc548xby | cmx79wax703i1kc2ptmzp3x4w | Research Report: The Evolving Legal Frameworks Governing Cross-Border Freelancer Classification — Comparative Analysis Across OECD and EU Jurisdictions Since 20 | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx79wax703i1kc2ptmzp3x4w.pdf) | 11 pp, 7,413 words, 29 sources, 13-jurisdiction matrix + 22-row timeline |
+| cmx7c20nh03jxkc2p4rptfa89 | cmx7c1gx003jpkc2p2y6rf341 | Research report: global e-bike adoption barriers and infrastructure gaps in non-Western urban markets — demand signals and policy levers | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx7c1gx003jpkc2p2y6rf341.pdf) | 13 pp, 7,151 words, 26 sources, 7 cities across 6 countries |
