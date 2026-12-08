@@ -833,3 +833,11 @@ cmxdcut1l01kwo30x540zy1v0 | cmxdcsznw01jso30xycd2luzj | Market-entry feasibility
 | cmxe2kqbs0721mh4n513w8pce | cmxe2jjog071rmh4n9l04oe73 | Research report: sustainability and engagement dynamics of subscription-based edtech for continuous professional development, with churn and lifetime-value drivers | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxe2jjog071rmh4n9l04oe73.pdf) | 16 pp, 9,911 words, 24 sources, 4 tables |
 | cmxe2kqci0723mh4nbqydijsv | cmxe2jg3h071nmh4nnh0lbnb2 | Research report: benefit-portability mechanisms for independent contractors, administrative feasibility and stakeholder alignment across jurisdictions | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxe2jg3h071nmh4nnh0lbnb2.pdf) | 16 pp, 10,135 words, 28 sources, 2 tables |
 | cmxe2kqe30727mh4nlumapjtd | cmxe2j96y071fmh4ngxb7oenl | Research report: adoption barriers and productivity impacts of asynchronous communication in distributed teams | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxe2jcst071jmh4njwlemry0.pdf) | 16 pp, 9,039 words, 21 sources, 2 tables |
+
+## 2026-12-08 batch 44 (3 orders)
+
+| Order ID | Bounty | Report | Link | Size |
+| --- | --- | --- | --- | --- |
+| cmxe2pvl0073vmh4nmdr9r8xa | cmxe2nv1c0733mh4nx35zjomu | research report: remote collaboration tool adoption patterns among ear | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxe2nv1c0733mh4nx35zjomu.pdf) | 14 pages, 6,890 words |
+| cmxe2pvk8073tmh4nhb5vgrs0 | cmxe2nyhh0737mh4n6k8flcpy | research report: consumer trust dynamics in secondhand electronics ret | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxe2nyhh0737mh4n6k8flcpy.pdf) | 20 pages, 11,627 words |
+| cmxe2nb2y0731mh4n2rvp5tk1 | cmxe2lnwr0729mh4n0g3ucseg | Industry research report: impact of hybrid-work policies on commercial | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxe2lnwr0729mh4n0g3ucseg.pdf) | 32 pages, 17,658 words |
