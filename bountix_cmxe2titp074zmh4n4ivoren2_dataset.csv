@@ -1,0 +1,99 @@
+block,id,brand,category,tier,r2023,r2025,value,unit,source_id,note,estimate_flag
+BRAND_OBS,Hermès,Hermès,handbag,heritage,100.0,138.0,,% of retail,S2/S3,2023 = 2022 x 1.06; 2024 = 138/1.38,No
+BRAND_OBS,Goyard,Goyard,handbag,heritage,,132.0,,% of retail,S2/S3,2024 = 132/1.28,No
+BRAND_OBS,Telfar,Telfar,handbag,entry,228.0,130.0,,% of retail,S2/S3,2025 = designer-signals composite ~130,No
+BRAND_OBS,Miu Miu,Miu Miu,handbag,core,,104.0,,% of retail,S2/S3,,No
+BRAND_OBS,The Row,The Row,handbag,core,59.0,97.0,,% of retail,S2/S3,,No
+BRAND_OBS,Chanel,Chanel,handbag,heritage,,75.0,,% of retail,S2/S3,2026 composite,No
+BRAND_OBS,Fendi,Fendi,handbag,core,57.0,,,% of retail,S2/S3,,No
+BRAND_OBS,Prada,Prada,handbag,core,57.0,,,% of retail,S2/S3,,No
+BRAND_OBS,Céline,Céline,handbag,core,49.0,,,% of retail,S2/S3,,No
+BRAND_OBS,Valentino,Valentino,handbag,core,41.0,,,% of retail,S2/S3,,No
+BRAND_OBS,Loewe,Loewe,handbag,core,60.0,,,% of retail,S2/S3,,No
+BRAND_OBS,Bottega Veneta,Bottega Veneta,handbag,core,52.0,,,% of retail,S2/S3,,No
+BRAND_OBS,Saint Laurent (chain wallet),Saint Laurent (chain wallet),slg,entry,,66.0,,% of retail,S2/S3,2026 index,No
+BRAND_OBS,Louis Vuitton (pochette),Louis Vuitton (pochette),slg,entry,,59.0,,% of retail,S2/S3,2026 index,No
+BRAND_OBS,Hermès Kelly Cut Pochette,Hermès Kelly Cut Pochette,slg,entry,,162.0,,% of retail,S2/S3,2026 index,No
+BRAND_OBS,Van Cleef & Arpels,Van Cleef & Arpels,accessory,heritage,,112.0,,% of retail,S2/S3,fine jewellery,No
+BRAND_OBS,Rolex,Rolex,accessory,core,,104.0,,% of retail,S2/S3,watches,No
+BRAND_OBS,Cartier,Cartier,accessory,core,,87.0,,% of retail,S2/S3,2026 composite,No
+BRAND_OBS,Audemars Piguet,Audemars Piguet,accessory,heritage,107.0,,,% of retail,S2/S3,watches,No
+BRAND_OBS,Tiffany & Co.,Tiffany & Co.,accessory,heritage,50.0,,,% of retail,S2/S3,fine jewellery,No
+CHANNEL_MODEL,handbag,handbag,handbag,,,,110.0,index (100 = retail),Model M2,base 117.0 x 0.94; No authentication or curation by the platform; longer tail,Yes
+CHANNEL_MODEL,handbag,handbag,handbag,,,,117.0,index (100 = retail),Model M2,"base 117.0 x 1.00; Base: platform-cleared price, net of commission",Yes
+CHANNEL_MODEL,handbag,handbag,handbag,,,,124.0,index (100 = retail),Model M2,"base 117.0 x 1.06; Service, authentication, trade-in credit",Yes
+CHANNEL_MODEL,handbag,handbag,handbag,,,,128.7,index (100 = retail),Model M2,base 117.0 x 1.10; Scarce lots; subject to buyer's premium,Yes
+CHANNEL_MODEL,handbag,handbag,handbag,,,,112.3,index (100 = retail),Model M2,base 117.0 x 0.96; Commission plus catalogue/insurance costs,Yes
+CHANNEL_MODEL,slg,slg,slg,,,,62.0,index (100 = retail),Model M2,base 66.0 x 0.94; No authentication or curation by the platform; longer tail,Yes
+CHANNEL_MODEL,slg,slg,slg,,,,66.0,index (100 = retail),Model M2,"base 66.0 x 1.00; Base: platform-cleared price, net of commission",Yes
+CHANNEL_MODEL,slg,slg,slg,,,,70.0,index (100 = retail),Model M2,"base 66.0 x 1.06; Service, authentication, trade-in credit",Yes
+CHANNEL_MODEL,slg,slg,slg,,,,72.6,index (100 = retail),Model M2,base 66.0 x 1.10; Scarce lots; subject to buyer's premium,Yes
+CHANNEL_MODEL,slg,slg,slg,,,,63.4,index (100 = retail),Model M2,base 66.0 x 0.96; Commission plus catalogue/insurance costs,Yes
+CHANNEL_MODEL,accessory,accessory,accessory,,,,97.8,index (100 = retail),Model M2,base 104.0 x 0.94; No authentication or curation by the platform; longer tail,Yes
+CHANNEL_MODEL,accessory,accessory,accessory,,,,104.0,index (100 = retail),Model M2,"base 104.0 x 1.00; Base: platform-cleared price, net of commission",Yes
+CHANNEL_MODEL,accessory,accessory,accessory,,,,110.2,index (100 = retail),Model M2,"base 104.0 x 1.06; Service, authentication, trade-in credit",Yes
+CHANNEL_MODEL,accessory,accessory,accessory,,,,114.4,index (100 = retail),Model M2,base 104.0 x 1.10; Scarce lots; subject to buyer's premium,Yes
+CHANNEL_MODEL,accessory,accessory,accessory,,,,99.8,index (100 = retail),Model M2,base 104.0 x 0.96; Commission plus catalogue/insurance costs,Yes
+DEPRECIATION,Hermès,Hermès,,,,,,% of retail at 12/36/60 months,Model M1,"R_inf 138.0, tau 30m, 112.5/126.6/132.9",Yes
+DEPRECIATION,Telfar,Telfar,,,,,,% of retail at 12/36/60 months,Model M1,"R_inf 130.0, tau 30m, 109.9/121.0/125.9",Yes
+DEPRECIATION,Miu Miu,Miu Miu,,,,,,% of retail at 12/36/60 months,Model M1,"R_inf 104.0, tau 30m, 101.3/102.8/103.5",Yes
+DEPRECIATION,The Row,The Row,,,,,,% of retail at 12/36/60 months,Model M1,"R_inf 97.0, tau 30m, 99.0/97.9/97.4",Yes
+DEPRECIATION,Chanel,Chanel,,,,,,% of retail at 12/36/60 months,Model M1,"R_inf 75.0, tau 30m, 91.8/82.5/78.4",Yes
+DEPRECIATION,Entry-tier mean (n=4),Entry-tier mean (n=4),,,,,,% of retail at 12/36/60 months,Model M1,"R_inf 104.2, tau 30m, 101.4/103.0/103.7",Yes
+SENSITIVITY,Hermès,Hermès,,,,,,% of retail,Model M1 sensitivity,"tau 24, adj -10, m36 121.8, m60 125.7",Yes
+SENSITIVITY,Hermès,Hermès,,,,,,% of retail,Model M1 sensitivity,"tau 24, adj +0, m36 129.5, m60 134.9",Yes
+SENSITIVITY,Hermès,Hermès,,,,,,% of retail,Model M1 sensitivity,"tau 24, adj +10, m36 137.3, m60 144.1",Yes
+SENSITIVITY,Hermès,Hermès,,,,,,% of retail,Model M1 sensitivity,"tau 30, adj -10, m36 119.6, m60 124.2",Yes
+SENSITIVITY,Hermès,Hermès,,,,,,% of retail,Model M1 sensitivity,"tau 30, adj +0, m36 126.6, m60 132.9",Yes
+SENSITIVITY,Hermès,Hermès,,,,,,% of retail,Model M1 sensitivity,"tau 30, adj +10, m36 133.5, m60 141.5",Yes
+SENSITIVITY,Hermès,Hermès,,,,,,% of retail,Model M1 sensitivity,"tau 48, adj -10, m36 114.8, m60 120.0",Yes
+SENSITIVITY,Hermès,Hermès,,,,,,% of retail,Model M1 sensitivity,"tau 48, adj +0, m36 120.1, m60 127.1",Yes
+SENSITIVITY,Hermès,Hermès,,,,,,% of retail,Model M1 sensitivity,"tau 48, adj +10, m36 125.3, m60 134.2",Yes
+SENSITIVITY,Telfar,Telfar,,,,,,% of retail,Model M1 sensitivity,"tau 24, adj -10, m36 115.5, m60 118.4",Yes
+SENSITIVITY,Telfar,Telfar,,,,,,% of retail,Model M1 sensitivity,"tau 24, adj +0, m36 123.3, m60 127.5",Yes
+SENSITIVITY,Telfar,Telfar,,,,,,% of retail,Model M1 sensitivity,"tau 24, adj +10, m36 131.1, m60 136.7",Yes
+SENSITIVITY,Telfar,Telfar,,,,,,% of retail,Model M1 sensitivity,"tau 30, adj -10, m36 114.0, m60 117.3",Yes
+SENSITIVITY,Telfar,Telfar,,,,,,% of retail,Model M1 sensitivity,"tau 30, adj +0, m36 121.0, m60 125.9",Yes
+SENSITIVITY,Telfar,Telfar,,,,,,% of retail,Model M1 sensitivity,"tau 30, adj +10, m36 128.0, m60 134.6",Yes
+SENSITIVITY,Telfar,Telfar,,,,,,% of retail,Model M1 sensitivity,"tau 48, adj -10, m36 110.6, m60 114.3",Yes
+SENSITIVITY,Telfar,Telfar,,,,,,% of retail,Model M1 sensitivity,"tau 48, adj +0, m36 115.8, m60 121.4",Yes
+SENSITIVITY,Telfar,Telfar,,,,,,% of retail,Model M1 sensitivity,"tau 48, adj +10, m36 121.1, m60 128.5",Yes
+SENSITIVITY,Miu Miu,Miu Miu,,,,,,% of retail,Model M1 sensitivity,"tau 24, adj -10, m36 95.3, m60 94.5",Yes
+SENSITIVITY,Miu Miu,Miu Miu,,,,,,% of retail,Model M1 sensitivity,"tau 24, adj +0, m36 103.1, m60 103.7",Yes
+SENSITIVITY,Miu Miu,Miu Miu,,,,,,% of retail,Model M1 sensitivity,"tau 24, adj +10, m36 110.9, m60 112.9",Yes
+SENSITIVITY,Miu Miu,Miu Miu,,,,,,% of retail,Model M1 sensitivity,"tau 30, adj -10, m36 95.8, m60 94.8",Yes
+SENSITIVITY,Miu Miu,Miu Miu,,,,,,% of retail,Model M1 sensitivity,"tau 30, adj +0, m36 102.8, m60 103.5",Yes
+SENSITIVITY,Miu Miu,Miu Miu,,,,,,% of retail,Model M1 sensitivity,"tau 30, adj +10, m36 109.8, m60 112.1",Yes
+SENSITIVITY,Miu Miu,Miu Miu,,,,,,% of retail,Model M1 sensitivity,"tau 48, adj -10, m36 96.8, m60 95.7",Yes
+SENSITIVITY,Miu Miu,Miu Miu,,,,,,% of retail,Model M1 sensitivity,"tau 48, adj +0, m36 102.1, m60 102.9",Yes
+SENSITIVITY,Miu Miu,Miu Miu,,,,,,% of retail,Model M1 sensitivity,"tau 48, adj +10, m36 107.4, m60 110.0",Yes
+EVIDENCE,E1,2024 global secondhand luxury market,,,,,USD 37.2bn,varies by metric,S6,Published market estimate,No/Model
+EVIDENCE,E2,2024 global secondhand luxury market,,,,,USD 40.8bn,varies by metric,S8,Published market estimate,No/Model
+EVIDENCE,E3,2024 global luxury resale market,,,,,USD 32.47bn,varies by metric,S7,Published market estimate,No/Model
+EVIDENCE,E4,2025 / 2026 / 2036 market size,,,,,USD 57.50bn / 62.00bn / 141.48bn,varies by metric,S9,Published market estimate,No/Model
+EVIDENCE,E5,Handbag share of 2024 resale,,,,,More than 40% (S7); 38% (S6),varies by metric,"S6, S7",Published market estimate,No/Model
+EVIDENCE,E6,Online share of transactions,,,,,More than 55%,varies by metric,S6,Published market estimate,No/Model
+EVIDENCE,E7,Hermès average retention,,,,,138%,varies by metric,S2,Published index,No/Model
+EVIDENCE,E8,Goyard average retention,,,,,132%,varies by metric,S2,Published index,No/Model
+EVIDENCE,E9,Miu Miu / The Row retention,,,,,104% / 97%,varies by metric,S2,Published index,No/Model
+EVIDENCE,E10,Kelly Mini II / Sellier Birkin / Constance,,,,,282% / 183% / 137%,varies by metric,S2,Published index (model level),No/Model
+EVIDENCE,E11,Birkin decade appreciation vs Hermès retail,,,,,92% vs 43%,varies by metric,"S2, S16",Published index analysis,No/Model
+EVIDENCE,E12,Birkin/Kelly resale premium,,,,,2.2x (2022) to 1.4x (Nov 2025),varies by metric,S4,Published tracker,No/Model
+EVIDENCE,E13,Chanel / Cartier / VCA / Telfar retention,,,,,About 75% / 87% / 112% / about 130%,varies by metric,S3,Composite index,No/Model
+EVIDENCE,E14,SL chain wallet / LV pochette / Kelly Cut,,,,,66% / 59% / 162%,varies by metric,S3,Published index (item level),No/Model
+EVIDENCE,E15,"2023 brand retentions: Fendi, Prada, Céline, Valentino, Loewe, The Row, Bottega, Tiffany",,,,,"57, 57, 49, 41, 60, 59, 52, 50",varies by metric,S1,Published index,No/Model
+EVIDENCE,E16,Telfar 2023 retention,,,,,228%,varies by metric,S1,Published index,No/Model
+EVIDENCE,E17,AP / Cartier (watches) retention,,,,,107% / 80%,varies by metric,S1,Published index,No/Model
+EVIDENCE,E18,Africa average pre-owned price as share of retail,,,,,55.05% (brand range 48.5%-162.5%),varies by metric,S5,Published market study,No/Model
+EVIDENCE,E19,"Consignor commission, The RealReal",,,,,About 62% average; up to 90%,varies by metric,S10,Regulatory filing,No/Model
+EVIDENCE,E20,Consignor commission rates,,,,,20% under USD 100 to 80-85%,varies by metric,S11,Corporate policy,No/Model
+EVIDENCE,E21,Auction buyer's premium,,,,,26% / 21% / 15% (Christie's); 20% / 10% (Sotheby's),varies by metric,S12,Published fee schedule,No/Model
+EVIDENCE,E22,Christie's 2025 luxury results,,,,,90% sell-through; 129% of lots above low estimate; USD 162.5m watches,varies by metric,S13,Auction results,No/Model
+EVIDENCE,E23,Sotheby's 2025 watch sales,,,,,USD 193.6m; December sale USD 42.8m,varies by metric,S13,Auction results,No/Model
+EVIDENCE,E24,Physical share of 2025 resale value,,,,,54.5%,varies by metric,S14,Published market estimate,No/Model
+EVIDENCE,E25,Channel split of digital volume,,,,,Organised 42% / boutique 28% / peer 30%,varies by metric,S6,Published market estimate,No/Model
+EVIDENCE,E26,Online multibrand share of purchases; US online spend share,,,,,55%; 88%,varies by metric,S15,Survey / market estimate,No/Model
+EVIDENCE,E27,Authentication as leading DPP value (buy/sell); unaware of DPP,,,,,70% / 67%; 65%,varies by metric,S3,Survey (BCG x Vestiaire),No/Model
+EVIDENCE,E28,Check secondhand before buying; Gen Z resale discovery,,,,,About 50%; 80% vs 66%,varies by metric,"S3, S18",Survey (Bain/Altagamma; BCG x Vestiaire),No/Model
+EVIDENCE,E29,"Chanel price increases, April 2026",,,,,"Small Classic Flap 10,900 to 11,300; Medium 11,300 to 11,700; Jumbo 12,200 to 12,600",varies by metric,S3,Published retail prices,No/Model
+EVIDENCE,E30,"Model M2 channel premium for handbags, boutique channel",,,,,124.0 index (+24.0 vs 100),varies by metric,Model M2,Estimate,No/Model
