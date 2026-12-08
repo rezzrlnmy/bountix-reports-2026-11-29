@@ -818,3 +818,10 @@ cmxdcut1l01kwo30x540zy1v0 | cmxdcsznw01jso30xycd2luzj | Market-entry feasibility
 | cmx79wv2q03inkc2p0sc7a2ok | cmx79wfuc03i9kc2pv8ownvhw | Research Report: Consumer Acceptance and Market-Growth Dynamics of Alternative Fertilizers — Insect-Based, Algal, and Biochar Products in Commercial Agriculture | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx79wfuc03i9kc2pv8ownvhw.pdf) | 18 pp, 7,448 words, 28 sources, 4 tables |
 | cmx79wv4703irkc2pbc548xby | cmx79wax703i1kc2ptmzp3x4w | Research Report: The Evolving Legal Frameworks Governing Cross-Border Freelancer Classification — Comparative Analysis Across OECD and EU Jurisdictions Since 20 | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx79wax703i1kc2ptmzp3x4w.pdf) | 11 pp, 7,413 words, 29 sources, 13-jurisdiction matrix + 22-row timeline |
 | cmx7c20nh03jxkc2p4rptfa89 | cmx7c1gx003jpkc2p2y6rf341 | Research report: global e-bike adoption barriers and infrastructure gaps in non-Western urban markets — demand signals and policy levers | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx7c1gx003jpkc2p2y6rf341.pdf) | 13 pp, 7,151 words, 26 sources, 7 cities across 6 countries |
+
+## 2026-12-08 batch 41 (2 orders)
+
+| Order ID | Bounty | Report | Link | Size |
+| --- | --- | --- | --- | --- |
+| cmxe2sg6l074nmh4nmd5x7eh3 | cmxe2qksm0741mh4ny1fuvj76 | Literature review: efficacy and engagement outcomes of virtual reality-based training modules for corporate onboarding programs worldwide | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxe2qksm0741mh4ny1fuvj76.pdf) | 18 pp, 9,856 words, 21 sources, 2 tables |
+| cmxe2pvin073pmh4nnb1ugj2q | cmxe2o5c5073fmh4no1aibl25 | Research report: mental health support utilization patterns among distributed freelance populations worldwide | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxe2o5c5073fmh4no1aibl25.pdf) | 19 pp, 8,149 words, 21 sources, 2 tables |
