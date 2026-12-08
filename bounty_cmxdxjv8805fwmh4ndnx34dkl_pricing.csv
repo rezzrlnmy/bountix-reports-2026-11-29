@@ -1,0 +1,38 @@
+vendor,product,tier,billing_unit,price,price_period,currency,price_type,minimum_volume,segment_gate,source_id,source_year,capture_date,notes
+Microsoft,Defender for Business,Stand-alone,user,3.00,month,USD,published_list,None (no minimum device),Up to 300 users; up to 5 devices per user,1,2026,"Annual, paid yearly; auto-renews; excludes tax",2026-12-08
+Microsoft,Microsoft 365 Business Premium,Suite,user,22.00,month,USD,published_list,None stated,Up to 300 employees,2,2026,"Includes Defender for Business; annual, paid yearly",2026-12-08
+Microsoft,Microsoft 365 Business Premium (no Teams),Suite (no Teams),user,18.79,month,USD,published_list,None stated,Up to 300 employees,2,2026,Same suite without Teams,2026-12-08
+Microsoft,Defender and Purview suites for Business Premium,Add-on,user,15.00,month,USD,published_list,Requires Business Premium,Add-on to Business Premium,2,2026,Not available without the base suite,2026-12-08
+Microsoft,Microsoft 365 Business Basic,Productivity tier,user,7.00,month,USD,published_list,None stated,Business base plan,2,2026,Productivity-only tier,2026-12-08
+Microsoft,Microsoft 365 Business Standard,Productivity tier,user,14.00,month,USD,published_list,None stated,Business base plan,2,2026,Productivity-only tier,2026-12-08
+Microsoft,Microsoft 365 Business Premium with Copilot,Suite with Copilot,user,32.00,month,USD,published_list,None stated,Up to 300 employees,2,2026,Adds Copilot to Business Premium,2026-12-08
+CrowdStrike,Falcon Go,Security Essentials,device,7.99,month,USD,published_list,Max 100 devices per customer,Self-serve,3,2026,Annual list $59.99; 50% first-year promotion on annual billing,2026-12-08
+CrowdStrike,Falcon Go,Security Essentials,device,59.99,year,USD,published_list,Max 100 devices per customer,Self-serve,3,2026,Standard annual list; promotion $29.99 first year during dated campaign,2026-12-08
+CrowdStrike,Falcon Pro,Enhanced Protection,device,14.99,month,USD,published_list,None stated,Self-serve,3,2026,Annual list $99.99; 50% first-year promotion,2026-12-08
+CrowdStrike,Falcon Pro,Enhanced Protection,device,99.99,year,USD,published_list,None stated,Self-serve,3,2026,Standard annual list; promotion $49.99 first year,2026-12-08
+CrowdStrike,Falcon Enterprise,Advanced Protection,device,19.99,month,USD,published_list,None stated,Self-serve,4,2026,Annual list $184.99; 50% first-year promotion,2026-12-08
+CrowdStrike,Falcon Enterprise,Advanced Protection,device,184.99,year,USD,published_list,None stated,Self-serve,4,2026,Standard annual list; promotion $92.49 first year,2026-12-08
+CrowdStrike,Falcon Complete,Managed detection and response,device,,year,USD,quote_only,Not stated,Sales-led,3,2026,24/7 expert-led MDR; add-on modules; no published price,2026-12-08
+SentinelOne,Singularity Core,Core,endpoint,69.99,year,USD,published_list,5-100 workstations,Authorised partner,5,2026,Published list; partner price controls if conflicting,2026-12-08
+SentinelOne,Singularity Control,Control,endpoint,79.99,year,USD,published_list,5-100 workstations,Authorised partner,5,2026,Published list; partner price controls if conflicting,2026-12-08
+SentinelOne,Singularity Complete,Complete,endpoint,179.99,year,USD,published_list,5-100 workstations,Authorised partner,5,2026,14-day data retention; AI Security Assistant,2026-12-08
+SentinelOne,Singularity Commercial,Commercial,endpoint,229.99,year,USD,published_list,5-100 workstations,Authorised partner,5,2026,90-day retention; identity detection and response; managed threat hunting,2026-12-08
+SentinelOne,Singularity Enterprise,Enterprise,endpoint,,year,USD,quote_only,Not stated,Contact sales,5,2026,Agentic SOC analyst; full visibility and forensics; onboarding,2026-12-08
+Wiz,Wiz Cloud (Essential coverage block),Essential,per 100 workloads,24000,block_12_months,USD,marketplace_block,Block of 100 workloads,"Marketplace, seller of record",8,2026,12-month block; vendor site is quote-only,2026-12-08
+Wiz,Wiz Cloud (Advanced coverage block),Advanced,per 100 workloads,38000,block_12_months,USD,marketplace_block,Block of 100 workloads,"Marketplace, seller of record",8,2026,12-month block,2026-12-08
+Wiz,Wiz Code,Code security,per 100 code licences,58500,block_12_months,USD,marketplace_block,Block of 100 licences,"Marketplace, seller of record",8,2026,12-month block,2026-12-08
+Wiz,Wiz Defend,Defence / data ingest,per 300 GB-month,18000,block_12_months,USD,marketplace_block,Block of 300 GB-month,"Marketplace, seller of record",8,2026,12-month block; priced by data volume,2026-12-08
+Wiz,Wiz Sensor,Runtime sensor,per 100 sensors,28000,block_12_months,USD,marketplace_block,Block of 100 sensors,"Marketplace, seller of record",8,2026,12-month block,2026-12-08
+Wiz,Wiz One / Wiz Go / Custom plan,Enterprise bundle or custom,varies,,quote,USD,quote_only,Wiz Go up to 300 workloads,Wiz One company-wide; custom by quota,6,2026,No published price; quota-mapped custom plans,2026-12-08
+Zscaler,ZIA Essentials,Essentials,user,72,year,USD,public_framework_list,50 users,UK G-Cloud 14 framework,9,2025,Framework list; not a US list price; annual,2026-12-08
+Zscaler,ZIA Business,Business,user,225,year,USD,public_framework_list,50 users,UK G-Cloud 14 framework,9,2025,Framework list; annual,2026-12-08
+Zscaler,ZIA Business Plus,Business Plus,user,300,year,USD,public_framework_list,50 users,UK G-Cloud 14 framework,9,2025,Framework list; annual,2026-12-08
+Zscaler,ZIA Business Prime,Business Prime,user,375,year,USD,public_framework_list,50 users,UK G-Cloud 14 framework,9,2025,Framework list; annual,2026-12-08
+Zscaler,ZIA Transformation,Transformation,user,450,year,USD,public_framework_list,50 users,UK G-Cloud 14 framework,9,2025,Framework list; annual,2026-12-08
+Zscaler,ZIA Transformation Plus,Transformation Plus,user,525,year,USD,public_framework_list,50 users,UK G-Cloud 14 framework,9,2025,Top published ZIA edition; annual,2026-12-08
+Zscaler,ZPA Essentials,Essentials,user,72,year,USD,public_framework_list,50 users,UK G-Cloud 14 framework,9,2025,Framework list; SAML and SCIM,2026-12-08
+Zscaler,ZPA Business,Business,user,140,year,USD,public_framework_list,50 users,UK G-Cloud 14 framework,9,2025,Framework list; user-to-application segmentation,2026-12-08
+Zscaler,ZPA Unlimited,Unlimited,user,375,year,USD,public_framework_list,50 users,UK G-Cloud 14 framework,9,2025,Framework list; annual,2026-12-08
+Zscaler,ZPA App Protection,Add-on,user,40,year,USD,public_framework_list,50 users,UK G-Cloud 14 framework,9,2025,Framework list; application protection add-on,2026-12-08
+Zscaler,Essentials Platform / Zscaler Platform bundles,Platform bundle,user,,quote,USD,quote_only,50 users,Vendor or partner,10,2026,Bundle pricing not published; data-security modes differ by bundle,2026-12-08
+Palo Alto Networks,Prisma Access,Quote-based edition,mobile user or Mbps,,quote,USD,quote_only,Not published,Per mobile user or per Mbps; modules separate,11,2026,No published list price; Business / Business Premium / Enterprise editions; modules separately licensed,2026-12-08

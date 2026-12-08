@@ -1,0 +1,16 @@
+model_id,model,provider,release_date,license_id,license_family,commercial_use,sublicense,attribution_notice,copyleft,osi_approved,key_condition,source_ids
+M01,Mistral 7B,Mistral AI,2023-09-27,Apache-2.0,Permissive,Yes,Yes,Notices / NOTICE file,No,Yes,"Apache-2.0 conditions: notice, patent grant and retaliation.",S7
+M02,Mixtral 8x7B,Mistral AI,2023-12-11,Apache-2.0,Permissive,Yes,Yes,Notices / NOTICE file,No,Yes,Apache-2.0 conditions; no named threshold.,S8
+M03,Mixtral 8x22B,Mistral AI,2024-04-17,Apache-2.0,Permissive,Yes,Yes,Notices / NOTICE file,No,Yes,Apache-2.0 conditions; 64K context; no named threshold.,S9
+M04,Llama 3,Meta,2024-04-18,Llama 3 Community License,Custom community,"Yes up to 700M MAU; above, separate licence",Not expressly granted,Notice file + 'Built with Llama',No,No,700M MAU; no improving other LLMs; acceptable-use policy.,S1
+M05,Llama 3.1,Meta,2024-07-23,Llama 3.1 Community License,Custom community,"Yes up to 700M MAU; above, separate licence",Not expressly granted,Notice file + 'Built with Llama',No,No,700M MAU; no improving other LLMs; acceptable-use policy.,S3
+M06,Llama 3.2,Meta,2024-09-25,Llama 3.2 Community License,Custom community,"Yes up to 700M MAU; above, separate licence",Not expressly granted,Notice file + 'Built with Llama',No,No,700M MAU; no improving other LLMs; acceptable-use policy.,S4
+M07,Granite 3.0,IBM,2024-10-21,Apache-2.0,Permissive,Yes,Yes,Notices / NOTICE file,No,Yes,Apache-2.0 conditions; IBM documentation may carry separate terms.,S12
+M08,OLMo 2 (7B/13B),Ai2,2024-11-26,Apache-2.0 (weights/code); ODC-BY (data),Permissive,Yes,Yes,Notices / NOTICE file,No,Yes,Apache-2.0 weights/code; ODC-BY data; derived data terms apply.,S13
+M09,DeepSeek-R1,DeepSeek,2025-01-20,MIT,Permissive,Yes,Yes,Copyright and permission notice,No,Yes,MIT conditions; distillation permitted.,S11
+M10,Gemma 3 (27B/12B/4B/1B),Google,2025-03-12,Gemma Terms of Use,Custom community,"Yes, subject to use restrictions",Not stated,Notice file + modified-file notices,No,No,Section 3.2 use restrictions; notice; flow-down; last-modified 2025.,"S14, S29"
+M11,Llama 4,Meta,2025-04-05,Llama 4 Community License,Custom community,"Yes up to 700M MAU; above, separate licence",Not expressly granted,Notice file + 'Built with Llama',No,No,700M MAU; 'Built with Llama'; Llama prefix; acceptable-use policy.,S2
+M12,Qwen3 (0.6B-235B-A22B),Alibaba (Qwen Team),2025-04-29,Apache-2.0,Permissive,Yes,Yes,Notices / NOTICE file,No,Yes,Apache-2.0 conditions; no named threshold.,S30
+M13,Mistral Large 3,Mistral AI,2025-12-02,Mistral Ecosystem Open-Weight License,Custom community,"Yes, subject to terms",Not stated,Notice file + modified-file notices,No,No,Mistral Ecosystem Open-Weight License; MaaS may require a separate commercial licence.,S31
+M14,Gemma 4 (E2B/E4B/12B/26B A4B/31B),Google,2026-04-02,Apache-2.0,Permissive,Yes,Yes,Notices / NOTICE file,No,Yes,Apache-2.0 with Google use terms; notice; flow-down.,"S5, S6"
+M15,Mistral Large 4,Mistral AI,2026-10-29,Mistral Ecosystem Open-Weight License,Custom community,"Yes, subject to terms; MaaS operators need a separate commercial licence",Not stated,Notice file + modified-file notices,No,No,Mistral Ecosystem Open-Weight License; 1M context; weights 2026-10-29.,S32

@@ -769,3 +769,15 @@ Companion data: green ammonia capacity pipeline, cost sensitivity and route econ
 | cmxdsacws03i2mh4noqy5m7pr | cmxds8ci803h4mh4n3upd1c7d | research report: global trends in community-led water stewardship prog | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxds8ci803h4mh4n3upd1c7d.pdf) | 20 pages, 16,197 words |
 | cmxdscy1k03j0mh4nf2czfm9z | cmxdsck4m03iemh4nd0ccs2et | research report: voluntary carbon market verification standards — a co | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxdsck4m03iemh4nd0ccs2et.pdf) | 18 pages, 14,482 words |
 
+
+## 2026-12-08 batch 36 (5 orders)
+
+| Order ID | Bounty | Report | Link | Size |
+| --- | --- | --- | --- | ---
+| cmxdxkorg05g8mh4noogdqfyj | cmxdxjs7805fsmh4nahotxt69 | Policy gap analysis and consumer sentiment mapping for circular apparel retail (15 EU jurisdictions) | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxdxjs7805fsmh4nahotxt69.pdf) | 19 pages, 14,335 words |
+| cmxdxkoqo05g6mh4ndzggy1ry | cmxdxjv8805fwmh4ndnx34dkl | Competitive landscape and pricing elasticity study for enterprise cybersecurity vendors | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxdxjv8805fwmh4ndnx34dkl.pdf) | 20 pages, 16,792 words |
+| cmxdxi4lx05fgmh4nz6lif1ok | cmxdxgn5u05d4mh4ns9s69alm | Impact of Micro-Credentialing on Early-Career Hiring: A Systematic Policy Review | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxdxgn5u05d4mh4ns9s69alm.pdf) | 10 pages, 7,856 words |
+| cmxdxi4kq05femh4nbhf6iolh | cmxdxgq9305d8mh4nd9jmtb3i | Sustainable Packaging Adoption in Fast-Moving Consumer Goods: Data Insight Report | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxdxgq9305d8mh4nd9jmtb3i.pdf) | 15 pages, 7,857 words |
+| cmxdxi4ia05famh4nsafzbrqd | cmxdxgwio05dgmh4n39sv79pj | Open-Source LLM Licensing Trends and Commercial Viability: Industry Research Report | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxdxgwio05dgmh4n39sv79pj.pdf) | 14 pages, 11,546 words |
+
+Companion datasets: `bounty_cmxdxjv8805fwmh4ndnx34dkl_pricing.csv` (37 rows), `bounty_cmxdxgq9305d8mh4nd9jmtb3i.csv` + `_sources.csv` (51/12 rows), `bounty_cmxdxgwio05dgmh4n39sv79pj.csv` (15 rows).
