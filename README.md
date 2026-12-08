@@ -774,3 +774,10 @@ cmxdcut1l01kwo30x540zy1v0 | cmxdcsznw01jso30xycd2luzj | Market-entry feasibility
 | Order ID | Bounty | Report | Link | Size |
 | --- | --- | --- | --- | --- |
 | cmx7e76np03l9kc2p4a1df0y2 | cmx7e6v6k03knkc2pixfb2jol | Digital therapeutic platforms for chronic pain management: market landscape, regulatory taxonomy, clinical-evidence appraisal, access barriers and forward outlook | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx7e6v6k03knkc2pixfb2jol.pdf) | 8 pages, 4,475 words, 24 sources, companion source ledger |
+
+## 2026-12-08 batch 2 (2 orders)
+
+| Order ID | Bounty | Report | Link | Size |
+| --- | --- | --- | --- | --- |
+| cmx7e76lf03l3kc2pqbmi7gdd | cmx7e724g03kzkc2pmcj1lucy | Urban vertical farming commercialization: economic viability models, crop-selection strategies and market-adoption patterns in metropolitan regions | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx7e724g03kzkc2pmcj1lucy.pdf) | 15 pages, 4,954 words, 28 sources, 4 analytical tables |
+| cmx7e76m703l5kc2peznj42v9 | cmx7e6zqh03kvkc2pd61a8sa9 | Skills-based hiring and automated matching: a review of methodological approaches and empirical evidence | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx7e6zqh03kvkc2pd61a8sa9.pdf) | 16 pages, 4,938 words, 25 sources (13 peer-reviewed/government) |
