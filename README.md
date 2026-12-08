@@ -751,33 +751,26 @@ Companion data: green ammonia capacity pipeline, cost sensitivity and route econ
 | cmxcxztni017yo30xkjkqwj53 | cmxcxz6dy0176o30xa6ldzzc1 | Research report on refillable packaging adoption in the global cosmeti | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxcxz6dy0176o30xa6ldzzc1.pdf) | 20 pages, 9,191 words |
 | cmxcxztlv017uo30xfjdhifft | cmxcxzbl7017eo30xnly3u7f9 | Research report on the effectiveness of AI-powered adaptive tutoring t | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxcxzbl7017eo30xnly3u7f9.pdf) | 14 pages, 9,219 words |
 
-## 2026-12-07 batch 34 (3 orders)
+## 2026-12-07 batch 19 (7 orders)
 
 | Order ID | Bounty | Report | Link | Size |
 | --- | --- | --- | --- | --- |
-| cmx79wv3h03ipkc2p366vqjgo | cmx79wdg203i5kc2prvlbxaz8 | Renewable Energy Microgrid Deployment Patterns in Pacific Island Nations | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx79wdg203i5kc2prvlbxaz8.pdf) | 21 pages, 9,151 words |
-| cmx7c20p203k1kc2pw4gc9qjz | cmx7c1c5z03jhkc2p7r5u97c3 | Urban Vertical-Farming Profitability and Crop-Selection Strategies | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx7c1c5z03jhkc2p7r5u97c3.pdf) | 11 pages, 6,100 words |
-| cmx7c20pr03k3kc2pzkbzyt5x | cmx7c19qk03jdkc2pgp7ju9y3 | Open-Source LLM Licensing Models and Enterprise Adoption Pathways | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx7c19qk03jdkc2pgp7ju9y3.pdf) | 14 pages, 13,430 words |
+| cmxd4a5w301eho30x7z7buv6z | cmxd482xg01djo30xue3h0elo | Cognitive load management tools for distributed teams: a systematic literature review | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxd482xg01djo30xue3h0elo.pdf) | 19 pages, 6,974 words |
+| cmxd4a5va01efo30xoo8otaka | cmxd485tc01dno30xqw9xg0pp | Cross-border digital payment adoption among small merchants in emerging markets | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxd485tc01dno30xqw9xg0pp.pdf) | 19 pages, 7,945 words |
+| cmxd4a5ug01edo30x48h7sfbz | cmxd488jg01dro30xbhnxd6t4 | Regulatory frameworks for community-owned renewable energy grids: a comparative policy analysis | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxd488jg01dro30xbhnxd6t4.pdf) | 15 pages, 7,885 words |
+| cmxd4a5tj01ebo30xep2ltqnt | cmxd48b6701dvo30xr5fedq1w | Plant-based dairy alternatives targeting health-conscious consumers: market, formulation and regulatory analysis | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxd48b6701dvo30xr5fedq1w.pdf) | 15 pages, 7,951 words |
+| cmxd2509501cbo30xhyzdo3wm | cmxd22tcv01b3o30xhw8vb05d | Global e-commerce return logistics optimization: a comparative industry study | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxd22tcv01b3o30xhw8vb05d.pdf) | 10 pages, 7,775 words |
+| cmxd2507f01c7o30xmkqapwx3 | cmx22z2l01bbo30xechrxtyj | Micro-influencer campaign performance metrics across emerging markets | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxd22z2l01bbo30xechrxtyj.pdf) | 15 pages, 7,541 words |
+| cmxd2505n01c3o30xs8xp418w | cmx2349r01bjo30xeh1uitw2 | Eco-friendly packaging transition strategies for direct-to-consumer brands | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxd2349r01bjo30xeh1uitw2.pdf) | 10 pages, 7,713 words |
+cmxd2508801c9o30xo6lowrrn | cmxd22w4c01b7o30xyljjatjk | Digital Wellbeing Interventions in Knowledge Work: A Systematic Literature Review | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx22w4c01b7o30xyljjatjk.pdf) | 8 pages, 6729 words, 30 sources
+cmxd2506k01c5o30x36pe626b | cmxd231rn01bfo30xv09ws37s | Modular Workspace and Content Management Platforms: Price, Adoption and TCO Analysis | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx231rn01bfo30xv09ws37s.pdf) | 10 pages, 7857 words, 27 sources
+cmxd4a5wv01ejo30xlf8lagei | cmxd47zxq01dfo30x9gzufman | Repairable Electronics and Product-Modularity Economics: Regulation, Cost of Ownership and Circular Scenarios | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx47zxq01dfo30x9gzufman.pdf) | 16 pages, 7932 words, 20 sources
+cmxdippom004nmh4nqcwnl57m | cmxdip44x003vmh4n0fevg619 | Operational scalability of neighbourhood battery sharing pilot programmes | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxdip44x003vmh4n0fevg619.pdf) | 10 pages, 7619 words, 20 sources, APA 7th
+cmx79wv5103itkc2pbtprawve | cmx79w8lk03hxkc2pewdbq5cd | Vertical farming adoption barriers and economic viability for urban food production | [ZIP](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx79w8lk03hxkc2pewdbq5cd_package.zip) | 16 pages, 7786 words, 30 sources, DOCX+brief PDF+30-row CSV in zip
+cmxdcut1l01kwo30x540zy1v0 | cmxdcsznw01jso30xycd2luzj | Market-entry feasibility: premium plant-based pet nutrition in Brazil and Mexico | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxdczsnw01jso30xycd2luzj.pdf) + [XLSX](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxdczsnw01jso30xycd2luzj.xlsx) | 20 pages, 7557 words, 32 sources, 10 rivals per country
 
-## 2026-12-07 batch 35 (4 orders)
+## 2026-12-08 batch 1 (1 orders)
 
 | Order ID | Bounty | Report | Link | Size |
 | --- | --- | --- | --- | --- |
-| cmxdscy2d03j2mh4ngzha2xif | cmxdsch1r03iamh4ncasprz8x | research report: key churn predictors in b2b saas subscriptions — a cr | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxdsch1r03iamh4ncasprz8x.pdf) | 20 pages, 14,408 words |
-| cmxdscy0303iwmh4n48s2guvf | cmxdscpxt03immh4nfct3zbt6 | research report: open-source supply chain vulnerabilities in enterpris | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxdscpxt03immh4nfct3zbt6.pdf) | 20 pages, 14,982 words |
-| cmxdscxz503iumh4nhe5hktcj | cmxdscsuf03iqmh4n32fybc93 | research report: biofortified crop interventions for micronutrient def | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxdscsuf03iqmh4n32fybc93.pdf) | 20 pages, 15,729 words |
-| cmxdsacws03i2mh4noqy5m7pr | cmxds8ci803h4mh4n3upd1c7d | research report: global trends in community-led water stewardship prog | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxds8ci803h4mh4n3upd1c7d.pdf) | 20 pages, 16,197 words |
-| cmxdscy1k03j0mh4nf2czfm9z | cmxdsck4m03iemh4nd0ccs2et | research report: voluntary carbon market verification standards — a co | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxdsck4m03iemh4nd0ccs2et.pdf) | 18 pages, 14,482 words |
-
-
-## 2026-12-08 batch 36 (5 orders)
-
-| Order ID | Bounty | Report | Link | Size |
-| --- | --- | --- | --- | ---
-| cmxdxkorg05g8mh4noogdqfyj | cmxdxjs7805fsmh4nahotxt69 | Policy gap analysis and consumer sentiment mapping for circular apparel retail (15 EU jurisdictions) | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxdxjs7805fsmh4nahotxt69.pdf) | 19 pages, 14,335 words |
-| cmxdxkoqo05g6mh4ndzggy1ry | cmxdxjv8805fwmh4ndnx34dkl | Competitive landscape and pricing elasticity study for enterprise cybersecurity vendors | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxdxjv8805fwmh4ndnx34dkl.pdf) | 20 pages, 16,792 words |
-| cmxdxi4lx05fgmh4nz6lif1ok | cmxdxgn5u05d4mh4ns9s69alm | Impact of Micro-Credentialing on Early-Career Hiring: A Systematic Policy Review | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxdxgn5u05d4mh4ns9s69alm.pdf) | 10 pages, 7,856 words |
-| cmxdxi4kq05femh4nbhf6iolh | cmxdxgq9305d8mh4nd9jmtb3i | Sustainable Packaging Adoption in Fast-Moving Consumer Goods: Data Insight Report | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxdxgq9305d8mh4nd9jmtb3i.pdf) | 15 pages, 7,857 words |
-| cmxdxi4ia05famh4nsafzbrqd | cmxdxgwio05dgmh4n39sv79pj | Open-Source LLM Licensing Trends and Commercial Viability: Industry Research Report | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxdxgwio05dgmh4n39sv79pj.pdf) | 14 pages, 11,546 words |
-
-Companion datasets: `bounty_cmxdxjv8805fwmh4ndnx34dkl_pricing.csv` (37 rows), `bounty_cmxdxgq9305d8mh4nd9jmtb3i.csv` + `_sources.csv` (51/12 rows), `bounty_cmxdxgwio05dgmh4n39sv79pj.csv` (15 rows).
+| cmx7e76np03l9kc2p4a1df0y2 | cmx7e6v6k03knkc2pixfb2jol | Digital therapeutic platforms for chronic pain management: market landscape, regulatory taxonomy, clinical-evidence appraisal, access barriers and forward outlook | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmx7e6v6k03knkc2pixfb2jol.pdf) | 8 pages, 4,475 words, 24 sources, companion source ledger |
