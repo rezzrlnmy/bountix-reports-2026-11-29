@@ -871,3 +871,15 @@ cmxdcut1l01kwo30x540zy1v0 | cmxdcsznw01jso30xycd2luzj | Market-entry feasibility
 | cmxfq18jp09txmh4n34id9c73 | cmxfoz1id09thmh4n3gejall3 | [Premium electric two-wheeler leasing in Southeast Asian megacities](bountix_cmxfq2j0k0a5dmh4nxv9eoqc4.pdf) |
 | cmxfq3vfg0a69mh4nzcrcicib | cmxfq3k7e0a5pmh4nuig5zbua | [Urban micro-mobility adoption and infrastructure readiness in mid-sized European cities](bountix_cmxfq3k7e0a5pmh4nuig5zbua.pdf) |
 | cmxfq3vdt0a65mh4niv0sxnt2 | cmxfq3qq40a5xmh4nw42hymw9 | [Market-entry feasibility for plant-based protein brands](bountix_cmxfq3qq40a5xmh4nw42hymw9.pdf) |
+
+## 2026-12-09 batch 49 (7 orders)
+
+| Order ID | Bounty | Report | Link | Size |
+| --- | --- | --- | --- | --- |
+| cmxfu6czi0bhpmh4numg4bvad | cmxfu5q320bgxmh4n5ajqdi89 | Policy brief analysis of municipal e-waste collection incentive programs and participation barriers in mid-sized North American and European cities | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxfu5q320bgxmh4n5ajqdi89.pdf) | 12 pp, 6,545 words |
+| cmxfu6cyq0bhnmh4npgat3fxz | cmxfu5u7l0bh1mh4nscuwtssc | Market-entry feasibility study for direct-to-consumer plant-based dairy alternatives expanding into new markets | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxfu5u7l0bh1mh4nscuwtssc.pdf) | 8 pp, 4,857 words |
+| cmxfu6cxz0bhlmh4n31aqwxki | cmxfu5z6r0bh5mh4nvmq6ez0g | Industry research report on operational cost dynamics and scalability of micro-fulfillment centers | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxfu5z6r0bh5mh4nvmq6ez0g.pdf) | 17 pp, 9,222 words |
+| cmxfu6cx90bhjmh4ndczvetfy | cmxfu63za0bh9mh4nem6rlw29 | Literature review synthesizing evidence on gamification mechanisms and their impact on patient medication adherence | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxfu63za0bh9mh4nem6rlw29.pdf) | 25 pp, 13,564 words |
+| cmxfu6cwe0bhhmh4n5q412j9v | cmxfu67sl0bhdmh4nun39kyo9 | Data insight report examining usage patterns and retention drivers among subscription-based fitness apps | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxfu67sl0bhdmh4nun39kyo9.pdf) | 12 pp, 7,117 words |
+| cmxfu3sgr0bgvmh4nfz3ocnto | cmxfu32aq0bg3mh4nechtld9d | Research report: operational challenges and client retention strategies for specialized technical consulting firms expanding into emerging service mar | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxfu32aq0bg3mh4nechtld9d.pdf) | 30 pp, 14,797 words |
+| cmxfu3sg20bgtmh4nn3p5lz36 | cmxfu36er0bg7mh4n4e47rkh3 | Research report: consumer acceptance drivers and regulatory hurdles for insect-based protein ingredients | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxfu36er0bg7mh4n4e47rkh3.pdf) | 25 pp, 9,912 words |
