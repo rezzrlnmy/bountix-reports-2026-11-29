@@ -1,0 +1,6 @@
+city,country,population,population_year,cycling_modal_share_pct,cycle_network_km,network_km_basis,density_km_per_100k,secure_parking_spaces_per_1000,investment_eur_per_capita,copenhagenize_score,bike_share_trips_per_1000_per_day,source_ids
+Ghent,Belgium,270473,2024,34,513,city inventory (513 km; 188 km added since 2010),189.7,68,33,67.6,,S1;S2;S3;S17
+Malmö,Sweden,367924,2025,27,552,"derived: 150 km per 100,000 x 3.67924",150.0,66,29,57.7,,S1;S2;S16
+Salzburg,Austria,158322,2025,23,183,city inventory (183 km cycle paths + 28 signed routes),115.6,,,,,S10;S18
+Ljubljana,Slovenia,298227,2024,14,306,city inventory (306 km cycle routes),102.6,,,,26.0,S5;S6;S7
+Graz,Austria,300000,2025,19,130,city inventory (130 km cycle paths),50.0,,10,55.8,,S4;S8;S9
