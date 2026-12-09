@@ -899,3 +899,11 @@ cmxdcut1l01kwo30x540zy1v0 | cmxdcsznw01jso30xycd2luzj | Market-entry feasibility
 | cmxfxoe600cl4mh4n7b0itrci | cmxfxnbrk0cl0mh4n8brta2u2 | Evaluating Data Privacy Awareness Campaign Effectiveness in Non-Profit Organizations | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxfxnbrk0cl0mh4n8brta2u2.pdf) | 10 pp, 3,709 words, 17 sources, 7 tables |
 | cmxfxoe7n0cl8mh4nao42t2or | cmxfxn3bw0cksmh4nbo4fsoqr | Comparative Analysis of Benefit Models for Platform Workers in Regulated and Developing Markets | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxfxn3bw0cksmh4nbo4fsoqr.pdf) | 8 pp, 6,697 words, 21 sources, 5 tables |
 | cmxfxoe8d0clamh4nm5px90q4 | cmxfxmy6x0ckomh4n1o527hxp | Benchmarking Sustainability Reporting Frameworks for Micro-Entrepreneur Business | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxfxmy6x0ckomh4n1o527hxp.pdf) | 8 pp, 4,788 words, 18 sources, 6 tables |
+
+## 2026-12-09 batch 52 (3 orders)
+
+| Order ID | Bounty | Report | Link | Size |
+| --- | --- | --- | --- | --- |
+| cmxg2lv7z0e4wmh4n1ngodpeb | cmxg2kd6d0e4amh4nrvxgel41 | Research report: consumer perception shifts toward AI-generated synthetic media in digital advertising | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxg2kd6d0e4amh4nrvxgel41.pdf) | 13 pp, ~6,164 words, 19 sources |
+| cmxg2lv770e4umh4n8vs6o3km | cmxg2khmj0e4emh4noe3fiopx | Research report: cost-benefit analysis and implementation pathways for zero-trust security models | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxg2khmj0e4emh4noe3fiopx.pdf) | 12 pp, ~5,687 words |
+| cmxg2ja0k0e3wmh4nu2sdfnzd | cmxg2ivj40e3smh4njutwgamt | Industry research report: economic viability of urban vertical hydroponics for local grocery supply chains | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxg2ivj40e3smh4njutwgamt.pdf) | 14 pp, ~8,737 words, 42 sources |
