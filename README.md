@@ -841,3 +841,10 @@ cmxdcut1l01kwo30x540zy1v0 | cmxdcsznw01jso30xycd2luzj | Market-entry feasibility
 | cmxe2pvl0073vmh4nmdr9r8xa | cmxe2nv1c0733mh4nx35zjomu | research report: remote collaboration tool adoption patterns among ear | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxe2nv1c0733mh4nx35zjomu.pdf) | 14 pages, 6,890 words |
 | cmxe2pvk8073tmh4nhb5vgrs0 | cmxe2nyhh0737mh4n6k8flcpy | research report: consumer trust dynamics in secondhand electronics ret | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxe2nyhh0737mh4n6k8flcpy.pdf) | 20 pages, 11,627 words |
 | cmxe2nb2y0731mh4n2rvp5tk1 | cmxe2lnwr0729mh4n0g3ucseg | Industry research report: impact of hybrid-work policies on commercial | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxe2lnwr0729mh4n0g3ucseg.pdf) | 32 pages, 17,658 words |
+
+## 2026-12-08 batch 45 (2 orders)
+
+| Order ID | Bounty | Report | Link | Size |
+| --- | --- | --- | --- | --- |
+| cmxe2pvhu073nmh4nkuit469l | cmxe2o9ar073jmh4n954xsc9d | research report: adoption trajectories and educational outcomes of mic | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxe2o9ar073jmh4n954xsc9d.pdf) | 33 pages, 14,413 words |
+| cmxe2kqb1071zmh4n4ue8thlr | cmxe2gar3070lmh4npz8k91ln | research report on the impact of green-certification standards on comm | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxe2gar3070lmh4npz8k91ln.pdf) | 8 pages, 3,882 words |
