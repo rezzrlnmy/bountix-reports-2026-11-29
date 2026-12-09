@@ -883,3 +883,11 @@ cmxdcut1l01kwo30x540zy1v0 | cmxdcsznw01jso30xycd2luzj | Market-entry feasibility
 | cmxfu6cwe0bhhmh4n5q412j9v | cmxfu67sl0bhdmh4nun39kyo9 | Data insight report examining usage patterns and retention drivers among subscription-based fitness apps | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxfu67sl0bhdmh4nun39kyo9.pdf) | 12 pp, 7,117 words |
 | cmxfu3sgr0bgvmh4nfz3ocnto | cmxfu32aq0bg3mh4nechtld9d | Research report: operational challenges and client retention strategies for specialized technical consulting firms expanding into emerging service mar | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxfu32aq0bg3mh4nechtld9d.pdf) | 30 pp, 14,797 words |
 | cmxfu3sg20bgtmh4nn3p5lz36 | cmxfu36er0bg7mh4n4e47rkh3 | Research report: consumer acceptance drivers and regulatory hurdles for insect-based protein ingredients | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxfu36er0bg7mh4n4e47rkh3.pdf) | 25 pp, 9,912 words |
+
+## 2026-12-09 batch 50 (3 orders)
+
+| Order ID | Bounty | Report | Link | Size |
+| --- | --- | --- | --- | --- |
+| cmxfxoe6x0cl6mh4n7va8f6vv | cmxfxn7o70ckwmh4n2nzy8w85 | Adoption Patterns of Open-Source Project Management Tools Among Remote Creative Teams | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxfxn7o70ckwmh4n2nzy8w85.pdf) | 8 pp, 2,792 words, 19 sources |
+| cmxfxqypf0clymh4nw27ecomo | cmxfxq12x0clumh4n3a41s69g | Policy review of unmanned aerial system logistics authorization requirements across jurisdictions | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxfxq12x0clqmh4nt91xqexn.pdf) | 19 pp, 10,650 words, 24 sources |
+| cmxfxqyr50cm2mh4n7t9e2owl | cmxfxpx4s0clmmh4n2ens188l | Comparative assessment of environmental, social, and governance disclosure frameworks | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxfxpx4s0clmmh4n2ens188l.pdf) | 26 pp, 10,741 words, 19 sources |
