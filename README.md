@@ -848,3 +848,12 @@ cmxdcut1l01kwo30x540zy1v0 | cmxdcsznw01jso30xycd2luzj | Market-entry feasibility
 | --- | --- | --- | --- | --- |
 | cmxe2pvhu073nmh4nkuit469l | cmxe2o9ar073jmh4n954xsc9d | research report: adoption trajectories and educational outcomes of mic | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxe2o9ar073jmh4n954xsc9d.pdf) | 33 pages, 14,413 words |
 | cmxe2kqb1071zmh4n4ue8thlr | cmxe2gar3070lmh4npz8k91ln | research report on the impact of green-certification standards on comm | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxe2gar3070lmh4npz8k91ln.pdf) | 8 pages, 3,882 words |
+
+## 2026-12-09 batch 46 (4 orders)
+
+| Order ID | Bounty | Report | Link | Size |
+| --- | --- | --- | --- | --- |
+| cmxfcghwz07wwmh4npcswp0l3 | cmxfcf9br07vymh4njadhk1r9 | Research report on the scalability challenges of green hydrogen production facilities across western markets | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxfcf9br07vymh4njadhk1r9.pdf) | 15 pp, ~10,212 words, 32 sources, 10-facility cost matrix, 13-risk register |
+| cmxfcghuq07wsmh4n25fj8tpb | cmxfcffxt07w6mh4nvzizrp7o | Literature review on regulatory responses to platform cooperativism models in Latin American urban centers | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxfcffxt07w6mh4nvzizrp7o.pdf) | 19 pp, ~11,058 words, 20 sources, 3 city case studies |
+| cmxfcghtz07wqmh4nqv6xuidu | cmxfcfj9s07wamh4n9jbrz5ix | Policy brief on standardizing carbon accounting methodologies for digital asset mining operations globally | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxfcfj9s07wamh4n9jbrz5ix.pdf) | 8 pp, ~6,226 words, 20 sources, MLCAS framework |
+| cmxe2sg49074hmh4njmkse31q | cmxe2qv1g074dmh4ntjcqspw8 | Policy brief on private health insurance coverage expansion and telepsychiatry utilization in deregulated markets globally | [PDF](https://raw.githubusercontent.com/rezzrlnmy/bountix-reports-2026-11-29/main/bountix_cmxe2qv1g074dmh4ntjcqspw8.pdf) | 22 pp, ~13,590 words, 20 sources, 6 jurisdictions |
